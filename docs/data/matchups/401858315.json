@@ -84,7 +84,7 @@
      "label": "Points per game",
      "value": 27.9,
      "fmt": "1",
-     "rank": 71,
+     "rank": 69,
      "better": true
     },
     {
@@ -92,7 +92,7 @@
      "label": "Points allowed per game",
      "value": 21.5,
      "fmt": "1",
-     "rank": 41,
+     "rank": 40,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 52,
-    "overall": 1.62,
-    "offense": 25.89,
-    "defense": 24.27
+    "rank": 53,
+    "overall": 1.59,
+    "offense": 25.82,
+    "defense": 24.22
    }
   },
   "home": {
@@ -360,7 +360,7 @@
      "label": "Points per game",
      "value": 21.1,
      "fmt": "1",
-     "rank": 115,
+     "rank": 113,
      "better": true
     },
     {
@@ -368,7 +368,7 @@
      "label": "Points allowed per game",
      "value": 33.1,
      "fmt": "1",
-     "rank": 127,
+     "rank": 128,
      "better": false
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 125,
-    "overall": -9.43,
-    "offense": 21.78,
-    "defense": 31.21
+    "overall": -9.59,
+    "offense": 21.64,
+    "defense": 31.23
    }
   }
  },

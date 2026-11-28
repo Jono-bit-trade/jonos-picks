@@ -274,20 +274,33 @@
    ],
    "rating": {
     "rank": 9,
-    "overall": 13.85,
-    "offense": 33.79,
-    "defense": 19.94
+    "overall": 13.69,
+    "offense": 33.66,
+    "defense": 19.98
    }
   },
   "home": {
    "team": "Miami",
    "rank_ap": 4,
    "records": {
-    "su": "10\u20131",
-    "ats": "6\u20135",
-    "ou": "9\u20132"
+    "su": "11\u20131",
+    "ats": "7\u20135",
+    "ou": "10\u20132"
    },
    "recent": [
+    {
+     "date": "2026-11-28T17:00:00+00:00",
+     "season": 2026,
+     "opp": "Boston College",
+     "site": "H",
+     "pts": 45,
+     "opp_pts": 11,
+     "result": "W",
+     "spread": -24.5,
+     "cover": "W",
+     "total": 55.5,
+     "ou": "O"
+    },
     {
      "date": "2026-11-22T00:00:00+00:00",
      "season": 2026,
@@ -339,26 +352,13 @@
      "cover": "L",
      "total": 52.5,
      "ou": "O"
-    },
-    {
-     "date": "2026-10-24T16:00:00+00:00",
-     "season": 2026,
-     "opp": "Pittsburgh",
-     "site": "H",
-     "pts": 52,
-     "opp_pts": 23,
-     "result": "W",
-     "spread": -20.5,
-     "cover": "W",
-     "total": 50.5,
-     "ou": "O"
     }
    ],
    "stats": [
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 42.6,
+     "value": 42.8,
      "fmt": "1",
      "rank": 2,
      "better": true
@@ -366,9 +366,9 @@
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 19.8,
+     "value": 19.1,
      "fmt": "1",
-     "rank": 28,
+     "rank": 21,
      "better": false
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 6,
-    "overall": 15.14,
-    "offense": 35.35,
-    "defense": 20.22
+    "rank": 5,
+    "overall": 16.0,
+    "offense": 35.8,
+    "defense": 19.8
    }
   }
  },
