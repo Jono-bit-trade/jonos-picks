@@ -84,7 +84,7 @@
      "label": "Points per game",
      "value": 28.3,
      "fmt": "1",
-     "rank": 65,
+     "rank": 66,
      "better": true
     },
     {
@@ -273,21 +273,34 @@
     }
    ],
    "rating": {
-    "rank": 73,
-    "overall": -1.31,
-    "offense": 24.36,
-    "defense": 25.67
+    "rank": 76,
+    "overall": -1.39,
+    "offense": 24.21,
+    "defense": 25.6
    }
   },
   "home": {
    "team": "Liberty",
    "rank_ap": 21,
    "records": {
-    "su": "10\u20131",
-    "ats": "8\u20133",
-    "ou": "4\u20137"
+    "su": "11\u20131",
+    "ats": "9\u20133",
+    "ou": "5\u20137"
    },
    "recent": [
+    {
+     "date": "2026-11-28T19:00:00+00:00",
+     "season": 2026,
+     "opp": "Missouri State",
+     "site": "A",
+     "pts": 52,
+     "opp_pts": 29,
+     "result": "W",
+     "spread": -19.5,
+     "cover": "W",
+     "total": 53.5,
+     "ou": "O"
+    },
     {
      "date": "2026-11-21T18:00:00+00:00",
      "season": 2026,
@@ -339,36 +352,23 @@
      "cover": "W",
      "total": 45.5,
      "ou": "O"
-    },
-    {
-     "date": "2026-10-22T23:00:00+00:00",
-     "season": 2026,
-     "opp": "Kennesaw State",
-     "site": "A",
-     "pts": 34,
-     "opp_pts": 6,
-     "result": "W",
-     "spread": -8.5,
-     "cover": "W",
-     "total": 50.5,
-     "ou": "U"
     }
    ],
    "stats": [
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 33.9,
+     "value": 35.4,
      "fmt": "1",
-     "rank": 24,
+     "rank": 17,
      "better": true
     },
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 14.5,
+     "value": 15.7,
      "fmt": "1",
-     "rank": 7,
+     "rank": 11,
      "better": false
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 34,
-    "overall": 4.98,
-    "offense": 27.17,
-    "defense": 22.18
+    "rank": 33,
+    "overall": 5.78,
+    "offense": 28.57,
+    "defense": 22.79
    }
   }
  },
