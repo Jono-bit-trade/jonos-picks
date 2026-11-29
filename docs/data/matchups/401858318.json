@@ -7,11 +7,24 @@
    "team": "Wake Forest",
    "rank_ap": 8,
    "records": {
-    "su": "10\u20131",
-    "ats": "8\u20133",
-    "ou": "6\u20135"
+    "su": "11\u20131",
+    "ats": "9\u20133",
+    "ou": "6\u20136"
    },
    "recent": [
+    {
+     "date": "2026-11-28T20:30:00+00:00",
+     "season": 2026,
+     "opp": "Duke",
+     "site": "H",
+     "pts": 31,
+     "opp_pts": 7,
+     "result": "W",
+     "spread": -14.0,
+     "cover": "W",
+     "total": 54.5,
+     "ou": "U"
+    },
     {
      "date": "2026-11-21T17:00:00+00:00",
      "season": 2026,
@@ -63,26 +76,13 @@
      "cover": "W",
      "total": 48.5,
      "ou": "O"
-    },
-    {
-     "date": "2026-10-18T02:30:00+00:00",
-     "season": 2026,
-     "opp": "California",
-     "site": "A",
-     "pts": 41,
-     "opp_pts": 7,
-     "result": "W",
-     "spread": -10.0,
-     "cover": "W",
-     "total": 54.5,
-     "ou": "U"
     }
    ],
    "stats": [
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 44.5,
+     "value": 43.3,
      "fmt": "1",
      "rank": 1,
      "better": true
@@ -90,9 +90,9 @@
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 16.3,
+     "value": 15.5,
      "fmt": "1",
-     "rank": 13,
+     "rank": 8,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 9,
-    "overall": 13.69,
-    "offense": 33.74,
-    "defense": 20.05
+    "rank": 7,
+    "overall": 14.71,
+    "offense": 33.7,
+    "defense": 18.99
    }
   },
   "home": {
@@ -360,7 +360,7 @@
      "label": "Points per game",
      "value": 42.8,
      "fmt": "1",
-     "rank": 2,
+     "rank": 3,
      "better": true
     },
     {
@@ -368,7 +368,7 @@
      "label": "Points allowed per game",
      "value": 19.1,
      "fmt": "1",
-     "rank": 21,
+     "rank": 22,
      "better": false
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 5,
-    "overall": 15.99,
-    "offense": 35.86,
-    "defense": 19.87
+    "overall": 15.73,
+    "offense": 35.75,
+    "defense": 20.02
    }
   }
  },

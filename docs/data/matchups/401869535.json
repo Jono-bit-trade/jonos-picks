@@ -7,11 +7,24 @@
    "team": "Jacksonville State",
    "rank_ap": null,
    "records": {
-    "su": "8\u20133",
-    "ats": "5\u20135\u20131",
-    "ou": "7\u20134"
+    "su": "9\u20133",
+    "ats": "6\u20135\u20131",
+    "ou": "7\u20135"
    },
    "recent": [
+    {
+     "date": "2026-11-28T20:30:00+00:00",
+     "season": 2026,
+     "opp": "Delaware",
+     "site": "A",
+     "pts": 28,
+     "opp_pts": 14,
+     "result": "W",
+     "spread": 3.0,
+     "cover": "W",
+     "total": 57.5,
+     "ou": "U"
+    },
     {
      "date": "2026-11-21T19:00:00+00:00",
      "season": 2026,
@@ -63,26 +76,13 @@
      "cover": "W",
      "total": 50.5,
      "ou": "U"
-    },
-    {
-     "date": "2026-10-14T00:00:00+00:00",
-     "season": 2026,
-     "opp": "Florida International",
-     "site": "H",
-     "pts": 27,
-     "opp_pts": 24,
-     "result": "W",
-     "spread": -3.0,
-     "cover": "P",
-     "total": 44.5,
-     "ou": "O"
     }
    ],
    "stats": [
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 28.3,
+     "value": 28.2,
      "fmt": "1",
      "rank": 66,
      "better": true
@@ -90,9 +90,9 @@
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 20.6,
+     "value": 20.1,
      "fmt": "1",
-     "rank": 34,
+     "rank": 30,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 76,
-    "overall": -1.39,
-    "offense": 24.21,
-    "defense": 25.6
+    "rank": 64,
+    "overall": -0.39,
+    "offense": 24.23,
+    "defense": 24.61
    }
   },
   "home": {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 33,
-    "overall": 5.78,
-    "offense": 28.57,
-    "defense": 22.79
+    "rank": 30,
+    "overall": 5.74,
+    "offense": 28.54,
+    "defense": 22.8
    }
   }
  },
