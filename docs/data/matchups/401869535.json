@@ -98,41 +98,41 @@
     {
      "key": "epa_off",
      "label": "Offense: points added per play",
-     "value": 0.123,
+     "value": 0.128,
      "fmt": "3",
-     "rank": 75,
+     "rank": 72,
      "better": true
     },
     {
      "key": "epa_def",
      "label": "Defense: points added per play allowed",
-     "value": 0.044,
+     "value": 0.043,
      "fmt": "3",
-     "rank": 50,
+     "rank": 46,
      "better": false
     },
     {
      "key": "succ_off",
      "label": "Offense: success rate",
-     "value": 0.4534,
+     "value": 0.4549,
      "fmt": "pct",
-     "rank": 40,
+     "rank": 38,
      "better": true
     },
     {
      "key": "succ_def",
      "label": "Defense: success rate allowed",
-     "value": 0.3957,
+     "value": 0.3998,
      "fmt": "pct",
-     "rank": 55,
+     "rank": 60,
      "better": false
     },
     {
      "key": "expl_off",
      "label": "Offense: explosiveness",
-     "value": 1.24,
+     "value": 1.22,
      "fmt": "2",
-     "rank": 83,
+     "rank": 98,
      "better": true
     },
     {
@@ -140,7 +140,7 @@
      "label": "Defense: explosiveness allowed",
      "value": 1.18,
      "fmt": "2",
-     "rank": 32,
+     "rank": 28,
      "better": false
     },
     {
@@ -148,47 +148,47 @@
      "label": "Passing: points added per pass",
      "value": 0.212,
      "fmt": "3",
-     "rank": 66,
+     "rank": 69,
      "better": true
     },
     {
      "key": "rush_off",
      "label": "Rushing: points added per rush",
-     "value": 0.044,
+     "value": 0.047,
      "fmt": "3",
-     "rank": 82,
+     "rank": 79,
      "better": true
     },
     {
      "key": "pass_def",
      "label": "Pass defense: per pass allowed",
-     "value": -0.05,
+     "value": -0.04,
      "fmt": "3",
-     "rank": 10,
+     "rank": 7,
      "better": false
     },
     {
      "key": "rush_def",
      "label": "Run defense: per rush allowed",
-     "value": 0.105,
+     "value": 0.088,
      "fmt": "3",
-     "rank": 103,
+     "rank": 100,
      "better": false
     },
     {
      "key": "line_off",
      "label": "Offensive line yards",
-     "value": 3.08,
+     "value": 3.02,
      "fmt": "2",
-     "rank": 52,
+     "rank": 63,
      "better": true
     },
     {
      "key": "stuff_def",
      "label": "Defense: stuff rate",
-     "value": 0.1547,
+     "value": 0.1585,
      "fmt": "pct",
-     "rank": 119,
+     "rank": 117,
      "better": true
     },
     {
@@ -228,45 +228,45 @@
      "label": "Points per drive",
      "value": 2.52,
      "fmt": "2",
-     "rank": 45,
+     "rank": 42,
      "better": true
     },
     {
      "key": "ppd_def",
      "label": "Points per drive allowed",
-     "value": 1.71,
+     "value": 1.67,
      "fmt": "2",
-     "rank": 40,
+     "rank": 36,
      "better": false
     },
     {
      "key": "field_off",
      "label": "Average starting field position (yards to go)",
-     "value": 69.5,
+     "value": 69.9,
      "fmt": "1",
-     "rank": 43,
+     "rank": 52,
      "better": false
     },
     {
      "key": "to_margin",
      "label": "Turnover margin per game",
-     "value": -0.55,
+     "value": -0.42,
      "fmt": "2",
-     "rank": 122,
+     "rank": 114,
      "better": true
     },
     {
      "key": "pen",
      "label": "Penalty yards per game",
-     "value": 57.1,
+     "value": 55.5,
      "fmt": "1",
-     "rank": 84,
+     "rank": 81,
      "better": false
     },
     {
      "key": "plays",
      "label": "Plays per game (pace)",
-     "value": 61.7,
+     "value": 62.2,
      "fmt": "1",
      "rank": null,
      "better": null
@@ -276,12 +276,12 @@
     "rank": 64,
     "overall": -0.39,
     "offense": 24.23,
-    "defense": 24.61
+    "defense": 24.62
    }
   },
   "home": {
    "team": "Liberty",
-   "rank_ap": 21,
+   "rank_ap": 22,
    "records": {
     "su": "11\u20131",
     "ats": "9\u20133",
@@ -374,23 +374,23 @@
     {
      "key": "epa_off",
      "label": "Offense: points added per play",
-     "value": 0.278,
+     "value": 0.314,
      "fmt": "3",
-     "rank": 13,
+     "rank": 8,
      "better": true
     },
     {
      "key": "epa_def",
      "label": "Defense: points added per play allowed",
-     "value": -0.067,
+     "value": -0.044,
      "fmt": "3",
-     "rank": 12,
+     "rank": 15,
      "better": false
     },
     {
      "key": "succ_off",
      "label": "Offense: success rate",
-     "value": 0.5286,
+     "value": 0.5348,
      "fmt": "pct",
      "rank": 5,
      "better": true
@@ -398,73 +398,73 @@
     {
      "key": "succ_def",
      "label": "Defense: success rate allowed",
-     "value": 0.3372,
+     "value": 0.3391,
      "fmt": "pct",
-     "rank": 7,
+     "rank": 8,
      "better": false
     },
     {
      "key": "expl_off",
      "label": "Offense: explosiveness",
-     "value": 1.18,
+     "value": 1.21,
      "fmt": "2",
-     "rank": 110,
+     "rank": 103,
      "better": true
     },
     {
      "key": "expl_def",
      "label": "Defense: explosiveness allowed",
-     "value": 1.31,
+     "value": 1.35,
      "fmt": "2",
-     "rank": 98,
+     "rank": 114,
      "better": false
     },
     {
      "key": "pass_off",
      "label": "Passing: points added per pass",
-     "value": 0.407,
+     "value": 0.456,
      "fmt": "3",
-     "rank": 26,
+     "rank": 13,
      "better": true
     },
     {
      "key": "rush_off",
      "label": "Rushing: points added per rush",
-     "value": 0.177,
+     "value": 0.212,
      "fmt": "3",
-     "rank": 24,
+     "rank": 12,
      "better": true
     },
     {
      "key": "pass_def",
      "label": "Pass defense: per pass allowed",
-     "value": 0.022,
+     "value": 0.051,
      "fmt": "3",
-     "rank": 22,
+     "rank": 27,
      "better": false
     },
     {
      "key": "rush_def",
      "label": "Run defense: per rush allowed",
-     "value": -0.106,
+     "value": -0.103,
      "fmt": "3",
-     "rank": 20,
+     "rank": 19,
      "better": false
     },
     {
      "key": "line_off",
      "label": "Offensive line yards",
-     "value": 3.45,
+     "value": 3.48,
      "fmt": "2",
-     "rank": 8,
+     "rank": 5,
      "better": true
     },
     {
      "key": "stuff_def",
      "label": "Defense: stuff rate",
-     "value": 0.2433,
+     "value": 0.2386,
      "fmt": "pct",
-     "rank": 15,
+     "rank": 17,
      "better": true
     },
     {
@@ -502,41 +502,41 @@
     {
      "key": "ppd_off",
      "label": "Points per drive",
-     "value": 2.91,
+     "value": 2.98,
      "fmt": "2",
-     "rank": 19,
+     "rank": 15,
      "better": true
     },
     {
      "key": "ppd_def",
      "label": "Points per drive allowed",
-     "value": 1.29,
+     "value": 1.38,
      "fmt": "2",
-     "rank": 10,
+     "rank": 12,
      "better": false
     },
     {
      "key": "field_off",
      "label": "Average starting field position (yards to go)",
-     "value": 67.7,
+     "value": 68.2,
      "fmt": "1",
-     "rank": 12,
+     "rank": 17,
      "better": false
     },
     {
      "key": "to_margin",
      "label": "Turnover margin per game",
-     "value": 0.55,
+     "value": 0.5,
      "fmt": "2",
-     "rank": 23,
+     "rank": 22,
      "better": true
     },
     {
      "key": "pen",
      "label": "Penalty yards per game",
-     "value": 70.4,
+     "value": 72.4,
      "fmt": "1",
-     "rank": 125,
+     "rank": 127,
      "better": false
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 30,
-    "overall": 5.74,
-    "offense": 28.55,
-    "defense": 22.81
+    "rank": 31,
+    "overall": 5.71,
+    "offense": 28.53,
+    "defense": 22.82
    }
   }
  },
