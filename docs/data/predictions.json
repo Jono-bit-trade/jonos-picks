@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:59:49.401051+00:00",
+ "updated": "2026-12-03T16:21:09.799115+00:00",
  "season": 2026,
  "label": "Week 14",
  "games": [
@@ -15,7 +15,7 @@
     "team": "Liberty",
     "record": "11\u20131",
     "proj": 33.9,
-    "rating": 5.7,
+    "rating": 5.6,
     "conf": "Conference USA"
    },
    "away": {
@@ -28,7 +28,7 @@
    "market": {
     "spread": -13.5,
     "spread_open": -12.5,
-    "total": 50.5,
+    "total": 51.5,
     "line_move": 1.0,
     "total_open": 52.5,
     "provider": "DraftKings",
@@ -43,12 +43,12 @@
    "moneyline": {
     "home": -550.0,
     "away": 410.0,
-    "win_chance": 83.0,
+    "win_chance": 82.9,
     "value": null
    },
    "splits": null,
    "bet_early": false,
-   "total_move": -2.0,
+   "total_move": -1.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -76,10 +76,16 @@
      "total": 51.5
     },
     {
+     "t": "2026-12-02T12:17:48.909441+00:00",
+     "label": "Wed",
+     "spread": -13.5,
+     "total": 50.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": -13.5,
-     "total": 50.5
+     "total": 51.5
     }
    ],
    "locked": {
@@ -98,14 +104,14 @@
     "caution": false
    },
    "winner": "Liberty",
-   "total_pick": "Over 50.5",
+   "total_pick": "Over 51.5",
    "weather": {
     "dome": false,
     "temp": 58.5,
     "wind": 6.3,
     "gust": 6.3,
     "rain": 0.0,
-    "code": 51,
+    "code": 61,
     "night": true,
     "kind": "actual",
     "updated": "cfbd"
@@ -140,45 +146,41 @@
    "home": {
     "team": "Georgia Southern",
     "record": "8\u20134",
-    "proj": 28.1,
-    "rating": 4.7,
+    "proj": 27.9,
+    "rating": 4.6,
     "conf": "Sun Belt"
    },
    "away": {
     "team": "Louisiana Tech",
     "record": "9\u20133",
-    "proj": 22.3,
-    "rating": 4.0,
+    "proj": 22.5,
+    "rating": 3.9,
     "conf": "Sun Belt"
    },
    "market": {
-    "spread": -2.5,
+    "spread": -3.0,
     "spread_open": -3.5,
-    "total": 52.5,
-    "line_move": -1.0,
+    "total": 51.5,
+    "line_move": -0.5,
     "total_open": 51.5,
     "provider": "DraftKings",
-    "line_text": "Georgia Southern \u22122.5"
+    "line_text": "Georgia Southern \u22123.0"
    },
    "model": {
-    "margin": 5.8,
+    "margin": 5.4,
     "total": 50.5,
-    "line_text": "Georgia Southern \u22125.8",
-    "rating_margin": 3.7
+    "line_text": "Georgia Southern \u22125.4",
+    "rating_margin": 3.8
    },
    "moneyline": {
-    "home": -142.0,
-    "away": 120.0,
-    "win_chance": 63.7,
-    "value": {
-     "team": "Georgia Southern",
-     "odds": -142.0,
-     "gap": 7.4
-    }
+    "home": -162.0,
+    "away": 136.0,
+    "win_chance": 62.8,
+    "value": null
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 1.0,
+   "total_move": 0.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -212,10 +214,16 @@
      "total": 53.5
     },
     {
-     "t": "now",
-     "label": "Now",
+     "t": "2026-12-02T12:17:48.909441+00:00",
+     "label": "Wed",
      "spread": -2.5,
      "total": 52.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -3.0,
+     "total": 51.5
     }
    ],
    "locked": {
@@ -224,24 +232,24 @@
     "edge": 2.9,
     "line_text": "Georgia Southern \u22123.0"
    },
-   "edge": 3.3,
+   "edge": 2.4,
    "our_pick": null,
    "pick": {
     "team": "Georgia Southern",
-    "line": -2.5,
-    "text": "Georgia Southern \u22122.5",
-    "strong": true,
+    "line": -3.0,
+    "text": "Georgia Southern \u22123.0",
+    "strong": false,
     "caution": false
    },
    "winner": "Georgia Southern",
-   "total_pick": "Under 52.5",
+   "total_pick": "Under 51.5",
    "weather": {
     "dome": false,
     "temp": 68.5,
     "wind": 6.7,
     "gust": 6.7,
     "rain": 0.0,
-    "code": 53,
+    "code": 45,
     "night": true,
     "kind": "actual",
     "updated": "cfbd"
@@ -266,136 +274,6 @@
    }
   },
   {
-   "id": 401869533,
-   "kickoff": "2026-12-05T01:00:00+00:00",
-   "time_tbd": false,
-   "week": 14,
-   "venue": "AT&T Stadium",
-   "neutral": true,
-   "network": "ABC",
-   "home": {
-    "team": "Utah",
-    "record": "12\u20130",
-    "proj": 34.3,
-    "rating": 14.5,
-    "conf": "Big 12"
-   },
-   "away": {
-    "team": "Texas Tech",
-    "record": "11\u20131",
-    "proj": 29.1,
-    "rating": 12.1,
-    "conf": "Big 12"
-   },
-   "market": {
-    "spread": -2.5,
-    "spread_open": -2.5,
-    "total": 61.5,
-    "line_move": 0.0,
-    "total_open": 57.5,
-    "provider": "DraftKings",
-    "line_text": "Utah \u22122.5"
-   },
-   "model": {
-    "margin": 5.2,
-    "total": 63.5,
-    "line_text": "Utah \u22125.2",
-    "rating_margin": 2.4
-   },
-   "moneyline": {
-    "home": -148.0,
-    "away": 124.0,
-    "win_chance": 62.2,
-    "value": {
-     "team": "Utah",
-     "odds": -148.0,
-     "gap": 5.0
-    }
-   },
-   "splits": null,
-   "bet_early": false,
-   "total_move": 4.0,
-   "total_bet_early": false,
-   "line_history": [
-    {
-     "t": null,
-     "label": "Open",
-     "spread": -2.5,
-     "total": 57.5
-    },
-    {
-     "t": "2026-11-27T10:38:03.531804+00:00",
-     "label": "Fri",
-     "spread": null,
-     "total": null
-    },
-    {
-     "t": "2026-11-27T22:31:26.117849+00:00",
-     "label": "Fri",
-     "spread": -2.5,
-     "total": 59.5
-    },
-    {
-     "t": "2026-11-28T21:36:12.457449+00:00",
-     "label": "Sat",
-     "spread": -2.5,
-     "total": 60.5
-    },
-    {
-     "t": "now",
-     "label": "Now",
-     "spread": -2.5,
-     "total": 61.5
-    }
-   ],
-   "locked": {
-    "text": "Utah \u22122.5",
-    "at": "2026-11-29T15:00:56.691350+00:00",
-    "edge": 3.4,
-    "line_text": "Utah \u22122.5"
-   },
-   "edge": 2.7,
-   "our_pick": null,
-   "pick": {
-    "team": "Utah",
-    "line": -2.5,
-    "text": "Utah \u22122.5",
-    "strong": false,
-    "caution": false
-   },
-   "winner": "Utah",
-   "total_pick": "Over 61.5",
-   "weather": {
-    "dome": true,
-    "temp": 70.0,
-    "wind": 0.0,
-    "gust": 0.0,
-    "rain": 0.0,
-    "code": null,
-    "night": true,
-    "kind": null,
-    "updated": null
-   },
-   "qb": {
-    "home": {
-     "name": "Devon Dampier",
-     "status": "unknown",
-     "note": null,
-     "if_out": null,
-     "auto": false,
-     "news": null
-    },
-    "away": {
-     "name": "Thomas Castellanos",
-     "status": "unknown",
-     "note": null,
-     "if_out": null,
-     "auto": false,
-     "news": null
-    }
-   }
-  },
-  {
    "id": 401869542,
    "kickoff": "2026-12-05T01:00:00+00:00",
    "time_tbd": false,
@@ -406,36 +284,36 @@
    "home": {
     "team": "Boise State",
     "record": "10\u20132",
-    "proj": 36.2,
+    "proj": 36.4,
     "rating": 6.2,
     "conf": "Pac-12"
    },
    "away": {
     "team": "San Diego State",
     "record": "6\u20136",
-    "proj": 19.4,
-    "rating": -0.9,
+    "proj": 19.2,
+    "rating": -0.8,
     "conf": "Pac-12"
    },
    "market": {
-    "spread": -16.5,
+    "spread": -17.5,
     "spread_open": -15.5,
     "total": 57.5,
-    "line_move": 1.0,
+    "line_move": 2.0,
     "total_open": 57.5,
     "provider": "DraftKings",
-    "line_text": "Boise State \u221216.5"
+    "line_text": "Boise State \u221217.5"
    },
    "model": {
-    "margin": 16.8,
+    "margin": 17.2,
     "total": 55.6,
-    "line_text": "Boise State \u221216.8",
+    "line_text": "Boise State \u221217.2",
     "rating_margin": 10.1
    },
    "moneyline": {
     "home": -800.0,
     "away": 550.0,
-    "win_chance": 84.4,
+    "win_chance": 85.0,
     "value": null
    },
    "splits": null,
@@ -480,9 +358,15 @@
      "total": 57.5
     },
     {
+     "t": "2026-12-02T12:17:48.909441+00:00",
+     "label": "Wed",
+     "spread": -16.5,
+     "total": 57.5
+    },
+    {
      "t": "now",
      "label": "Now",
-     "spread": -16.5,
+     "spread": -17.5,
      "total": 57.5
     }
    ],
@@ -495,9 +379,9 @@
    "edge": 0.3,
    "our_pick": null,
    "pick": {
-    "team": "Boise State",
-    "line": -16.5,
-    "text": "Boise State \u221216.5",
+    "team": "San Diego State",
+    "line": 17.5,
+    "text": "San Diego State +17.5",
     "strong": false,
     "caution": false
    },
@@ -534,6 +418,136 @@
    }
   },
   {
+   "id": 401869533,
+   "kickoff": "2026-12-05T01:00:00+00:00",
+   "time_tbd": false,
+   "week": 14,
+   "venue": "AT&T Stadium",
+   "neutral": true,
+   "network": "ABC",
+   "home": {
+    "team": "Utah",
+    "record": "12\u20130",
+    "proj": 34.4,
+    "rating": 14.5,
+    "conf": "Big 12"
+   },
+   "away": {
+    "team": "Texas Tech",
+    "record": "11\u20131",
+    "proj": 29.1,
+    "rating": 12.1,
+    "conf": "Big 12"
+   },
+   "market": {
+    "spread": -2.5,
+    "spread_open": -2.5,
+    "total": 61.5,
+    "line_move": 0.0,
+    "total_open": 57.5,
+    "provider": "DraftKings",
+    "line_text": "Utah \u22122.5"
+   },
+   "model": {
+    "margin": 5.3,
+    "total": 63.4,
+    "line_text": "Utah \u22125.3",
+    "rating_margin": 2.4
+   },
+   "moneyline": {
+    "home": -135.0,
+    "away": 114.0,
+    "win_chance": 62.6,
+    "value": {
+     "team": "Utah",
+     "odds": -135.0,
+     "gap": 7.4
+    }
+   },
+   "splits": null,
+   "bet_early": false,
+   "total_move": 4.0,
+   "total_bet_early": false,
+   "line_history": [
+    {
+     "t": null,
+     "label": "Open",
+     "spread": -2.5,
+     "total": 57.5
+    },
+    {
+     "t": "2026-11-27T10:38:03.531804+00:00",
+     "label": "Fri",
+     "spread": null,
+     "total": null
+    },
+    {
+     "t": "2026-11-27T22:31:26.117849+00:00",
+     "label": "Fri",
+     "spread": -2.5,
+     "total": 59.5
+    },
+    {
+     "t": "2026-11-28T21:36:12.457449+00:00",
+     "label": "Sat",
+     "spread": -2.5,
+     "total": 60.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -2.5,
+     "total": 61.5
+    }
+   ],
+   "locked": {
+    "text": "Utah \u22122.5",
+    "at": "2026-11-29T15:00:56.691350+00:00",
+    "edge": 3.4,
+    "line_text": "Utah \u22122.5"
+   },
+   "edge": 2.8,
+   "our_pick": null,
+   "pick": {
+    "team": "Utah",
+    "line": -2.5,
+    "text": "Utah \u22122.5",
+    "strong": false,
+    "caution": false
+   },
+   "winner": "Utah",
+   "total_pick": "Over 61.5",
+   "weather": {
+    "dome": true,
+    "temp": 70.0,
+    "wind": 0.0,
+    "gust": 0.0,
+    "rain": 0.0,
+    "code": null,
+    "night": true,
+    "kind": null,
+    "updated": null
+   },
+   "qb": {
+    "home": {
+     "name": "Devon Dampier",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    },
+    "away": {
+     "name": "Thomas Castellanos",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    }
+   }
+  },
+  {
    "id": 401874049,
    "kickoff": "2026-12-05T02:00:00+00:00",
    "time_tbd": false,
@@ -544,14 +558,14 @@
    "home": {
     "team": "New Mexico",
     "record": "10\u20132",
-    "proj": 30.0,
+    "proj": 30.5,
     "rating": 4.7,
     "conf": "Mountain West"
    },
    "away": {
     "team": "North Dakota State",
     "record": "10\u20132",
-    "proj": 16.1,
+    "proj": 15.6,
     "rating": -0.6,
     "conf": "Mountain West"
    },
@@ -565,19 +579,19 @@
     "line_text": "New Mexico \u22127.0"
    },
    "model": {
-    "margin": 13.8,
+    "margin": 14.9,
     "total": 46.1,
-    "line_text": "New Mexico \u221213.8",
+    "line_text": "New Mexico \u221214.9",
     "rating_margin": 8.3
    },
    "moneyline": {
     "home": -285.0,
     "away": 230.0,
-    "win_chance": 79.7,
+    "win_chance": 81.5,
     "value": {
      "team": "New Mexico",
      "odds": -285.0,
-     "gap": 8.8
+     "gap": 10.5
     }
    },
    "splits": null,
@@ -604,7 +618,7 @@
     "edge": 7.2,
     "line_text": "New Mexico \u22127.0"
    },
-   "edge": 6.8,
+   "edge": 7.9,
    "our_pick": {
     "text": "New Mexico \u22127.0",
     "edge": 7.2,
@@ -614,8 +628,8 @@
     "team": "New Mexico",
     "line": -7.0,
     "text": "New Mexico \u22127.0",
-    "strong": true,
-    "caution": false
+    "strong": false,
+    "caution": true
    },
    "winner": "New Mexico",
    "total_pick": "Over 39.5",
@@ -643,145 +657,24 @@
      "name": "Nathan Hayes",
      "status": "unknown",
      "note": null,
-     "if_out": null,
+     "if_out": {
+      "home": 30.3,
+      "away": 15.4
+     },
      "auto": false,
-     "news": null
-    }
-   }
-  },
-  {
-   "id": 401858318,
-   "kickoff": "2026-12-05T17:00:00+00:00",
-   "time_tbd": false,
-   "week": 14,
-   "venue": "Bank of America Stadium",
-   "neutral": true,
-   "network": "ABC",
-   "home": {
-    "team": "Miami",
-    "record": "11\u20131",
-    "proj": 29.4,
-    "rating": 15.6,
-    "conf": "ACC"
-   },
-   "away": {
-    "team": "Wake Forest",
-    "record": "11\u20131",
-    "proj": 28.6,
-    "rating": 14.5,
-    "conf": "ACC"
-   },
-   "market": {
-    "spread": -3.5,
-    "spread_open": -3.0,
-    "total": 56.5,
-    "line_move": 0.5,
-    "total_open": 56.5,
-    "provider": "DraftKings",
-    "line_text": "Miami \u22123.5"
-   },
-   "model": {
-    "margin": 0.8,
-    "total": 58.0,
-    "line_text": "Miami \u22120.8",
-    "rating_margin": 1.1
-   },
-   "moneyline": {
-    "home": -166.0,
-    "away": 140.0,
-    "win_chance": 52.0,
-    "value": {
-     "team": "Wake Forest",
-     "odds": 140.0,
-     "gap": 8.0
-    }
-   },
-   "splits": null,
-   "bet_early": false,
-   "total_move": 0.0,
-   "total_bet_early": false,
-   "line_history": [
-    {
-     "t": null,
-     "label": "Open",
-     "spread": -3.0,
-     "total": 56.5
-    },
-    {
-     "t": "2026-11-27T22:31:26.117849+00:00",
-     "label": "Fri",
-     "spread": -2.5,
-     "total": 57.5
-    },
-    {
-     "t": "2026-11-29T05:29:30.794317+00:00",
-     "label": "Sat",
-     "spread": -3.0,
-     "total": 57.5
-    },
-    {
-     "t": "2026-11-29T15:00:56.691350+00:00",
-     "label": "Sun",
-     "spread": -3.0,
-     "total": 58.5
-    },
-    {
-     "t": "2026-12-01T04:29:18.884042+00:00",
-     "label": "Mon",
-     "spread": -3.5,
-     "total": 57.5
-    },
-    {
-     "t": "now",
-     "label": "Now",
-     "spread": -3.5,
-     "total": 56.5
-    }
-   ],
-   "locked": {
-    "text": "Wake Forest +3.0",
-    "at": "2026-11-29T15:00:56.691350+00:00",
-    "edge": 2.8,
-    "line_text": "Miami \u22123.0"
-   },
-   "edge": 2.7,
-   "our_pick": null,
-   "pick": {
-    "team": "Wake Forest",
-    "line": 3.5,
-    "text": "Wake Forest +3.5",
-    "strong": false,
-    "caution": false
-   },
-   "winner": "Miami",
-   "total_pick": "Over 56.5",
-   "weather": {
-    "dome": false,
-    "temp": 71.8,
-    "wind": 6.9,
-    "gust": 6.9,
-    "rain": 0.0,
-    "code": 3,
-    "night": false,
-    "kind": "actual",
-    "updated": "cfbd"
-   },
-   "qb": {
-    "home": {
-     "name": "Darian Mensah",
-     "status": "unknown",
-     "note": null,
-     "if_out": null,
-     "auto": false,
-     "news": null
-    },
-    "away": {
-     "name": "Giovanni Lopez",
-     "status": "unknown",
-     "note": null,
-     "if_out": null,
-     "auto": false,
-     "news": null
+     "news": {
+      "suggested": "questionable",
+      "qb": "Nathan Hayes",
+      "headline": "Nathan Hayes Injury: Says he'll play in MWC title game",
+      "confirmed": false,
+      "evidence": [
+       "RotoWire: Nathan Hayes Injury: Says he'll play in MWC title game"
+      ],
+      "missed_last": true,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbVlENmJNY1FBOEdGSnk4Sm1DZm9kcHRKY0VFeU5TVXpHbTFsd2ZUcnhlZVJqMEVfMmRDMGxSWTk3cHJZSjN2RHZjdG41RnFMSlBLeXNnbnJoX1U2c2ZYeDdSZTl4Yk4xdXlZSnNPbDBCaU1hRnVNcU95MjY4LU1KcDY5NFdKWmpMbUgzWWJCNGt6YWQ3NDJNN2dNMDNnb3NtM3kwOVRQTQ?oc=5",
+      "source": "RotoWire",
+      "published": "2026-12-02T20:31:13+00:00"
+     }
     }
    }
   },
@@ -796,14 +689,14 @@
    "home": {
     "team": "Buffalo",
     "record": "9\u20133",
-    "proj": 19.9,
+    "proj": 19.6,
     "rating": -4.7,
     "conf": "Mid-American"
    },
    "away": {
     "team": "Toledo",
     "record": "10\u20132",
-    "proj": 28.6,
+    "proj": 29.0,
     "rating": 2.4,
     "conf": "Mid-American"
    },
@@ -817,15 +710,15 @@
     "line_text": "Buffalo +7.5"
    },
    "model": {
-    "margin": -8.7,
+    "margin": -9.4,
     "total": 48.5,
-    "line_text": "Buffalo +8.7",
+    "line_text": "Buffalo +9.4",
     "rating_margin": -7.1
    },
    "moneyline": {
     "home": 235.0,
     "away": -290.0,
-    "win_chance": 70.0,
+    "win_chance": 71.5,
     "value": null
    },
    "splits": null,
@@ -858,7 +751,7 @@
     "edge": 1.3,
     "line_text": "Buffalo +7.5"
    },
-   "edge": 1.2,
+   "edge": 1.9,
    "our_pick": null,
    "pick": {
     "team": "Toledo",
@@ -900,6 +793,148 @@
    }
   },
   {
+   "id": 401858318,
+   "kickoff": "2026-12-05T17:00:00+00:00",
+   "time_tbd": false,
+   "week": 14,
+   "venue": "Bank of America Stadium",
+   "neutral": true,
+   "network": "ABC",
+   "home": {
+    "team": "Miami",
+    "record": "11\u20131",
+    "proj": 29.0,
+    "rating": 15.6,
+    "conf": "ACC"
+   },
+   "away": {
+    "team": "Wake Forest",
+    "record": "11\u20131",
+    "proj": 29.0,
+    "rating": 14.5,
+    "conf": "ACC"
+   },
+   "market": {
+    "spread": -3.0,
+    "spread_open": -3.0,
+    "total": 56.5,
+    "line_move": 0.0,
+    "total_open": 56.5,
+    "provider": "DraftKings",
+    "line_text": "Miami \u22123.0"
+   },
+   "model": {
+    "margin": 0.0,
+    "total": 58.0,
+    "line_text": "Miami PK",
+    "rating_margin": 1.2
+   },
+   "moneyline": {
+    "home": -162.0,
+    "away": 136.0,
+    "win_chance": 50.0,
+    "value": {
+     "team": "Wake Forest",
+     "odds": 136.0,
+     "gap": 9.3
+    }
+   },
+   "splits": null,
+   "bet_early": false,
+   "total_move": 0.0,
+   "total_bet_early": false,
+   "line_history": [
+    {
+     "t": null,
+     "label": "Open",
+     "spread": -3.0,
+     "total": 56.5
+    },
+    {
+     "t": "2026-11-27T22:31:26.117849+00:00",
+     "label": "Fri",
+     "spread": -2.5,
+     "total": 57.5
+    },
+    {
+     "t": "2026-11-29T05:29:30.794317+00:00",
+     "label": "Sat",
+     "spread": -3.0,
+     "total": 57.5
+    },
+    {
+     "t": "2026-11-29T15:00:56.691350+00:00",
+     "label": "Sun",
+     "spread": -3.0,
+     "total": 58.5
+    },
+    {
+     "t": "2026-12-01T04:29:18.884042+00:00",
+     "label": "Mon",
+     "spread": -3.5,
+     "total": 57.5
+    },
+    {
+     "t": "2026-12-02T12:17:48.909441+00:00",
+     "label": "Wed",
+     "spread": -3.5,
+     "total": 56.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -3.0,
+     "total": 56.5
+    }
+   ],
+   "locked": {
+    "text": "Wake Forest +3.0",
+    "at": "2026-11-29T15:00:56.691350+00:00",
+    "edge": 2.8,
+    "line_text": "Miami \u22123.0"
+   },
+   "edge": 3.0,
+   "our_pick": null,
+   "pick": {
+    "team": "Wake Forest",
+    "line": 3.0,
+    "text": "Wake Forest +3.0",
+    "strong": false,
+    "caution": false
+   },
+   "winner": "Miami",
+   "total_pick": "Over 56.5",
+   "weather": {
+    "dome": false,
+    "temp": 71.8,
+    "wind": 6.9,
+    "gust": 6.9,
+    "rain": 0.0,
+    "code": 3,
+    "night": false,
+    "kind": "actual",
+    "updated": "cfbd"
+   },
+   "qb": {
+    "home": {
+     "name": "Darian Mensah",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    },
+    "away": {
+     "name": "Giovanni Lopez",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    }
+   }
+  },
+  {
    "id": 401869545,
    "kickoff": "2026-12-05T21:00:00+00:00",
    "time_tbd": false,
@@ -910,41 +945,41 @@
    "home": {
     "team": "Georgia",
     "record": "11\u20131",
-    "proj": 29.7,
+    "proj": 30.0,
     "rating": 21.6,
     "conf": "SEC"
    },
    "away": {
     "team": "Texas",
     "record": "10\u20132",
-    "proj": 17.3,
+    "proj": 17.1,
     "rating": 15.8,
     "conf": "SEC"
    },
    "market": {
     "spread": -8.5,
     "spread_open": -9.5,
-    "total": 44.5,
+    "total": 43.5,
     "line_move": -1.0,
     "total_open": 44.5,
     "provider": "DraftKings",
     "line_text": "Georgia \u22128.5"
    },
    "model": {
-    "margin": 12.4,
-    "total": 47.0,
-    "line_text": "Georgia \u221212.4",
+    "margin": 12.9,
+    "total": 47.1,
+    "line_text": "Georgia \u221212.9",
     "rating_margin": 5.8
    },
    "moneyline": {
     "home": -345.0,
     "away": 275.0,
-    "win_chance": 77.3,
+    "win_chance": 78.1,
     "value": null
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 0.0,
+   "total_move": -1.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -966,10 +1001,16 @@
      "total": 44.5
     },
     {
+     "t": "2026-12-02T17:59:49.401051+00:00",
+     "label": "Wed",
+     "spread": -8.5,
+     "total": 44.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": -8.5,
-     "total": 44.5
+     "total": 43.5
     }
    ],
    "locked": {
@@ -978,7 +1019,7 @@
     "edge": 3.7,
     "line_text": "Georgia \u22129.5"
    },
-   "edge": 3.9,
+   "edge": 4.4,
    "our_pick": null,
    "pick": {
     "team": "Georgia",
@@ -988,7 +1029,7 @@
     "caution": false
    },
    "winner": "Georgia",
-   "total_pick": "Over 44.5",
+   "total_pick": "Over 43.5",
    "weather": {
     "dome": true,
     "temp": 70.0,
@@ -1030,44 +1071,44 @@
    "home": {
     "team": "Indiana",
     "record": "10\u20132",
-    "proj": 30.5,
+    "proj": 33.9,
     "rating": 13.5,
     "conf": "Big Ten"
    },
    "away": {
     "team": "UCLA",
     "record": "10\u20132",
-    "proj": 14.6,
+    "proj": 11.2,
     "rating": 3.9,
     "conf": "Big Ten"
    },
    "market": {
-    "spread": 14.0,
+    "spread": -14.0,
     "spread_open": 13.5,
     "total": 38.5,
-    "line_move": -0.5,
+    "line_move": 27.5,
     "total_open": 39.5,
     "provider": "DraftKings",
-    "line_text": "Indiana +14.0"
+    "line_text": "Indiana \u221214.0"
    },
    "model": {
-    "margin": 15.9,
-    "total": 45.0,
-    "line_text": "Indiana \u221215.9",
+    "margin": 22.7,
+    "total": 45.1,
+    "line_text": "Indiana \u221222.7",
     "rating_margin": 9.6
    },
    "moneyline": {
-    "home": 500.0,
-    "away": -700.0,
-    "win_chance": 83.1,
+    "home": -650.0,
+    "away": 470.0,
+    "win_chance": 91.4,
     "value": {
      "team": "Indiana",
-     "odds": 500.0,
-     "gap": 67.1
+     "odds": -650.0,
+     "gap": 8.2
     }
    },
    "splits": null,
-   "bet_early": true,
+   "bet_early": false,
    "total_move": -1.0,
    "total_bet_early": false,
    "line_history": [
@@ -1084,9 +1125,15 @@
      "total": null
     },
     {
+     "t": "2026-11-30T04:02:10.500538+00:00",
+     "label": "Sun",
+     "spread": 14.0,
+     "total": 38.5
+    },
+    {
      "t": "now",
      "label": "Now",
-     "spread": 14.0,
+     "spread": -14.0,
      "total": 38.5
     }
    ],
@@ -1096,12 +1143,12 @@
     "edge": 3.5,
     "line_text": "Indiana +14.0"
    },
-   "edge": 29.9,
+   "edge": 8.7,
    "our_pick": null,
    "pick": {
     "team": "Indiana",
-    "line": 14.0,
-    "text": "Indiana +14.0",
+    "line": -14.0,
+    "text": "Indiana \u221214.0",
     "strong": false,
     "caution": true
    },
@@ -1124,8 +1171,8 @@
      "status": "unknown",
      "note": null,
      "if_out": {
-      "home": 29.4,
-      "away": 14.6
+      "home": 32.8,
+      "away": 11.3
      },
      "auto": false,
      "news": {
@@ -1146,9 +1193,24 @@
      "name": "Ty Dieffenbach",
      "status": "unknown",
      "note": null,
-     "if_out": null,
+     "if_out": {
+      "home": 33.7,
+      "away": 11.0
+     },
      "auto": false,
-     "news": null
+     "news": {
+      "suggested": "questionable",
+      "qb": "Ty Dieffenbach",
+      "headline": "UCLA QB Ty Dieffenbach Questionable vs. USC Stream of NCAA Football",
+      "confirmed": false,
+      "evidence": [
+       "CBS Sports: UCLA QB Ty Dieffenbach Questionable vs. USC Stream of NCAA Football"
+      ],
+      "missed_last": false,
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDZUMzNna1VfeFJMb0t3NFV2b1FMTlVCX1preUZob1draWpBZWFCTklScnpDaWRrM1V4T25FUWJtajEtYkNKNW9UTTlpQmkyYkJuQmxGMGc2TGdNS1h2Ykh1eWplbHh6TzQtOUtmVmtNbE9LU04wemg3Y29uREM5Sk8zWHluQ1JtUzU1OGE1NGpDMlpQcXJJODVrc2pUZw?oc=5",
+      "source": "CBS Sports",
+      "published": "2026-11-30T05:19:52+00:00"
+     }
     }
    }
   },
@@ -1163,40 +1225,40 @@
    "home": {
     "team": "UTSA",
     "record": "10\u20132",
-    "proj": 34.7,
+    "proj": 34.4,
     "rating": 1.7,
     "conf": "American Athletic"
    },
    "away": {
     "team": "North Texas",
     "record": "8\u20134",
-    "proj": 31.0,
+    "proj": 31.4,
     "rating": 1.4,
     "conf": "American Athletic"
    },
    "market": {
-    "spread": -7.0,
+    "spread": -6.5,
     "spread_open": -7.5,
     "total": 54.5,
-    "line_move": -0.5,
+    "line_move": -1.0,
     "total_open": 53.5,
     "provider": "DraftKings",
-    "line_text": "UTSA \u22127.0"
+    "line_text": "UTSA \u22126.5"
    },
    "model": {
-    "margin": 3.7,
+    "margin": 3.0,
     "total": 65.8,
-    "line_text": "UTSA \u22123.7",
+    "line_text": "UTSA \u22123.0",
     "rating_margin": 3.3
    },
    "moneyline": {
-    "home": -278.0,
-    "away": 225.0,
-    "win_chance": 58.8,
+    "home": -265.0,
+    "away": 215.0,
+    "win_chance": 57.1,
     "value": {
      "team": "North Texas",
-     "odds": 225.0,
-     "gap": 11.8
+     "odds": 215.0,
+     "gap": 12.5
     }
    },
    "splits": null,
@@ -1223,9 +1285,15 @@
      "total": 54.5
     },
     {
+     "t": "2026-12-01T20:03:09.809007+00:00",
+     "label": "Tue",
+     "spread": -7.0,
+     "total": 54.5
+    },
+    {
      "t": "now",
      "label": "Now",
-     "spread": -7.0,
+     "spread": -6.5,
      "total": 54.5
     }
    ],
@@ -1235,12 +1303,12 @@
     "edge": 3.8,
     "line_text": "UTSA \u22127.5"
    },
-   "edge": 3.3,
+   "edge": 3.5,
    "our_pick": null,
    "pick": {
     "team": "North Texas",
-    "line": 7.0,
-    "text": "North Texas +7.0",
+    "line": 6.5,
+    "text": "North Texas +6.5",
     "strong": true,
     "caution": false
    },
