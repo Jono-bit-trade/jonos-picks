@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T10:20:25.505811+00:00",
+ "updated": "2026-12-05T21:45:28.564231+00:00",
  "season": 2026,
- "avg_points": 25.68,
+ "avg_points": 25.67,
  "home_edge": 3.05,
  "teams": [
   {
@@ -9,8 +9,8 @@
    "rank": 1,
    "conf": "SEC",
    "record": "11\u20131",
-   "overall": 21.51,
-   "offense": 35.62,
+   "overall": 21.5,
+   "offense": 35.61,
    "defense": 14.11,
    "games": 12
   },
@@ -19,8 +19,8 @@
    "rank": 2,
    "conf": "FBS Independents",
    "record": "11\u20131",
-   "overall": 19.5,
-   "offense": 35.37,
+   "overall": 19.46,
+   "offense": 35.33,
    "defense": 15.87,
    "games": 12
   },
@@ -29,9 +29,9 @@
    "rank": 3,
    "conf": "Big Ten",
    "record": "8\u20134",
-   "overall": 16.88,
-   "offense": 33.66,
-   "defense": 16.79,
+   "overall": 16.86,
+   "offense": 33.64,
+   "defense": 16.78,
    "games": 12
   },
   {
@@ -39,49 +39,49 @@
    "rank": 4,
    "conf": "SEC",
    "record": "10\u20132",
-   "overall": 15.72,
-   "offense": 31.17,
+   "overall": 15.71,
+   "offense": 31.16,
    "defense": 15.45,
    "games": 12
   },
   {
-   "team": "Miami",
+   "team": "Oregon",
    "rank": 5,
-   "conf": "ACC",
-   "record": "11\u20131",
-   "overall": 15.58,
-   "offense": 35.56,
-   "defense": 19.99,
+   "conf": "Big Ten",
+   "record": "8\u20134",
+   "overall": 15.33,
+   "offense": 34.33,
+   "defense": 19.0,
    "games": 12
   },
   {
-   "team": "Oregon",
+   "team": "Miami",
    "rank": 6,
-   "conf": "Big Ten",
-   "record": "8\u20134",
-   "overall": 15.32,
-   "offense": 34.33,
-   "defense": 19.01,
-   "games": 12
+   "conf": "ACC",
+   "record": "11\u20132",
+   "overall": 15.29,
+   "offense": 35.67,
+   "defense": 20.37,
+   "games": 13
   },
   {
    "team": "Wake Forest",
    "rank": 7,
    "conf": "ACC",
-   "record": "11\u20131",
-   "overall": 14.33,
-   "offense": 33.48,
-   "defense": 19.15,
-   "games": 12
+   "record": "12\u20131",
+   "overall": 14.54,
+   "offense": 33.84,
+   "defense": 19.29,
+   "games": 13
   },
   {
    "team": "Utah",
    "rank": 8,
    "conf": "Big 12",
    "record": "13\u20130",
-   "overall": 14.33,
-   "offense": 35.67,
-   "defense": 21.34,
+   "overall": 14.31,
+   "offense": 35.66,
+   "defense": 21.35,
    "games": 13
   },
   {
@@ -89,9 +89,9 @@
    "rank": 9,
    "conf": "Big Ten",
    "record": "10\u20132",
-   "overall": 13.48,
-   "offense": 30.48,
-   "defense": 17.0,
+   "overall": 13.47,
+   "offense": 30.49,
+   "defense": 17.02,
    "games": 12
   },
   {
@@ -99,8 +99,8 @@
    "rank": 10,
    "conf": "SEC",
    "record": "9\u20133",
-   "overall": 12.74,
-   "offense": 31.93,
+   "overall": 12.72,
+   "offense": 31.91,
    "defense": 19.19,
    "games": 12
   },
@@ -109,9 +109,9 @@
    "rank": 11,
    "conf": "SEC",
    "record": "10\u20132",
-   "overall": 12.6,
-   "offense": 31.48,
-   "defense": 18.89,
+   "overall": 12.59,
+   "offense": 31.49,
+   "defense": 18.9,
    "games": 12
   },
   {
@@ -119,9 +119,9 @@
    "rank": 12,
    "conf": "Big Ten",
    "record": "10\u20132",
-   "overall": 12.31,
-   "offense": 28.38,
-   "defense": 16.07,
+   "overall": 12.29,
+   "offense": 28.37,
+   "defense": 16.08,
    "games": 12
   },
   {
@@ -130,7 +130,7 @@
    "conf": "Big 12",
    "record": "11\u20132",
    "overall": 12.11,
-   "offense": 34.26,
+   "offense": 34.25,
    "defense": 22.15,
    "games": 13
   },
@@ -139,9 +139,9 @@
    "rank": 14,
    "conf": "Big Ten",
    "record": "9\u20133",
-   "overall": 12.04,
-   "offense": 33.16,
-   "defense": 21.12,
+   "overall": 12.03,
+   "offense": 33.14,
+   "defense": 21.11,
    "games": 12
   },
   {
@@ -149,9 +149,9 @@
    "rank": 15,
    "conf": "SEC",
    "record": "8\u20134",
-   "overall": 10.93,
-   "offense": 34.05,
-   "defense": 23.12,
+   "overall": 10.91,
+   "offense": 34.04,
+   "defense": 23.13,
    "games": 12
   },
   {
@@ -160,8 +160,8 @@
    "conf": "Big 12",
    "record": "10\u20132",
    "overall": 10.64,
-   "offense": 29.73,
-   "defense": 19.09,
+   "offense": 29.72,
+   "defense": 19.08,
    "games": 12
   },
   {
@@ -169,7 +169,7 @@
    "rank": 17,
    "conf": "SEC",
    "record": "7\u20135",
-   "overall": 9.19,
+   "overall": 9.18,
    "offense": 28.77,
    "defense": 19.58,
    "games": 12
@@ -180,8 +180,8 @@
    "conf": "SEC",
    "record": "8\u20134",
    "overall": 8.98,
-   "offense": 27.16,
-   "defense": 18.18,
+   "offense": 27.15,
+   "defense": 18.17,
    "games": 12
   },
   {
@@ -189,9 +189,9 @@
    "rank": 19,
    "conf": "ACC",
    "record": "8\u20134",
-   "overall": 8.94,
-   "offense": 31.69,
-   "defense": 22.75,
+   "overall": 8.95,
+   "offense": 31.68,
+   "defense": 22.73,
    "games": 12
   },
   {
@@ -200,7 +200,7 @@
    "conf": "Big 12",
    "record": "9\u20133",
    "overall": 8.8,
-   "offense": 31.64,
+   "offense": 31.63,
    "defense": 22.83,
    "games": 12
   },
@@ -219,8 +219,8 @@
    "rank": 22,
    "conf": "Big Ten",
    "record": "7\u20135",
-   "overall": 6.95,
-   "offense": 27.72,
+   "overall": 6.93,
+   "offense": 27.7,
    "defense": 20.77,
    "games": 12
   },
@@ -229,8 +229,8 @@
    "rank": 23,
    "conf": "Big Ten",
    "record": "7\u20135",
-   "overall": 6.57,
-   "offense": 26.86,
+   "overall": 6.54,
+   "offense": 26.83,
    "defense": 20.29,
    "games": 12
   },
@@ -240,8 +240,8 @@
    "conf": "SEC",
    "record": "7\u20135",
    "overall": 6.42,
-   "offense": 29.21,
-   "defense": 22.8,
+   "offense": 29.2,
+   "defense": 22.78,
    "games": 12
   },
   {
@@ -249,8 +249,8 @@
    "rank": 25,
    "conf": "Pac-12",
    "record": "11\u20132",
-   "overall": 6.22,
-   "offense": 31.75,
+   "overall": 6.21,
+   "offense": 31.74,
    "defense": 25.53,
    "games": 13
   },
@@ -259,8 +259,8 @@
    "rank": 26,
    "conf": "Big Ten",
    "record": "8\u20134",
-   "overall": 6.13,
-   "offense": 24.07,
+   "overall": 6.1,
+   "offense": 24.05,
    "defense": 17.95,
    "games": 12
   },
@@ -269,8 +269,8 @@
    "rank": 27,
    "conf": "SEC",
    "record": "8\u20134",
-   "overall": 6.0,
-   "offense": 28.03,
+   "overall": 5.99,
+   "offense": 28.02,
    "defense": 22.03,
    "games": 12
   },
@@ -279,8 +279,8 @@
    "rank": 28,
    "conf": "Big 12",
    "record": "9\u20133",
-   "overall": 5.93,
-   "offense": 29.76,
+   "overall": 5.91,
+   "offense": 29.75,
    "defense": 23.83,
    "games": 12
   },
@@ -289,9 +289,9 @@
    "rank": 29,
    "conf": "Sun Belt",
    "record": "9\u20134",
-   "overall": 5.84,
-   "offense": 28.52,
-   "defense": 22.68,
+   "overall": 5.8,
+   "offense": 28.49,
+   "defense": 22.69,
    "games": 13
   },
   {
@@ -299,9 +299,9 @@
    "rank": 30,
    "conf": "Big Ten",
    "record": "7\u20135",
-   "overall": 5.69,
-   "offense": 28.16,
-   "defense": 22.47,
+   "overall": 5.7,
+   "offense": 28.18,
+   "defense": 22.48,
    "games": 12
   },
   {
@@ -309,29 +309,29 @@
    "rank": 31,
    "conf": "Sun Belt",
    "record": "9\u20133",
-   "overall": 5.69,
-   "offense": 31.18,
-   "defense": 25.5,
-   "games": 12
-  },
-  {
-   "team": "Duke",
-   "rank": 32,
-   "conf": "ACC",
-   "record": "7\u20135",
-   "overall": 5.36,
-   "offense": 27.7,
-   "defense": 22.34,
+   "overall": 5.67,
+   "offense": 31.16,
+   "defense": 25.49,
    "games": 12
   },
   {
    "team": "Texas A&M",
-   "rank": 33,
+   "rank": 32,
    "conf": "SEC",
    "record": "4\u20138",
-   "overall": 5.32,
-   "offense": 25.09,
-   "defense": 19.77,
+   "overall": 5.34,
+   "offense": 25.1,
+   "defense": 19.76,
+   "games": 12
+  },
+  {
+   "team": "Duke",
+   "rank": 33,
+   "conf": "ACC",
+   "record": "7\u20135",
+   "overall": 5.33,
+   "offense": 27.66,
+   "defense": 22.33,
    "games": 12
   },
   {
@@ -359,9 +359,9 @@
    "rank": 36,
    "conf": "Pac-12",
    "record": "7\u20135",
-   "overall": 4.88,
+   "overall": 4.89,
    "offense": 33.58,
-   "defense": 28.7,
+   "defense": 28.69,
    "games": 12
   },
   {
@@ -369,9 +369,9 @@
    "rank": 37,
    "conf": "Conference USA",
    "record": "11\u20132",
-   "overall": 4.82,
-   "offense": 27.7,
-   "defense": 22.89,
+   "overall": 4.81,
+   "offense": 27.68,
+   "defense": 22.88,
    "games": 13
   },
   {
@@ -379,8 +379,8 @@
    "rank": 38,
    "conf": "Mountain West",
    "record": "11\u20132",
-   "overall": 4.3,
-   "offense": 26.56,
+   "overall": 4.28,
+   "offense": 26.53,
    "defense": 22.25,
    "games": 13
   },
@@ -389,9 +389,9 @@
    "rank": 39,
    "conf": "ACC",
    "record": "7\u20135",
-   "overall": 4.11,
-   "offense": 28.96,
-   "defense": 24.85,
+   "overall": 4.13,
+   "offense": 28.95,
+   "defense": 24.82,
    "games": 12
   },
   {
@@ -399,8 +399,8 @@
    "rank": 40,
    "conf": "SEC",
    "record": "6\u20136",
-   "overall": 3.9,
-   "offense": 27.21,
+   "overall": 3.87,
+   "offense": 27.18,
    "defense": 23.31,
    "games": 12
   },
@@ -409,9 +409,9 @@
    "rank": 41,
    "conf": "Big Ten",
    "record": "10\u20132",
-   "overall": 3.88,
+   "overall": 3.86,
    "offense": 25.87,
-   "defense": 22.0,
+   "defense": 22.01,
    "games": 12
   },
   {
@@ -420,8 +420,8 @@
    "conf": "ACC",
    "record": "7\u20135",
    "overall": 3.47,
-   "offense": 26.11,
-   "defense": 22.64,
+   "offense": 26.1,
+   "defense": 22.63,
    "games": 12
   },
   {
@@ -429,7 +429,7 @@
    "rank": 43,
    "conf": "ACC",
    "record": "8\u20134",
-   "overall": 3.07,
+   "overall": 3.06,
    "offense": 23.03,
    "defense": 19.96,
    "games": 12
@@ -439,9 +439,9 @@
    "rank": 44,
    "conf": "ACC",
    "record": "6\u20136",
-   "overall": 2.82,
-   "offense": 25.69,
-   "defense": 22.86,
+   "overall": 2.79,
+   "offense": 25.65,
+   "defense": 22.87,
    "games": 12
   },
   {
@@ -459,9 +459,9 @@
    "rank": 46,
    "conf": "Big Ten",
    "record": "6\u20136",
-   "overall": 2.47,
+   "overall": 2.48,
    "offense": 22.75,
-   "defense": 20.28,
+   "defense": 20.27,
    "games": 12
   },
   {
@@ -469,8 +469,8 @@
    "rank": 47,
    "conf": "Big 12",
    "record": "5\u20137",
-   "overall": 2.46,
-   "offense": 24.63,
+   "overall": 2.47,
+   "offense": 24.64,
    "defense": 22.17,
    "games": 12
   },
@@ -478,19 +478,19 @@
    "team": "Toledo",
    "rank": 48,
    "conf": "Mid-American",
-   "record": "10\u20132",
-   "overall": 2.41,
-   "offense": 26.74,
-   "defense": 24.33,
-   "games": 12
+   "record": "11\u20132",
+   "overall": 2.03,
+   "offense": 26.03,
+   "defense": 24.0,
+   "games": 13
   },
   {
    "team": "Oklahoma State",
    "rank": 49,
    "conf": "Big 12",
    "record": "8\u20134",
-   "overall": 1.79,
-   "offense": 31.83,
+   "overall": 1.76,
+   "offense": 31.8,
    "defense": 30.04,
    "games": 12
   },
@@ -499,9 +499,9 @@
    "rank": 50,
    "conf": "Big 12",
    "record": "4\u20138",
-   "overall": 1.76,
-   "offense": 28.07,
-   "defense": 26.3,
+   "overall": 1.75,
+   "offense": 28.06,
+   "defense": 26.32,
    "games": 12
   },
   {
@@ -511,7 +511,7 @@
    "record": "6\u20136",
    "overall": 1.7,
    "offense": 25.99,
-   "defense": 24.3,
+   "defense": 24.29,
    "games": 12
   },
   {
@@ -519,8 +519,8 @@
    "rank": 52,
    "conf": "American Athletic",
    "record": "10\u20132",
-   "overall": 1.67,
-   "offense": 28.3,
+   "overall": 1.66,
+   "offense": 28.29,
    "defense": 26.63,
    "games": 12
   },
@@ -529,9 +529,9 @@
    "rank": 53,
    "conf": "Mid-American",
    "record": "8\u20134",
-   "overall": 1.63,
-   "offense": 25.45,
-   "defense": 23.82,
+   "overall": 1.64,
+   "offense": 25.49,
+   "defense": 23.85,
    "games": 12
   },
   {
@@ -539,9 +539,9 @@
    "rank": 54,
    "conf": "American Athletic",
    "record": "8\u20134",
-   "overall": 1.36,
-   "offense": 31.77,
-   "defense": 30.41,
+   "overall": 1.34,
+   "offense": 31.76,
+   "defense": 30.42,
    "games": 12
   },
   {
@@ -549,9 +549,9 @@
    "rank": 55,
    "conf": "SEC",
    "record": "8\u20134",
-   "overall": 1.15,
-   "offense": 25.56,
-   "defense": 24.41,
+   "overall": 1.13,
+   "offense": 25.54,
+   "defense": 24.4,
    "games": 12
   },
   {
@@ -570,8 +570,8 @@
    "conf": "ACC",
    "record": "5\u20137",
    "overall": 0.51,
-   "offense": 25.97,
-   "defense": 25.46,
+   "offense": 25.96,
+   "defense": 25.45,
    "games": 12
   },
   {
@@ -579,7 +579,7 @@
    "rank": 58,
    "conf": "Conference USA",
    "record": "10\u20133",
-   "overall": 0.43,
+   "overall": 0.44,
    "offense": 24.26,
    "defense": 23.83,
    "games": 13
@@ -590,8 +590,8 @@
    "conf": "Sun Belt",
    "record": "9\u20133",
    "overall": 0.37,
-   "offense": 27.45,
-   "defense": 27.08,
+   "offense": 27.44,
+   "defense": 27.07,
    "games": 12
   },
   {
@@ -599,9 +599,9 @@
    "rank": 60,
    "conf": "American Athletic",
    "record": "8\u20134",
-   "overall": 0.32,
-   "offense": 32.03,
-   "defense": 31.72,
+   "overall": 0.31,
+   "offense": 32.02,
+   "defense": 31.71,
    "games": 12
   },
   {
@@ -609,9 +609,9 @@
    "rank": 61,
    "conf": "American Athletic",
    "record": "7\u20135",
-   "overall": 0.18,
-   "offense": 26.19,
-   "defense": 26.01,
+   "overall": 0.15,
+   "offense": 26.17,
+   "defense": 26.02,
    "games": 12
   },
   {
@@ -620,8 +620,8 @@
    "conf": "Big 12",
    "record": "6\u20136",
    "overall": 0.15,
-   "offense": 25.42,
-   "defense": 25.27,
+   "offense": 25.41,
+   "defense": 25.26,
    "games": 12
   },
   {
@@ -629,9 +629,9 @@
    "rank": 63,
    "conf": "American Athletic",
    "record": "8\u20134",
-   "overall": 0.01,
-   "offense": 29.85,
-   "defense": 29.83,
+   "overall": 0.02,
+   "offense": 29.84,
+   "defense": 29.82,
    "games": 12
   },
   {
@@ -639,9 +639,9 @@
    "rank": 64,
    "conf": "ACC",
    "record": "5\u20137",
-   "overall": -0.26,
-   "offense": 26.25,
-   "defense": 26.51,
+   "overall": -0.22,
+   "offense": 26.27,
+   "defense": 26.49,
    "games": 12
   },
   {
@@ -649,8 +649,8 @@
    "rank": 65,
    "conf": "Mountain West",
    "record": "10\u20133",
-   "overall": -0.27,
-   "offense": 24.65,
+   "overall": -0.28,
+   "offense": 24.64,
    "defense": 24.92,
    "games": 13
   },
@@ -659,9 +659,9 @@
    "rank": 66,
    "conf": "American Athletic",
    "record": "6\u20135",
-   "overall": -0.48,
-   "offense": 24.12,
-   "defense": 24.6,
+   "overall": -0.49,
+   "offense": 24.11,
+   "defense": 24.61,
    "games": 11
   },
   {
@@ -669,9 +669,9 @@
    "rank": 67,
    "conf": "Big 12",
    "record": "6\u20136",
-   "overall": -0.57,
-   "offense": 26.39,
-   "defense": 26.97,
+   "overall": -0.58,
+   "offense": 26.38,
+   "defense": 26.96,
    "games": 12
   },
   {
@@ -679,8 +679,8 @@
    "rank": 68,
    "conf": "ACC",
    "record": "6\u20136",
-   "overall": -0.65,
-   "offense": 25.05,
+   "overall": -0.67,
+   "offense": 25.03,
    "defense": 25.7,
    "games": 12
   },
@@ -689,8 +689,8 @@
    "rank": 69,
    "conf": "Big Ten",
    "record": "6\u20136",
-   "overall": -0.73,
-   "offense": 23.63,
+   "overall": -0.74,
+   "offense": 23.62,
    "defense": 24.36,
    "games": 12
   },
@@ -699,7 +699,7 @@
    "rank": 70,
    "conf": "SEC",
    "record": "4\u20138",
-   "overall": -0.78,
+   "overall": -0.77,
    "offense": 25.36,
    "defense": 26.14,
    "games": 12
@@ -709,9 +709,9 @@
    "rank": 71,
    "conf": "Pac-12",
    "record": "6\u20137",
-   "overall": -0.85,
-   "offense": 24.05,
-   "defense": 24.9,
+   "overall": -0.86,
+   "offense": 24.06,
+   "defense": 24.92,
    "games": 13
   },
   {
@@ -720,7 +720,7 @@
    "conf": "Pac-12",
    "record": "6\u20136",
    "overall": -0.9,
-   "offense": 24.63,
+   "offense": 24.62,
    "defense": 25.52,
    "games": 12
   },
@@ -729,8 +729,8 @@
    "rank": 73,
    "conf": "Big 12",
    "record": "6\u20136",
-   "overall": -1.01,
-   "offense": 26.33,
+   "overall": -1.04,
+   "offense": 26.3,
    "defense": 27.34,
    "games": 12
   },
@@ -739,9 +739,9 @@
    "rank": 74,
    "conf": "American Athletic",
    "record": "7\u20135",
-   "overall": -1.15,
+   "overall": -1.14,
    "offense": 25.28,
-   "defense": 26.43,
+   "defense": 26.42,
    "games": 12
   },
   {
@@ -750,8 +750,8 @@
    "conf": "Big Ten",
    "record": "4\u20138",
    "overall": -1.33,
-   "offense": 25.9,
-   "defense": 27.23,
+   "offense": 25.89,
+   "defense": 27.22,
    "games": 12
   },
   {
@@ -759,9 +759,9 @@
    "rank": 76,
    "conf": "Mountain West",
    "record": "8\u20134",
-   "overall": -1.36,
-   "offense": 26.35,
-   "defense": 27.7,
+   "overall": -1.35,
+   "offense": 26.34,
+   "defense": 27.69,
    "games": 12
   },
   {
@@ -771,7 +771,7 @@
    "record": "9\u20133",
    "overall": -1.37,
    "offense": 25.24,
-   "defense": 26.62,
+   "defense": 26.61,
    "games": 12
   },
   {
@@ -779,9 +779,9 @@
    "rank": 78,
    "conf": "Mid-American",
    "record": "8\u20134",
-   "overall": -1.57,
-   "offense": 25.61,
-   "defense": 27.18,
+   "overall": -1.58,
+   "offense": 25.63,
+   "defense": 27.21,
    "games": 12
   },
   {
@@ -789,8 +789,8 @@
    "rank": 79,
    "conf": "FBS Independents",
    "record": "7\u20135",
-   "overall": -1.74,
-   "offense": 26.91,
+   "overall": -1.75,
+   "offense": 26.9,
    "defense": 28.65,
    "games": 12
   },
@@ -799,9 +799,9 @@
    "rank": 80,
    "conf": "Big 12",
    "record": "4\u20138",
-   "overall": -1.78,
+   "overall": -1.75,
    "offense": 26.16,
-   "defense": 27.93,
+   "defense": 27.92,
    "games": 12
   },
   {
@@ -809,9 +809,9 @@
    "rank": 81,
    "conf": "SEC",
    "record": "4\u20138",
-   "overall": -2.03,
-   "offense": 24.27,
-   "defense": 26.3,
+   "overall": -2.01,
+   "offense": 24.28,
+   "defense": 26.29,
    "games": 12
   },
   {
@@ -819,9 +819,9 @@
    "rank": 82,
    "conf": "Mid-American",
    "record": "8\u20134",
-   "overall": -2.38,
-   "offense": 23.85,
-   "defense": 26.23,
+   "overall": -2.34,
+   "offense": 23.88,
+   "defense": 26.22,
    "games": 12
   },
   {
@@ -830,7 +830,7 @@
    "conf": "Pac-12",
    "record": "5\u20137",
    "overall": -2.58,
-   "offense": 21.74,
+   "offense": 21.75,
    "defense": 24.32,
    "games": 12
   },
@@ -850,8 +850,8 @@
    "conf": "ACC",
    "record": "6\u20136",
    "overall": -2.78,
-   "offense": 25.55,
-   "defense": 28.32,
+   "offense": 25.53,
+   "defense": 28.31,
    "games": 12
   },
   {
@@ -859,9 +859,9 @@
    "rank": 86,
    "conf": "Big 12",
    "record": "6\u20136",
-   "overall": -2.86,
-   "offense": 26.57,
-   "defense": 29.43,
+   "overall": -2.85,
+   "offense": 26.56,
+   "defense": 29.41,
    "games": 12
   },
   {
@@ -869,8 +869,8 @@
    "rank": 87,
    "conf": "Big 12",
    "record": "5\u20137",
-   "overall": -2.87,
-   "offense": 24.56,
+   "overall": -2.88,
+   "offense": 24.55,
    "defense": 27.43,
    "games": 12
   },
@@ -880,8 +880,8 @@
    "conf": "Big 12",
    "record": "5\u20137",
    "overall": -3.02,
-   "offense": 28.72,
-   "defense": 31.73,
+   "offense": 28.71,
+   "defense": 31.72,
    "games": 12
   },
   {
@@ -899,9 +899,9 @@
    "rank": 90,
    "conf": "Big Ten",
    "record": "4\u20138",
-   "overall": -3.12,
-   "offense": 22.6,
-   "defense": 25.72,
+   "overall": -3.13,
+   "offense": 22.61,
+   "defense": 25.74,
    "games": 12
   },
   {
@@ -909,9 +909,9 @@
    "rank": 91,
    "conf": "Sun Belt",
    "record": "7\u20135",
-   "overall": -3.26,
+   "overall": -3.25,
    "offense": 26.52,
-   "defense": 29.78,
+   "defense": 29.77,
    "games": 12
   },
   {
@@ -919,9 +919,9 @@
    "rank": 92,
    "conf": "SEC",
    "record": "5\u20137",
-   "overall": -3.5,
-   "offense": 24.8,
-   "defense": 28.31,
+   "overall": -3.48,
+   "offense": 24.82,
+   "defense": 28.29,
    "games": 12
   },
   {
@@ -929,59 +929,59 @@
    "rank": 93,
    "conf": "ACC",
    "record": "7\u20135",
-   "overall": -4.12,
-   "offense": 24.95,
-   "defense": 29.07,
-   "games": 12
-  },
-  {
-   "team": "Delaware",
-   "rank": 94,
-   "conf": "Conference USA",
-   "record": "6\u20136",
-   "overall": -4.34,
-   "offense": 26.1,
-   "defense": 30.44,
-   "games": 12
-  },
-  {
-   "team": "Rutgers",
-   "rank": 95,
-   "conf": "Big Ten",
-   "record": "3\u20139",
-   "overall": -4.35,
-   "offense": 25.36,
-   "defense": 29.72,
-   "games": 12
-  },
-  {
-   "team": "Navy",
-   "rank": 96,
-   "conf": "American Athletic",
-   "record": "5\u20136",
-   "overall": -4.38,
-   "offense": 25.37,
-   "defense": 29.75,
-   "games": 11
-  },
-  {
-   "team": "East Carolina",
-   "rank": 97,
-   "conf": "American Athletic",
-   "record": "7\u20135",
-   "overall": -4.45,
-   "offense": 20.54,
-   "defense": 24.99,
+   "overall": -4.1,
+   "offense": 24.94,
+   "defense": 29.04,
    "games": 12
   },
   {
    "team": "Buffalo",
-   "rank": 98,
+   "rank": 94,
    "conf": "Mid-American",
-   "record": "9\u20133",
-   "overall": -4.72,
-   "offense": 22.02,
-   "defense": 26.74,
+   "record": "9\u20134",
+   "overall": -4.32,
+   "offense": 21.73,
+   "defense": 26.05,
+   "games": 13
+  },
+  {
+   "team": "Delaware",
+   "rank": 95,
+   "conf": "Conference USA",
+   "record": "6\u20136",
+   "overall": -4.33,
+   "offense": 26.1,
+   "defense": 30.43,
+   "games": 12
+  },
+  {
+   "team": "Rutgers",
+   "rank": 96,
+   "conf": "Big Ten",
+   "record": "3\u20139",
+   "overall": -4.35,
+   "offense": 25.36,
+   "defense": 29.71,
+   "games": 12
+  },
+  {
+   "team": "Navy",
+   "rank": 97,
+   "conf": "American Athletic",
+   "record": "5\u20136",
+   "overall": -4.38,
+   "offense": 25.36,
+   "defense": 29.74,
+   "games": 11
+  },
+  {
+   "team": "East Carolina",
+   "rank": 98,
+   "conf": "American Athletic",
+   "record": "7\u20135",
+   "overall": -4.43,
+   "offense": 20.56,
+   "defense": 24.99,
    "games": 12
   },
   {
@@ -990,8 +990,8 @@
    "conf": "Sun Belt",
    "record": "5\u20137",
    "overall": -4.77,
-   "offense": 26.1,
-   "defense": 30.87,
+   "offense": 26.09,
+   "defense": 30.86,
    "games": 12
   },
   {
@@ -999,9 +999,9 @@
    "rank": 100,
    "conf": "ACC",
    "record": "3\u20139",
-   "overall": -4.82,
-   "offense": 24.44,
-   "defense": 29.26,
+   "overall": -4.8,
+   "offense": 24.43,
+   "defense": 29.23,
    "games": 12
   },
   {
@@ -1009,9 +1009,9 @@
    "rank": 101,
    "conf": "Big Ten",
    "record": "3\u20139",
-   "overall": -4.89,
-   "offense": 25.02,
-   "defense": 29.91,
+   "overall": -4.88,
+   "offense": 25.01,
+   "defense": 29.88,
    "games": 12
   },
   {
@@ -1019,8 +1019,8 @@
    "rank": 102,
    "conf": "Mid-American",
    "record": "6\u20136",
-   "overall": -5.01,
-   "offense": 20.25,
+   "overall": -4.98,
+   "offense": 20.28,
    "defense": 25.26,
    "games": 12
   },
@@ -1029,9 +1029,9 @@
    "rank": 103,
    "conf": "Conference USA",
    "record": "6\u20136",
-   "overall": -5.26,
-   "offense": 23.56,
-   "defense": 28.82,
+   "overall": -5.27,
+   "offense": 23.54,
+   "defense": 28.81,
    "games": 12
   },
   {
@@ -1039,8 +1039,8 @@
    "rank": 104,
    "conf": "American Athletic",
    "record": "6\u20136",
-   "overall": -5.47,
-   "offense": 21.54,
+   "overall": -5.46,
+   "offense": 21.55,
    "defense": 27.01,
    "games": 12
   },
@@ -1049,29 +1049,29 @@
    "rank": 105,
    "conf": "American Athletic",
    "record": "6\u20136",
-   "overall": -5.54,
-   "offense": 20.45,
+   "overall": -5.53,
+   "offense": 20.46,
    "defense": 25.99,
    "games": 12
   },
   {
-   "team": "Hawai'i",
+   "team": "Wyoming",
    "rank": 106,
    "conf": "Mountain West",
-   "record": "4\u20138",
-   "overall": -5.69,
-   "offense": 20.05,
-   "defense": 25.74,
+   "record": "7\u20135",
+   "overall": -5.67,
+   "offense": 18.63,
+   "defense": 24.3,
    "games": 12
   },
   {
-   "team": "Wyoming",
+   "team": "Hawai'i",
    "rank": 107,
    "conf": "Mountain West",
-   "record": "7\u20135",
+   "record": "4\u20138",
    "overall": -5.69,
-   "offense": 18.62,
-   "defense": 24.31,
+   "offense": 20.04,
+   "defense": 25.73,
    "games": 12
   },
   {
@@ -1079,9 +1079,9 @@
    "rank": 108,
    "conf": "ACC",
    "record": "5\u20137",
-   "overall": -5.87,
-   "offense": 21.99,
-   "defense": 27.86,
+   "overall": -5.88,
+   "offense": 21.97,
+   "defense": 27.85,
    "games": 12
   },
   {
@@ -1089,8 +1089,8 @@
    "rank": 109,
    "conf": "Sun Belt",
    "record": "7\u20135",
-   "overall": -6.05,
-   "offense": 20.54,
+   "overall": -6.03,
+   "offense": 20.55,
    "defense": 26.58,
    "games": 12
   },
@@ -1099,9 +1099,9 @@
    "rank": 110,
    "conf": "Sun Belt",
    "record": "7\u20135",
-   "overall": -6.3,
+   "overall": -6.27,
    "offense": 22.93,
-   "defense": 29.23,
+   "defense": 29.21,
    "games": 12
   },
   {
@@ -1109,29 +1109,29 @@
    "rank": 111,
    "conf": "Conference USA",
    "record": "4\u20138",
-   "overall": -6.45,
-   "offense": 24.35,
-   "defense": 30.8,
-   "games": 12
-  },
-  {
-   "team": "Arkansas State",
-   "rank": 112,
-   "conf": "Sun Belt",
-   "record": "5\u20137",
-   "overall": -6.7,
-   "offense": 21.02,
-   "defense": 27.72,
+   "overall": -6.43,
+   "offense": 24.34,
+   "defense": 30.77,
    "games": 12
   },
   {
    "team": "Florida International",
-   "rank": 113,
+   "rank": 112,
    "conf": "Conference USA",
    "record": "5\u20137",
-   "overall": -6.71,
-   "offense": 19.95,
-   "defense": 26.67,
+   "overall": -6.68,
+   "offense": 19.98,
+   "defense": 26.66,
+   "games": 12
+  },
+  {
+   "team": "Arkansas State",
+   "rank": 113,
+   "conf": "Sun Belt",
+   "record": "5\u20137",
+   "overall": -6.69,
+   "offense": 21.03,
+   "defense": 27.72,
    "games": 12
   },
   {
@@ -1140,8 +1140,8 @@
    "conf": "Conference USA",
    "record": "7\u20135",
    "overall": -6.94,
-   "offense": 25.07,
-   "defense": 32.0,
+   "offense": 25.05,
+   "defense": 31.99,
    "games": 12
   },
   {
@@ -1151,7 +1151,7 @@
    "record": "5\u20137",
    "overall": -7.13,
    "offense": 18.52,
-   "defense": 25.64,
+   "defense": 25.65,
    "games": 12
   },
   {
@@ -1159,9 +1159,9 @@
    "rank": 116,
    "conf": "Sun Belt",
    "record": "4\u20138",
-   "overall": -7.22,
-   "offense": 25.6,
-   "defense": 32.81,
+   "overall": -7.24,
+   "offense": 25.58,
+   "defense": 32.82,
    "games": 12
   },
   {
@@ -1169,9 +1169,9 @@
    "rank": 117,
    "conf": "ACC",
    "record": "4\u20138",
-   "overall": -7.28,
-   "offense": 23.0,
-   "defense": 30.28,
+   "overall": -7.25,
+   "offense": 23.01,
+   "defense": 30.26,
    "games": 12
   },
   {
@@ -1179,8 +1179,8 @@
    "rank": 118,
    "conf": "American Athletic",
    "record": "3\u20139",
-   "overall": -8.22,
-   "offense": 22.81,
+   "overall": -8.21,
+   "offense": 22.82,
    "defense": 31.03,
    "games": 12
   },
@@ -1189,9 +1189,9 @@
    "rank": 119,
    "conf": "Mid-American",
    "record": "5\u20137",
-   "overall": -8.24,
-   "offense": 21.01,
-   "defense": 29.25,
+   "overall": -8.25,
+   "offense": 21.03,
+   "defense": 29.27,
    "games": 12
   },
   {
@@ -1199,8 +1199,8 @@
    "rank": 120,
    "conf": "Sun Belt",
    "record": "3\u20139",
-   "overall": -8.44,
-   "offense": 17.99,
+   "overall": -8.42,
+   "offense": 18.01,
    "defense": 26.43,
    "games": 12
   },
@@ -1210,8 +1210,8 @@
    "conf": "Mountain West",
    "record": "5\u20138",
    "overall": -8.73,
-   "offense": 19.92,
-   "defense": 28.65,
+   "offense": 19.91,
+   "defense": 28.64,
    "games": 13
   },
   {
@@ -1219,7 +1219,7 @@
    "rank": 122,
    "conf": "Sun Belt",
    "record": "4\u20138",
-   "overall": -9.16,
+   "overall": -9.15,
    "offense": 20.89,
    "defense": 30.04,
    "games": 12
@@ -1229,9 +1229,9 @@
    "rank": 123,
    "conf": "Sun Belt",
    "record": "4\u20138",
-   "overall": -9.29,
-   "offense": 18.62,
-   "defense": 27.91,
+   "overall": -9.24,
+   "offense": 18.64,
+   "defense": 27.89,
    "games": 12
   },
   {
@@ -1240,8 +1240,8 @@
    "conf": "Conference USA",
    "record": "4\u20138",
    "overall": -9.38,
-   "offense": 21.94,
-   "defense": 31.32,
+   "offense": 21.93,
+   "defense": 31.31,
    "games": 12
   },
   {
@@ -1249,9 +1249,9 @@
    "rank": 125,
    "conf": "American Athletic",
    "record": "2\u201310",
-   "overall": -10.16,
+   "overall": -10.14,
    "offense": 20.16,
-   "defense": 30.32,
+   "defense": 30.29,
    "games": 12
   },
   {
@@ -1259,9 +1259,9 @@
    "rank": 126,
    "conf": "Mid-American",
    "record": "3\u20139",
-   "overall": -10.38,
-   "offense": 17.51,
-   "defense": 27.89,
+   "overall": -10.37,
+   "offense": 17.56,
+   "defense": 27.93,
    "games": 12
   },
   {
@@ -1269,9 +1269,9 @@
    "rank": 127,
    "conf": "Conference USA",
    "record": "3\u20139",
-   "overall": -11.17,
-   "offense": 20.08,
-   "defense": 31.25,
+   "overall": -11.15,
+   "offense": 20.07,
+   "defense": 31.22,
    "games": 12
   },
   {
@@ -1280,8 +1280,8 @@
    "conf": "Pac-12",
    "record": "3\u20139",
    "overall": -11.92,
-   "offense": 27.07,
-   "defense": 38.99,
+   "offense": 27.06,
+   "defense": 38.98,
    "games": 12
   },
   {
@@ -1289,9 +1289,9 @@
    "rank": 129,
    "conf": "Mid-American",
    "record": "3\u20139",
-   "overall": -12.12,
-   "offense": 19.72,
-   "defense": 31.83,
+   "overall": -12.1,
+   "offense": 19.76,
+   "defense": 31.86,
    "games": 12
   },
   {
@@ -1299,29 +1299,29 @@
    "rank": 130,
    "conf": "Mid-American",
    "record": "6\u20136",
-   "overall": -12.14,
-   "offense": 18.17,
-   "defense": 30.3,
-   "games": 12
-  },
-  {
-   "team": "Kent State",
-   "rank": 131,
-   "conf": "Mid-American",
-   "record": "3\u20139",
-   "overall": -12.32,
-   "offense": 16.84,
-   "defense": 29.16,
+   "overall": -12.13,
+   "offense": 18.22,
+   "defense": 30.35,
    "games": 12
   },
   {
    "team": "Akron",
-   "rank": 132,
+   "rank": 131,
    "conf": "Mid-American",
    "record": "2\u201310",
-   "overall": -12.37,
-   "offense": 19.3,
-   "defense": 31.67,
+   "overall": -12.31,
+   "offense": 19.35,
+   "defense": 31.66,
+   "games": 12
+  },
+  {
+   "team": "Kent State",
+   "rank": 132,
+   "conf": "Mid-American",
+   "record": "3\u20139",
+   "overall": -12.31,
+   "offense": 16.84,
+   "defense": 29.15,
    "games": 12
   },
   {
@@ -1330,8 +1330,8 @@
    "conf": "Mid-American",
    "record": "2\u201310",
    "overall": -12.82,
-   "offense": 17.29,
-   "defense": 30.11,
+   "offense": 17.31,
+   "defense": 30.13,
    "games": 12
   },
   {
@@ -1339,9 +1339,9 @@
    "rank": 134,
    "conf": "Conference USA",
    "record": "1\u201311",
-   "overall": -13.61,
+   "overall": -13.6,
    "offense": 17.01,
-   "defense": 30.62,
+   "defense": 30.61,
    "games": 12
   },
   {
@@ -1350,7 +1350,7 @@
    "conf": "Sun Belt",
    "record": "2\u201310",
    "overall": -13.63,
-   "offense": 17.35,
+   "offense": 17.36,
    "defense": 30.98,
    "games": 12
   },
@@ -1359,9 +1359,9 @@
    "rank": 136,
    "conf": "American Athletic",
    "record": "1\u201311",
-   "overall": -14.44,
+   "overall": -14.43,
    "offense": 18.34,
-   "defense": 32.78,
+   "defense": 32.77,
    "games": 12
   },
   {
@@ -1369,9 +1369,9 @@
    "rank": 137,
    "conf": "Mountain West",
    "record": "1\u201311",
-   "overall": -14.46,
+   "overall": -14.44,
    "offense": 18.27,
-   "defense": 32.74,
+   "defense": 32.71,
    "games": 12
   },
   {
@@ -1379,9 +1379,9 @@
    "rank": 138,
    "conf": "Mountain West",
    "record": "1\u201311",
-   "overall": -15.94,
+   "overall": -15.93,
    "offense": 16.84,
-   "defense": 32.78,
+   "defense": 32.76,
    "games": 12
   }
  ]
