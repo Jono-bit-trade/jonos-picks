@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:45:28.564231+00:00",
+ "updated": "2026-12-05T23:54:09.364512+00:00",
  "season": 2026,
  "label": "Week 14",
  "games": [
@@ -14,14 +14,14 @@
    "home": {
     "team": "Georgia",
     "record": "11\u20131",
-    "proj": 29.4,
+    "proj": 29.8,
     "rating": 21.5,
     "conf": "SEC"
    },
    "away": {
     "team": "Texas",
     "record": "10\u20132",
-    "proj": 17.8,
+    "proj": 17.4,
     "rating": 15.7,
     "conf": "SEC"
    },
@@ -35,16 +35,20 @@
     "line_text": "Georgia \u22127.5"
    },
    "model": {
-    "margin": 11.5,
+    "margin": 12.4,
     "total": 47.2,
-    "line_text": "Georgia \u221211.5",
+    "line_text": "Georgia \u221212.4",
     "rating_margin": 5.8
    },
    "moneyline": {
     "home": -310.0,
     "away": 250.0,
-    "win_chance": 75.7,
-    "value": null
+    "win_chance": 77.2,
+    "value": {
+     "team": "Georgia",
+     "odds": -310.0,
+     "gap": 4.7
+    }
    },
    "splits": null,
    "bet_early": false,
@@ -106,7 +110,7 @@
     "edge": 3.7,
     "line_text": "Georgia \u22129.5"
    },
-   "edge": 4.0,
+   "edge": 4.9,
    "our_pick": null,
    "pick": {
     "team": "Georgia",
@@ -154,8 +158,8 @@
      "status": "unknown",
      "note": null,
      "if_out": {
-      "home": 29.4,
-      "away": 17.8
+      "home": 29.8,
+      "away": 17.4
      },
      "auto": false,
      "news": {
@@ -185,45 +189,45 @@
    "home": {
     "team": "UTSA",
     "record": "10\u20132",
-    "proj": 33.6,
+    "proj": 33.5,
     "rating": 1.7,
     "conf": "American Athletic"
    },
    "away": {
     "team": "North Texas",
     "record": "8\u20134",
-    "proj": 31.9,
+    "proj": 32.0,
     "rating": 1.3,
     "conf": "American Athletic"
    },
    "market": {
     "spread": -4.5,
     "spread_open": -7.5,
-    "total": 57.5,
+    "total": 58.5,
     "line_move": -3.0,
     "total_open": 53.5,
     "provider": "DraftKings",
     "line_text": "UTSA \u22124.5"
    },
    "model": {
-    "margin": 1.7,
+    "margin": 1.5,
     "total": 65.5,
-    "line_text": "UTSA \u22121.7",
+    "line_text": "UTSA \u22121.5",
     "rating_margin": 3.4
    },
    "moneyline": {
-    "home": -198.0,
-    "away": 164.0,
-    "win_chance": 54.0,
+    "home": -192.0,
+    "away": 160.0,
+    "win_chance": 53.7,
     "value": {
      "team": "North Texas",
-     "odds": 164.0,
-     "gap": 9.7
+     "odds": 160.0,
+     "gap": 9.4
     }
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 4.0,
+   "total_move": 5.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -263,10 +267,16 @@
      "total": 56.5
     },
     {
+     "t": "2026-12-04T21:50:24.507092+00:00",
+     "label": "Fri",
+     "spread": -4.5,
+     "total": 57.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": -4.5,
-     "total": 57.5
+     "total": 58.5
     }
    ],
    "locked": {
@@ -275,7 +285,7 @@
     "edge": 3.8,
     "line_text": "UTSA \u22127.5"
    },
-   "edge": 2.8,
+   "edge": 3.0,
    "our_pick": null,
    "pick": {
     "team": "North Texas",
@@ -285,7 +295,7 @@
     "caution": false
    },
    "winner": "UTSA",
-   "total_pick": "Over 57.5",
+   "total_pick": "Over 58.5",
    "weather": {
     "dome": true,
     "temp": 70.0,
@@ -327,42 +337,42 @@
    "home": {
     "team": "Indiana",
     "record": "10\u20132",
-    "proj": 29.9,
+    "proj": 30.1,
     "rating": 13.5,
     "conf": "Big Ten"
    },
    "away": {
     "team": "UCLA",
     "record": "10\u20132",
-    "proj": 14.7,
+    "proj": 14.6,
     "rating": 3.9,
     "conf": "Big Ten"
    },
    "market": {
     "spread": -14.0,
     "spread_open": -13.5,
-    "total": 39.5,
+    "total": 40.5,
     "line_move": 0.5,
     "total_open": 39.5,
     "provider": "DraftKings",
     "line_text": "Indiana \u221214.0"
    },
    "model": {
-    "margin": 15.2,
+    "margin": 15.4,
     "total": 44.7,
-    "line_text": "Indiana \u221215.2",
+    "line_text": "Indiana \u221215.4",
     "rating_margin": 9.6
    },
    "moneyline": {
     "home": -650.0,
     "away": 470.0,
-    "win_chance": 82.0,
+    "win_chance": 82.4,
     "value": null
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 0.0,
-   "total_bet_early": true,
+   "total_move": 1.0,
+   "total_bet_early": false,
    "line_history": [
     {
      "t": null,
@@ -389,10 +399,16 @@
      "total": 38.5
     },
     {
+     "t": "2026-12-05T21:45:28.564231+00:00",
+     "label": "Sat",
+     "spread": -14.0,
+     "total": 39.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": -14.0,
-     "total": 39.5
+     "total": 40.5
     }
    ],
    "locked": {
@@ -401,7 +417,7 @@
     "edge": 3.5,
     "line_text": "Indiana +14.0"
    },
-   "edge": 1.2,
+   "edge": 1.4,
    "our_pick": null,
    "pick": {
     "team": "Indiana",
@@ -411,7 +427,7 @@
     "caution": false
    },
    "winner": "Indiana",
-   "total_pick": "Over 39.5",
+   "total_pick": "Over 40.5",
    "weather": {
     "dome": true,
     "temp": 70.0,
@@ -429,8 +445,8 @@
      "status": "unknown",
      "note": null,
      "if_out": {
-      "home": 28.9,
-      "away": 14.8
+      "home": 29.0,
+      "away": 14.7
      },
      "auto": false,
      "news": {
@@ -452,8 +468,8 @@
      "status": "unknown",
      "note": null,
      "if_out": {
-      "home": 29.8,
-      "away": 14.6
+      "home": 29.9,
+      "away": 14.5
      },
      "auto": false,
      "news": {
@@ -462,7 +478,8 @@
       "headline": "Ty Dieffenbach Injury Leaves UCLA QB a Game-Time Decision",
       "confirmed": false,
       "evidence": [
-       "Yahoo Sports: Ty Dieffenbach Injury Leaves UCLA QB a Game-Time Decision"
+       "Yahoo Sports: Ty Dieffenbach Injury Leaves UCLA QB a Game-Time Decision",
+       "CBS Sports: UCLA QB Ty Dieffenbach Questionable vs. USC Stream of NCAA Football"
       ],
       "missed_last": false,
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHRmY1oxNTV1c25zVlJ2NC14VGh5MEFDa3BaNVhUZXliUHB2ckZUZWU1Rm5wT0ZlQkNoRUJnWnBkcTBJS3pNUTFtUTZtM2tKU0xoS0IwODF4Qkh1SXJOX2VOd29Udkt3dU5zRVl1azZ3Q1Zob2wtU194SEVXTmhwRkNnbk8yd1oxaUxHcjZsZ3J5SkpfUEdjdEtTa19EVDJl?oc=5",
@@ -483,14 +500,14 @@
    "home": {
     "team": "Army",
     "record": "6\u20135",
-    "proj": 29.2,
+    "proj": 27.8,
     "rating": -0.5,
     "conf": "American Athletic"
    },
    "away": {
     "team": "Navy",
     "record": "5\u20136",
-    "proj": 26.1,
+    "proj": 24.7,
     "rating": -4.4,
     "conf": "American Athletic"
    },
@@ -504,19 +521,19 @@
     "line_text": "Army \u22121.5"
    },
    "model": {
-    "margin": 3.1,
-    "total": 55.3,
-    "line_text": "Army \u22123.1",
+    "margin": 3.0,
+    "total": 52.5,
+    "line_text": "Army \u22123.0",
     "rating_margin": 3.9
    },
    "moneyline": {
     "home": -115.0,
     "away": -105.0,
-    "win_chance": 57.5,
+    "win_chance": 57.2,
     "value": {
      "team": "Army",
      "odds": -115.0,
-     "gap": 6.4
+     "gap": 6.1
     }
    },
    "splits": null,
@@ -544,7 +561,7 @@
     }
    ],
    "locked": null,
-   "edge": 1.6,
+   "edge": 1.5,
    "our_pick": null,
    "pick": {
     "team": "Army",
@@ -557,14 +574,14 @@
    "total_pick": "Over 38.5",
    "weather": {
     "dome": false,
-    "temp": 47.8,
-    "wind": 5.1,
-    "gust": 9.6,
+    "temp": 48.0,
+    "wind": 8.2,
+    "gust": 20.4,
     "rain": 0.0,
-    "code": 0,
+    "code": 1,
     "night": false,
     "kind": "forecast",
-    "updated": "2026-12-05T10:20:25.540570+00:00"
+    "updated": "2026-12-05T23:54:09.411473+00:00"
    },
    "qb": {
     "home": {
