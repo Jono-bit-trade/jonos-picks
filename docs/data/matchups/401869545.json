@@ -84,7 +84,7 @@
      "label": "Points per game",
      "value": 30.2,
      "fmt": "1",
-     "rank": 42,
+     "rank": 43,
      "better": true
     },
     {
@@ -92,7 +92,7 @@
      "label": "Points allowed per game",
      "value": 15.6,
      "fmt": "1",
-     "rank": 10,
+     "rank": 9,
      "better": false
     },
     {
@@ -274,9 +274,9 @@
    ],
    "rating": {
     "rank": 4,
-    "overall": 15.73,
+    "overall": 15.72,
     "offense": 31.17,
-    "defense": 15.44
+    "defense": 15.45
    }
   },
   "home": {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 1,
-    "overall": 21.53,
-    "offense": 35.63,
-    "defense": 14.1
+    "overall": 21.51,
+    "offense": 35.62,
+    "defense": 14.11
    }
   }
  },
