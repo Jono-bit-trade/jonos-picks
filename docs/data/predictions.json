@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:41:40.903635+00:00",
+ "updated": "2026-12-06T15:11:40.480606+00:00",
  "season": 2026,
  "label": "Week 15",
  "games": [
@@ -21,7 +21,7 @@
    "away": {
     "team": "Navy",
     "record": "5\u20136",
-    "proj": 24.4,
+    "proj": 24.5,
     "rating": -4.4,
     "conf": "American Athletic"
    },
@@ -35,19 +35,19 @@
     "line_text": "Army \u22121.5"
    },
    "model": {
-    "margin": 3.2,
+    "margin": 3.1,
     "total": 52.0,
-    "line_text": "Army \u22123.2",
+    "line_text": "Army \u22123.1",
     "rating_margin": 3.9
    },
    "moneyline": {
     "home": -115.0,
     "away": -105.0,
-    "win_chance": 57.6,
+    "win_chance": 57.3,
     "value": {
      "team": "Army",
      "odds": -115.0,
-     "gap": 6.5
+     "gap": 6.3
     }
    },
    "splits": null,
@@ -74,8 +74,13 @@
      "total": 38.5
     }
    ],
-   "locked": null,
-   "edge": 1.7,
+   "locked": {
+    "text": "Army \u22121.5",
+    "at": "2026-12-06T15:11:40.480606+00:00",
+    "edge": 1.6,
+    "line_text": "Army \u22121.5"
+   },
+   "edge": 1.6,
    "our_pick": null,
    "pick": {
     "team": "Army",
@@ -88,14 +93,14 @@
    "total_pick": "Over 38.5",
    "weather": {
     "dome": false,
-    "temp": 49.1,
-    "wind": 6.4,
-    "gust": 23.0,
+    "temp": 49.2,
+    "wind": 8.5,
+    "gust": 23.5,
     "rain": 0.0,
-    "code": 0,
+    "code": 1,
     "night": false,
     "kind": "forecast",
-    "updated": "2026-12-06T05:41:40.934017+00:00"
+    "updated": "2026-12-06T15:11:40.525020+00:00"
    },
    "qb": {
     "home": {
