@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T04:05:27.535905+00:00",
+ "updated": "2026-12-08T03:23:09.325913+00:00",
  "season": 2026,
- "label": "Week 15",
+ "label": "Week 1",
  "games": [
   {
    "id": 401862844,
@@ -14,46 +14,46 @@
    "home": {
     "team": "Army",
     "record": "6\u20135",
-    "proj": 27.8,
+    "proj": 27.6,
     "rating": -0.5,
     "conf": "American Athletic"
    },
    "away": {
     "team": "Navy",
     "record": "5\u20136",
-    "proj": 24.3,
+    "proj": 24.6,
     "rating": -4.4,
     "conf": "American Athletic"
    },
    "market": {
-    "spread": -1.5,
+    "spread": 1.5,
     "spread_open": 2.5,
-    "total": 38.5,
-    "line_move": 4.0,
+    "total": 37.5,
+    "line_move": 1.0,
     "total_open": 37.5,
     "provider": "DraftKings",
-    "line_text": "Army \u22121.5"
+    "line_text": "Army +1.5"
    },
    "model": {
-    "margin": 3.5,
+    "margin": 3.0,
     "total": 52.2,
-    "line_text": "Army \u22123.5",
+    "line_text": "Army \u22123.0",
     "rating_margin": 3.9
    },
    "moneyline": {
-    "home": -112.0,
-    "away": -108.0,
-    "win_chance": 58.4,
+    "home": -102.0,
+    "away": -118.0,
+    "win_chance": 57.1,
     "value": {
      "team": "Army",
-     "odds": -112.0,
-     "gap": 8.0
+     "odds": -102.0,
+     "gap": 8.8
     }
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 1.0,
-   "total_bet_early": false,
+   "total_move": 0.0,
+   "total_bet_early": true,
    "line_history": [
     {
      "t": null,
@@ -68,10 +68,16 @@
      "total": 40.5
     },
     {
-     "t": "now",
-     "label": "Now",
+     "t": "2026-12-05T21:45:28.564231+00:00",
+     "label": "Sat",
      "spread": -1.5,
      "total": 38.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": 1.5,
+     "total": 37.5
     }
    ],
    "locked": {
@@ -80,17 +86,17 @@
     "edge": 1.6,
     "line_text": "Army \u22121.5"
    },
-   "edge": 2.0,
+   "edge": 4.5,
    "our_pick": null,
    "pick": {
     "team": "Army",
-    "line": -1.5,
-    "text": "Army \u22121.5",
-    "strong": false,
+    "line": 1.5,
+    "text": "Army +1.5",
+    "strong": true,
     "caution": false
    },
    "winner": "Army",
-   "total_pick": "Over 38.5",
+   "total_pick": "Over 37.5",
    "weather": {
     "dome": false,
     "temp": 52.0,
@@ -113,6 +119,226 @@
     },
     "away": {
      "name": "Jackson Gutierrez",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    }
+   }
+  },
+  {
+   "id": 401874403,
+   "kickoff": "2026-12-15T22:30:00+00:00",
+   "time_tbd": false,
+   "week": 1,
+   "venue": "Cramton Bowl",
+   "neutral": true,
+   "network": "ESPN",
+   "home": {
+    "team": "Tulsa",
+    "record": "7\u20135",
+    "proj": 31.2,
+    "rating": 0.1,
+    "conf": "American Athletic"
+   },
+   "away": {
+    "team": "Kennesaw State",
+    "record": "6\u20136",
+    "proj": 22.5,
+    "rating": -5.3,
+    "conf": "Conference USA"
+   },
+   "market": {
+    "spread": -7.0,
+    "spread_open": -6.5,
+    "total": 53.5,
+    "line_move": 0.5,
+    "total_open": 53.5,
+    "provider": "DraftKings",
+    "line_text": "Tulsa \u22127.0"
+   },
+   "model": {
+    "margin": 8.7,
+    "total": 53.7,
+    "line_text": "Tulsa \u22128.7",
+    "rating_margin": 5.4
+   },
+   "moneyline": {
+    "home": -270.0,
+    "away": 220.0,
+    "win_chance": 70.0,
+    "value": null
+   },
+   "splits": null,
+   "bet_early": false,
+   "total_move": 0.0,
+   "total_bet_early": false,
+   "line_history": [
+    {
+     "t": null,
+     "label": "Open",
+     "spread": -6.5,
+     "total": 53.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -7.0,
+     "total": 53.5
+    }
+   ],
+   "locked": {
+    "text": "Tulsa \u22127.0",
+    "at": "2026-12-08T03:23:09.325913+00:00",
+    "edge": 1.7,
+    "line_text": "Tulsa \u22127.0"
+   },
+   "edge": 1.7,
+   "our_pick": null,
+   "pick": {
+    "team": "Tulsa",
+    "line": -7.0,
+    "text": "Tulsa \u22127.0",
+    "strong": false,
+    "caution": false
+   },
+   "winner": "Tulsa",
+   "total_pick": "Over 53.5",
+   "weather": {
+    "dome": false,
+    "temp": 52.5,
+    "wind": 5.8,
+    "gust": 5.8,
+    "rain": 0.0,
+    "code": 3,
+    "night": false,
+    "kind": "actual",
+    "updated": "cfbd"
+   },
+   "qb": {
+    "home": {
+     "name": "Baylor Hayes",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    },
+    "away": {
+     "name": "Landon Varnes",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    }
+   }
+  },
+  {
+   "id": 401874404,
+   "kickoff": "2026-12-16T02:00:00+00:00",
+   "time_tbd": false,
+   "week": 1,
+   "venue": "Ford Center At The Star",
+   "neutral": true,
+   "network": "ESPN",
+   "home": {
+    "team": "Buffalo",
+    "record": "9\u20134",
+    "proj": 23.9,
+    "rating": -4.3,
+    "conf": "Mid-American"
+   },
+   "away": {
+    "team": "North Texas",
+    "record": "8\u20135",
+    "proj": 31.0,
+    "rating": 1.5,
+    "conf": "American Athletic"
+   },
+   "market": {
+    "spread": 11.5,
+    "spread_open": 11.5,
+    "total": 57.5,
+    "line_move": 0.0,
+    "total_open": 58.5,
+    "provider": "DraftKings",
+    "line_text": "Buffalo +11.5"
+   },
+   "model": {
+    "margin": -7.1,
+    "total": 54.9,
+    "line_text": "Buffalo +7.1",
+    "rating_margin": -5.8
+   },
+   "moneyline": {
+    "home": 340.0,
+    "away": -440.0,
+    "win_chance": 66.5,
+    "value": {
+     "team": "Buffalo",
+     "odds": 340.0,
+     "gap": 11.7
+    }
+   },
+   "splits": null,
+   "bet_early": true,
+   "total_move": -1.0,
+   "total_bet_early": false,
+   "line_history": [
+    {
+     "t": null,
+     "label": "Open",
+     "spread": 11.5,
+     "total": 58.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": 11.5,
+     "total": 57.5
+    }
+   ],
+   "locked": {
+    "text": "Buffalo +11.5",
+    "at": "2026-12-08T03:23:09.325913+00:00",
+    "edge": 4.5,
+    "line_text": "Buffalo +11.5"
+   },
+   "edge": 4.4,
+   "our_pick": null,
+   "pick": {
+    "team": "Buffalo",
+    "line": 11.5,
+    "text": "Buffalo +11.5",
+    "strong": true,
+    "caution": false
+   },
+   "winner": "North Texas",
+   "total_pick": "Under 57.5",
+   "weather": {
+    "dome": true,
+    "temp": 70.0,
+    "wind": 0.0,
+    "gust": 0.0,
+    "rain": 0.0,
+    "code": null,
+    "night": false,
+    "kind": null,
+    "updated": null
+   },
+   "qb": {
+    "home": {
+     "name": "Jason Wright",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    },
+    "away": {
+     "name": "James Tyre",
      "status": "unknown",
      "note": null,
      "if_out": null,
