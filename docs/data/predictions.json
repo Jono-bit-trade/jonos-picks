@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:44:54.551145+00:00",
+ "updated": "2026-12-09T00:34:07.409275+00:00",
  "season": 2026,
  "label": "Week 1",
  "games": [
@@ -14,14 +14,14 @@
    "home": {
     "team": "Army",
     "record": "6\u20135",
-    "proj": 28.6,
+    "proj": 28.1,
     "rating": -0.5,
     "conf": "American Athletic"
    },
    "away": {
     "team": "Navy",
     "record": "5\u20136",
-    "proj": 25.9,
+    "proj": 25.3,
     "rating": -4.4,
     "conf": "American Athletic"
    },
@@ -35,19 +35,19 @@
     "line_text": "Army +2.5"
    },
    "model": {
-    "margin": 2.7,
-    "total": 54.4,
-    "line_text": "Army \u22122.7",
+    "margin": 2.8,
+    "total": 53.4,
+    "line_text": "Army \u22122.8",
     "rating_margin": 3.9
    },
    "moneyline": {
-    "home": 102.0,
-    "away": -122.0,
-    "win_chance": 56.5,
+    "home": 105.0,
+    "away": -125.0,
+    "win_chance": 56.7,
     "value": {
      "team": "Army",
-     "odds": 102.0,
-     "gap": 9.1
+     "odds": 105.0,
+     "gap": 10.0
     }
    },
    "splits": null,
@@ -92,7 +92,7 @@
     "edge": 1.6,
     "line_text": "Army \u22121.5"
    },
-   "edge": 5.2,
+   "edge": 5.3,
    "our_pick": null,
    "pick": {
     "team": "Army",
@@ -151,7 +151,7 @@
    "away": {
     "team": "Kennesaw State",
     "record": "6\u20136",
-    "proj": 22.5,
+    "proj": 22.4,
     "rating": -5.3,
     "conf": "Conference USA"
    },
@@ -165,15 +165,15 @@
     "line_text": "Tulsa \u22127.0"
    },
    "model": {
-    "margin": 8.7,
+    "margin": 8.8,
     "total": 53.7,
-    "line_text": "Tulsa \u22128.7",
+    "line_text": "Tulsa \u22128.8",
     "rating_margin": 5.4
    },
    "moneyline": {
-    "home": -270.0,
-    "away": 220.0,
-    "win_chance": 70.1,
+    "home": -290.0,
+    "away": 235.0,
+    "win_chance": 70.3,
     "value": null
    },
    "splits": null,
@@ -200,7 +200,7 @@
     "edge": 1.7,
     "line_text": "Tulsa \u22127.0"
    },
-   "edge": 1.7,
+   "edge": 1.8,
    "our_pick": null,
    "pick": {
     "team": "Tulsa",
@@ -259,8 +259,8 @@
    "away": {
     "team": "North Texas",
     "record": "8\u20135",
-    "proj": 31.0,
-    "rating": 1.5,
+    "proj": 31.1,
+    "rating": 1.4,
     "conf": "American Athletic"
    },
    "market": {
@@ -276,16 +276,16 @@
     "margin": -7.3,
     "total": 54.8,
     "line_text": "Buffalo +7.3",
-    "rating_margin": -5.8
+    "rating_margin": -5.7
    },
    "moneyline": {
     "home": 340.0,
     "away": -440.0,
-    "win_chance": 66.9,
+    "win_chance": 67.0,
     "value": {
      "team": "Buffalo",
      "odds": 340.0,
-     "gap": 11.3
+     "gap": 11.2
     }
    },
    "splits": null,
@@ -345,6 +345,118 @@
     },
     "away": {
      "name": "James Tyre",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    }
+   }
+  },
+  {
+   "id": 401932016,
+   "kickoff": "2026-12-17T00:30:00+00:00",
+   "time_tbd": false,
+   "week": 1,
+   "venue": "Hiram Bithorn Stadium",
+   "neutral": true,
+   "network": "CBSSN",
+   "home": {
+    "team": "Fresno State",
+    "record": "6\u20136",
+    "proj": 29.4,
+    "rating": -0.9,
+    "conf": "Pac-12"
+   },
+   "away": {
+    "team": "South Alabama",
+    "record": "7\u20135",
+    "proj": 26.7,
+    "rating": -3.2,
+    "conf": "Sun Belt"
+   },
+   "market": {
+    "spread": -5.5,
+    "spread_open": -6.0,
+    "total": 55.5,
+    "line_move": -0.5,
+    "total_open": 55.5,
+    "provider": "DraftKings",
+    "line_text": "Fresno State \u22125.5"
+   },
+   "model": {
+    "margin": 2.7,
+    "total": 56.2,
+    "line_text": "Fresno State \u22122.7",
+    "rating_margin": 2.3
+   },
+   "moneyline": {
+    "home": -218.0,
+    "away": 180.0,
+    "win_chance": 56.5,
+    "value": {
+     "team": "South Alabama",
+     "odds": 180.0,
+     "gap": 9.2
+    }
+   },
+   "splits": null,
+   "bet_early": false,
+   "total_move": 0.0,
+   "total_bet_early": false,
+   "line_history": [
+    {
+     "t": null,
+     "label": "Open",
+     "spread": -6.0,
+     "total": 55.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -5.5,
+     "total": 55.5
+    }
+   ],
+   "locked": {
+    "text": "South Alabama +5.5",
+    "at": "2026-12-09T00:34:07.409275+00:00",
+    "edge": 2.8,
+    "line_text": "Fresno State \u22125.5"
+   },
+   "edge": 2.8,
+   "our_pick": null,
+   "pick": {
+    "team": "South Alabama",
+    "line": 5.5,
+    "text": "South Alabama +5.5",
+    "strong": false,
+    "caution": false
+   },
+   "winner": "Fresno State",
+   "total_pick": "Over 55.5",
+   "weather": {
+    "dome": false,
+    "temp": null,
+    "wind": null,
+    "gust": null,
+    "rain": null,
+    "code": null,
+    "night": false,
+    "kind": null,
+    "updated": null
+   },
+   "qb": {
+    "home": {
+     "name": "Jayden Mandal",
+     "status": "unknown",
+     "note": null,
+     "if_out": null,
+     "auto": false,
+     "news": null
+    },
+    "away": {
+     "name": "Bishop Davenport",
      "status": "unknown",
      "note": null,
      "if_out": null,
