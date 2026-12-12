@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:57:44.407753+00:00",
+ "updated": "2026-12-12T16:38:53.090853+00:00",
  "season": 2026,
  "label": "Week 1",
  "games": [
@@ -21,14 +21,14 @@
    "away": {
     "team": "Navy",
     "record": "5\u20136",
-    "proj": 25.3,
+    "proj": 25.4,
     "rating": -4.4,
     "conf": "American Athletic"
    },
    "market": {
     "spread": 3.0,
     "spread_open": 2.5,
-    "total": 36.5,
+    "total": 38.5,
     "line_move": -0.5,
     "total_open": 37.5,
     "provider": "DraftKings",
@@ -41,18 +41,18 @@
     "rating_margin": 3.9
    },
    "moneyline": {
-    "home": 124.0,
-    "away": -148.0,
-    "win_chance": 56.3,
+    "home": 130.0,
+    "away": -155.0,
+    "win_chance": 56.2,
     "value": {
      "team": "Army",
-     "odds": 124.0,
-     "gap": 13.5
+     "odds": 130.0,
+     "gap": 14.5
     }
    },
    "splits": null,
    "bet_early": true,
-   "total_move": -1.0,
+   "total_move": 1.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -98,10 +98,16 @@
      "total": 37.5
     },
     {
+     "t": "2026-12-12T06:57:44.407753+00:00",
+     "label": "Sat",
+     "spread": 3.0,
+     "total": 36.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": 3.0,
-     "total": 36.5
+     "total": 38.5
     }
    ],
    "locked": {
@@ -120,7 +126,7 @@
     "caution": false
    },
    "winner": "Army",
-   "total_pick": "Over 36.5",
+   "total_pick": "Over 38.5",
    "weather": {
     "dome": false,
     "temp": 51.8,
@@ -276,14 +282,14 @@
    "home": {
     "team": "North Texas",
     "record": "8\u20135",
-    "proj": 32.3,
+    "proj": 32.1,
     "rating": 1.4,
     "conf": "American Athletic"
    },
    "away": {
     "team": "Buffalo",
     "record": "9\u20134",
-    "proj": 22.6,
+    "proj": 22.7,
     "rating": -4.3,
     "conf": "Mid-American"
    },
@@ -297,19 +303,19 @@
     "line_text": "North Texas \u221211.5"
    },
    "model": {
-    "margin": 9.7,
+    "margin": 9.4,
     "total": 54.8,
-    "line_text": "North Texas \u22129.7",
+    "line_text": "North Texas \u22129.4",
     "rating_margin": 5.7
    },
    "moneyline": {
     "home": -440.0,
     "away": 340.0,
-    "win_chance": 72.1,
+    "win_chance": 71.5,
     "value": {
      "team": "Buffalo",
      "odds": 340.0,
-     "gap": 6.1
+     "gap": 6.7
     }
    },
    "splits": null,
@@ -342,7 +348,7 @@
     "edge": 4.5,
     "line_text": "North Texas +11.5"
    },
-   "edge": 1.8,
+   "edge": 2.1,
    "our_pick": null,
    "pick": {
     "team": "Buffalo",
@@ -512,14 +518,14 @@
    "home": {
     "team": "Florida Atlantic",
     "record": "8\u20134",
-    "proj": 35.8,
+    "proj": 35.7,
     "rating": 0.2,
     "conf": "American Athletic"
    },
    "away": {
     "team": "UConn",
     "record": "7\u20135",
-    "proj": 29.1,
+    "proj": 29.0,
     "rating": -1.9,
     "conf": "FBS Independents"
    },
@@ -533,19 +539,19 @@
     "line_text": "Florida Atlantic +3.0"
    },
    "model": {
-    "margin": 6.8,
-    "total": 64.9,
-    "line_text": "Florida Atlantic \u22126.8",
+    "margin": 6.7,
+    "total": 64.7,
+    "line_text": "Florida Atlantic \u22126.7",
     "rating_margin": 5.1
    },
    "moneyline": {
     "home": 130.0,
     "away": -155.0,
-    "win_chance": 65.8,
+    "win_chance": 65.7,
     "value": {
      "team": "Florida Atlantic",
      "odds": 130.0,
-     "gap": 24.1
+     "gap": 24.0
     }
    },
    "splits": null,
@@ -567,10 +573,10 @@
     }
    ],
    "locked": null,
-   "edge": 9.8,
+   "edge": 9.7,
    "our_pick": {
     "text": "Florida Atlantic +3.0",
-    "edge": 9.8,
+    "edge": 9.7,
     "locked": false
    },
    "pick": {
@@ -584,14 +590,14 @@
    "total_pick": "Under 65.5",
    "weather": {
     "dome": false,
-    "temp": 75.3,
-    "wind": 10.8,
-    "gust": 14.8,
+    "temp": 74.1,
+    "wind": 12.7,
+    "gust": 15.2,
     "rain": 0.0,
-    "code": 51,
+    "code": 3,
     "night": false,
     "kind": "forecast",
-    "updated": "2026-12-12T06:57:44.443406+00:00"
+    "updated": "2026-12-12T16:38:53.122406+00:00"
    },
    "qb": {
     "home": {
@@ -623,15 +629,15 @@
    "home": {
     "team": "Alabama",
     "record": "9\u20133",
-    "proj": 39.4,
+    "proj": 39.3,
     "rating": 12.6,
     "conf": "SEC"
    },
    "away": {
     "team": "Cincinnati",
     "record": "6\u20136",
-    "proj": 14.7,
-    "rating": -2.8,
+    "proj": 14.8,
+    "rating": -2.9,
     "conf": "Big 12"
    },
    "market": {
@@ -644,19 +650,19 @@
     "line_text": "Alabama \u221213.5"
    },
    "model": {
-    "margin": 24.7,
-    "total": 54.0,
-    "line_text": "Alabama \u221224.7",
+    "margin": 24.5,
+    "total": 54.1,
+    "line_text": "Alabama \u221224.5",
     "rating_margin": 15.5
    },
    "moneyline": {
     "home": -550.0,
     "away": 410.0,
-    "win_chance": 93.2,
+    "win_chance": 93.0,
     "value": {
      "team": "Alabama",
      "odds": -550.0,
-     "gap": 12.0
+     "gap": 11.8
     }
    },
    "splits": null,
@@ -678,10 +684,10 @@
     }
    ],
    "locked": null,
-   "edge": 11.2,
+   "edge": 11.0,
    "our_pick": {
     "text": "Alabama \u221213.5",
-    "edge": 11.2,
+    "edge": 11.0,
     "locked": false
    },
    "pick": {
@@ -695,14 +701,14 @@
    "total_pick": "Under 54.5",
    "weather": {
     "dome": false,
-    "temp": 64.9,
-    "wind": 11.4,
-    "gust": 13.4,
+    "temp": 64.5,
+    "wind": 10.6,
+    "gust": 13.2,
     "rain": 0.0,
     "code": 3,
     "night": false,
     "kind": "forecast",
-    "updated": "2026-12-12T06:57:44.443406+00:00"
+    "updated": "2026-12-12T16:38:53.122406+00:00"
    },
    "qb": {
     "home": {
@@ -714,17 +720,17 @@
      "news": {
       "suggested": "available",
       "qb": "Keelon Russell",
-      "headline": "Alabama Makes Major Move by ReSigning Star Quarterback for 2027",
+      "headline": "Alabama QB Keelon Russell signs new deal to return for 2027 after Kalen DeBoer drama",
       "confirmed": false,
       "evidence": [
-       "SEC Country: Alabama Makes Major Move by ReSigning Star Quarterback for 2027",
+       "Gridiron Heroics: Alabama QB Keelon Russell signs new deal to return for 2027 after Kalen DeBoer drama",
        "The Tuscaloosa News: Keelon Russell will return to Alabama football for 2027 season",
-       "Yahoo Sports: Alabama QB Keelon Russell to return for 2027 season"
+       "On3: QB Keelon Russell re-signs to return to Alabama in 2027"
       ],
       "missed_last": false,
-      "link": "https://sports.yahoo.com/college-football/articles/alabama-makes-major-move-resigning-032137939.html",
-      "source": "SEC Country",
-      "published": "2026-12-12T03:21:37+00:00"
+      "link": "https://sports.yahoo.com/college-football/articles/alabama-qb-keelon-russell-signs-144116657.html",
+      "source": "Gridiron Heroics",
+      "published": "2026-12-12T14:41:16+00:00"
      }
     },
     "away": {
@@ -748,14 +754,14 @@
    "home": {
     "team": "BYU",
     "record": "10\u20132",
-    "proj": 24.6,
+    "proj": 24.7,
     "rating": 10.5,
     "conf": "Big 12"
    },
    "away": {
     "team": "Indiana",
     "record": "11\u20132",
-    "proj": 23.6,
+    "proj": 23.5,
     "rating": 13.4,
     "conf": "Big Ten"
    },
@@ -769,15 +775,15 @@
     "line_text": "BYU \u22121.5"
    },
    "model": {
-    "margin": 1.0,
+    "margin": 1.1,
     "total": 48.2,
-    "line_text": "BYU \u22121.0",
+    "line_text": "BYU \u22121.1",
     "rating_margin": 0.2
    },
    "moneyline": {
     "home": -125.0,
     "away": 105.0,
-    "win_chance": 52.3,
+    "win_chance": 52.7,
     "value": null
    },
    "splits": null,
@@ -799,7 +805,7 @@
     }
    ],
    "locked": null,
-   "edge": 0.5,
+   "edge": 0.4,
    "our_pick": null,
    "pick": {
     "team": "Indiana",
@@ -812,14 +818,14 @@
    "total_pick": "Over 43.5",
    "weather": {
     "dome": false,
-    "temp": 29.5,
-    "wind": 3.5,
-    "gust": 3.6,
+    "temp": 33.3,
+    "wind": 3.1,
+    "gust": 2.7,
     "rain": 0.0,
-    "code": 1,
+    "code": 3,
     "night": true,
     "kind": "forecast",
-    "updated": "2026-12-12T06:57:44.443406+00:00"
+    "updated": "2026-12-12T16:38:53.122406+00:00"
    },
    "qb": {
     "home": {
@@ -851,14 +857,14 @@
    "home": {
     "team": "Tennessee",
     "record": "10\u20132",
-    "proj": 23.8,
+    "proj": 24.1,
     "rating": 12.4,
     "conf": "SEC"
    },
    "away": {
     "team": "Iowa",
     "record": "10\u20132",
-    "proj": 19.3,
+    "proj": 19.2,
     "rating": 12.1,
     "conf": "Big Ten"
    },
@@ -872,15 +878,15 @@
     "line_text": "Tennessee \u22124.0"
    },
    "model": {
-    "margin": 4.5,
-    "total": 43.1,
-    "line_text": "Tennessee \u22124.5",
+    "margin": 4.9,
+    "total": 43.3,
+    "line_text": "Tennessee \u22124.9",
     "rating_margin": 3.3
    },
    "moneyline": {
     "home": -198.0,
     "away": 164.0,
-    "win_chance": 60.6,
+    "win_chance": 61.7,
     "value": null
    },
    "splits": null,
@@ -902,7 +908,7 @@
     }
    ],
    "locked": null,
-   "edge": 0.5,
+   "edge": 0.9,
    "our_pick": null,
    "pick": {
     "team": "Tennessee",
@@ -915,14 +921,14 @@
    "total_pick": "Over 36.5",
    "weather": {
     "dome": false,
-    "temp": 42.4,
-    "wind": 2.6,
-    "gust": 5.1,
+    "temp": 47.4,
+    "wind": 0.6,
+    "gust": 6.9,
     "rain": 0.0,
     "code": 3,
     "night": false,
     "kind": "forecast",
-    "updated": "2026-12-12T06:57:44.443406+00:00"
+    "updated": "2026-12-12T16:38:53.122406+00:00"
    },
    "qb": {
     "home": {
@@ -966,14 +972,14 @@
    "home": {
     "team": "Texas",
     "record": "10\u20133",
-    "proj": 35.3,
+    "proj": 34.3,
     "rating": 14.9,
     "conf": "SEC"
    },
    "away": {
     "team": "Boise State",
     "record": "11\u20132",
-    "proj": 19.3,
+    "proj": 18.3,
     "rating": 6.2,
     "conf": "Pac-12"
    },
@@ -988,18 +994,18 @@
    },
    "model": {
     "margin": 16.0,
-    "total": 54.6,
+    "total": 52.6,
     "line_text": "Texas \u221216.0",
     "rating_margin": 11.7
    },
    "moneyline": {
     "home": -1450.0,
     "away": 850.0,
-    "win_chance": 83.2,
+    "win_chance": 83.3,
     "value": {
      "team": "Boise State",
      "odds": 850.0,
-     "gap": 6.7
+     "gap": 6.6
     }
    },
    "splits": null,
@@ -1034,14 +1040,14 @@
    "total_pick": "Over 51.5",
    "weather": {
     "dome": false,
-    "temp": 64.0,
-    "wind": 4.7,
-    "gust": 11.0,
+    "temp": 71.1,
+    "wind": 6.8,
+    "gust": 12.1,
     "rain": 0.0,
-    "code": 3,
+    "code": 0,
     "night": false,
     "kind": "forecast",
-    "updated": "2026-12-12T06:57:44.443406+00:00"
+    "updated": "2026-12-12T16:38:53.122406+00:00"
    },
    "qb": {
     "home": {
@@ -1049,24 +1055,24 @@
      "status": "unknown",
      "note": null,
      "if_out": {
-      "home": 34.9,
-      "away": 20.1
+      "home": 33.8,
+      "away": 18.9
      },
      "auto": false,
      "news": {
       "suggested": "questionable",
       "qb": "Arch Manning",
-      "headline": "Brian Kelly Raises Biggest Red Flags About Texas After Arch Manning Injury Concern",
+      "headline": "Arch Manning injury concerns raised in viral sling photo ahead of Texas\u2019 CFP game",
       "confirmed": false,
       "evidence": [
-       "NewsBreak: Local News & Alerts: Brian Kelly Raises Biggest Red Flags About Texas After Arch Manning Injury Concern",
        "NewsBreak: Local News & Alerts: Arch Manning injury concerns raised in viral sling photo ahead of Texas\u2019 CFP game",
-       "Bleacher Report: Arch Manning Injury Update After Texas QB Uses Sling in Photo Ahead of CFP Game vs. Boise State"
+       "Bleacher Report: Arch Manning Injury Update After Texas QB Uses Sling in Photo Ahead of CFP Game vs. Boise State",
+       "BVM Sports: Texas Reporter Eases Arch Manning Injury Worries Before Boise State"
       ],
       "missed_last": false,
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbFM0WDEzUTJQTy1XVWRhbzY5bjFoZFI5SlRBZGgwYjYxQmtEUTdWTVV5VmVJZjh6b2pGNUE5ZEZIcHVFUFpUR1VsUFhaczhkMDRPMkt2YUt4T0xVZDM3S3ZadjB3ajBON19IQTJ6aW5kbUJkS1VlTkt6QzhaTGhrcU1hVjRuY2VXY2NQTEJEWmcxZHpyM0FSZ19DWkowVmVwN0NoeWYtWkFTN0ROWURYU3VNVF94UUV3QnlteG1QVHNhZkR2ZnRtNHEyNndfb2xqV25DcVkyUUlXdW9wUlFLTkxPbVZPQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVXJjNmg4RGh4T0E5eTRmU0JGU3V4VjhRcTBiMmNzOFp5SXJnQkhteF9fNTJuaG1iUk1QOUhhekJBMkhJemlZTzlLTzFFU01UZHhuZTBnZzlfUUhzYU9mRXdYZTNoLVl6ZlVDZFRxa05EWUxEOWxscWR0RVdLdEZNbENlenZiLTc5MEJsQVFEb1NaS2dJMFBuaVdsRHhlYks2SGtiNnlvbWFJMVZzOElmVkcxMEx4S1NpektYeXg1SFkzM0pocXN1UFdia1Y1YmtpRzhvVkxBSV9jZU0?oc=5",
       "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-10T11:34:32+00:00"
+      "published": "2026-12-09T04:08:37+00:00"
      }
     },
     "away": {
@@ -1090,14 +1096,14 @@
    "home": {
     "team": "Miami",
     "record": "11\u20132",
-    "proj": 35.4,
+    "proj": 34.7,
     "rating": 15.1,
     "conf": "ACC"
    },
    "away": {
     "team": "Texas Tech",
     "record": "11\u20132",
-    "proj": 24.9,
+    "proj": 24.1,
     "rating": 12.0,
     "conf": "Big 12"
    },
@@ -1111,19 +1117,19 @@
     "line_text": "Miami \u22127.0"
    },
    "model": {
-    "margin": 10.5,
-    "total": 60.3,
-    "line_text": "Miami \u221210.5",
+    "margin": 10.6,
+    "total": 58.8,
+    "line_text": "Miami \u221210.6",
     "rating_margin": 6.1
    },
    "moneyline": {
     "home": -265.0,
     "away": 215.0,
-    "win_chance": 73.6,
+    "win_chance": 73.9,
     "value": {
      "team": "Miami",
      "odds": -265.0,
-     "gap": 4.1
+     "gap": 4.3
     }
    },
    "splits": null,
@@ -1145,7 +1151,7 @@
     }
    ],
    "locked": null,
-   "edge": 3.5,
+   "edge": 3.6,
    "our_pick": null,
    "pick": {
     "team": "Miami",
@@ -1158,14 +1164,14 @@
    "total_pick": "Under 64.5",
    "weather": {
     "dome": false,
-    "temp": 73.9,
-    "wind": 14.6,
-    "gust": 20.6,
+    "temp": 74.8,
+    "wind": 12.6,
+    "gust": 21.5,
     "rain": 0.0,
     "code": 51,
     "night": true,
     "kind": "forecast",
-    "updated": "2026-12-12T06:57:44.443406+00:00"
+    "updated": "2026-12-12T16:38:53.122406+00:00"
    },
    "qb": {
     "home": {
