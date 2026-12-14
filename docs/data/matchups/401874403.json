@@ -132,7 +132,7 @@
      "label": "Offense: explosiveness",
      "value": 1.17,
      "fmt": "2",
-     "rank": 114,
+     "rank": 115,
      "better": true
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 103,
-    "overall": -5.29,
-    "offense": 23.53,
+    "overall": -5.3,
+    "offense": 23.52,
     "defense": 28.82
    }
   },
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.195,
      "fmt": "3",
-     "rank": 39,
+     "rank": 40,
      "better": true
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 62,
-    "overall": -0.02,
-    "offense": 26.07,
-    "defense": 26.09
+    "overall": -0.04,
+    "offense": 26.06,
+    "defense": 26.1
    }
   }
  },

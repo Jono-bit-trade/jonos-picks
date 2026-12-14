@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.195,
      "fmt": "3",
-     "rank": 40,
+     "rank": 41,
      "better": true
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 13,
-    "overall": 12.02,
-    "offense": 34.13,
+    "overall": 12.01,
+    "offense": 34.12,
     "defense": 22.11
    }
   },
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.192,
      "fmt": "3",
-     "rank": 21,
+     "rank": 20,
      "better": true
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 5,
-    "overall": 15.1,
-    "offense": 35.44,
-    "defense": 20.35
+    "overall": 15.07,
+    "offense": 35.41,
+    "defense": 20.34
    }
   }
  },
