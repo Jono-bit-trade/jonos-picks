@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.182,
      "fmt": "3",
-     "rank": 48,
+     "rank": 46,
      "better": true
     },
     {
@@ -108,7 +108,7 @@
      "label": "Defense: points added per play allowed",
      "value": -0.036,
      "fmt": "3",
-     "rank": 16,
+     "rank": 14,
      "better": false
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.082,
      "fmt": "3",
-     "rank": 34,
+     "rank": 33,
      "better": false
     },
     {
@@ -172,7 +172,7 @@
      "label": "Run defense: per rush allowed",
      "value": -0.129,
      "fmt": "3",
-     "rank": 13,
+     "rank": 14,
      "better": false
     },
     {
@@ -180,7 +180,7 @@
      "label": "Offensive line yards",
      "value": 3.41,
      "fmt": "2",
-     "rank": 9,
+     "rank": 8,
      "better": true
     },
     {
@@ -228,7 +228,7 @@
      "label": "Points per drive",
      "value": 2.58,
      "fmt": "2",
-     "rank": 34,
+     "rank": 35,
      "better": true
     },
     {
@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.92,
      "fmt": "2",
-     "rank": 7,
+     "rank": 8,
      "better": true
     },
     {
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.14,
      "fmt": "3",
-     "rank": 64,
+     "rank": 65,
      "better": true
     },
     {
@@ -400,7 +400,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.4043,
      "fmt": "pct",
-     "rank": 68,
+     "rank": 67,
      "better": false
     },
     {
@@ -416,7 +416,7 @@
      "label": "Defense: explosiveness allowed",
      "value": 1.18,
      "fmt": "2",
-     "rank": 28,
+     "rank": 27,
      "better": false
     },
     {
@@ -424,7 +424,7 @@
      "label": "Passing: points added per pass",
      "value": 0.21,
      "fmt": "3",
-     "rank": 69,
+     "rank": 70,
      "better": true
     },
     {
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.072,
      "fmt": "3",
-     "rank": 72,
+     "rank": 71,
      "better": true
     },
     {
@@ -504,7 +504,7 @@
      "label": "Points per drive",
      "value": 2.52,
      "fmt": "2",
-     "rank": 40,
+     "rank": 39,
      "better": true
     },
     {
@@ -512,7 +512,7 @@
      "label": "Points per drive allowed",
      "value": 1.73,
      "fmt": "2",
-     "rank": 38,
+     "rank": 36,
      "better": false
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 59,
-    "overall": 0.28,
+    "overall": 0.27,
     "offense": 24.33,
-    "defense": 24.05
+    "defense": 24.06
    }
   }
  },

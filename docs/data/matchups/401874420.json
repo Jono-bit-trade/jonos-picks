@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.055,
      "fmt": "3",
-     "rank": 98,
+     "rank": 99,
      "better": true
     },
     {
@@ -116,7 +116,7 @@
      "label": "Offense: success rate",
      "value": 0.4215,
      "fmt": "pct",
-     "rank": 69,
+     "rank": 70,
      "better": true
     },
     {
@@ -124,7 +124,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.4401,
      "fmt": "pct",
-     "rank": 111,
+     "rank": 112,
      "better": false
     },
     {
@@ -156,7 +156,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.013,
      "fmt": "3",
-     "rank": 100,
+     "rank": 99,
      "better": true
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.37,
      "fmt": "3",
-     "rank": 126,
+     "rank": 127,
      "better": false
     },
     {
@@ -180,7 +180,7 @@
      "label": "Offensive line yards",
      "value": 2.98,
      "fmt": "2",
-     "rank": 70,
+     "rank": 69,
      "better": true
     },
     {
@@ -274,9 +274,9 @@
    ],
    "rating": {
     "rank": 109,
-    "overall": -5.95,
-    "offense": 23.24,
-    "defense": 29.19
+    "overall": -5.92,
+    "offense": 23.26,
+    "defense": 29.18
    }
   },
   "home": {
@@ -416,7 +416,7 @@
      "label": "Defense: explosiveness allowed",
      "value": 1.1,
      "fmt": "2",
-     "rank": 6,
+     "rank": 5,
      "better": false
     },
     {
@@ -440,7 +440,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.141,
      "fmt": "3",
-     "rank": 50,
+     "rank": 48,
      "better": false
     },
     {
@@ -456,7 +456,7 @@
      "label": "Offensive line yards",
      "value": 3.19,
      "fmt": "2",
-     "rank": 40,
+     "rank": 39,
      "better": true
     },
     {
@@ -504,7 +504,7 @@
      "label": "Points per drive",
      "value": 1.93,
      "fmt": "2",
-     "rank": 97,
+     "rank": 98,
      "better": true
     },
     {
@@ -536,7 +536,7 @@
      "label": "Penalty yards per game",
      "value": 55.2,
      "fmt": "1",
-     "rank": 77,
+     "rank": 76,
      "better": false
     },
     {
@@ -550,8 +550,8 @@
    ],
    "rating": {
     "rank": 99,
-    "overall": -4.81,
-    "offense": 20.46,
+    "overall": -4.8,
+    "offense": 20.47,
     "defense": 25.27
    }
   }

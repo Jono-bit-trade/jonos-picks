@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.246,
      "fmt": "3",
-     "rank": 22,
+     "rank": 21,
      "better": true
     },
     {
@@ -108,7 +108,7 @@
      "label": "Defense: points added per play allowed",
      "value": 0.0,
      "fmt": "3",
-     "rank": 32,
+     "rank": 30,
      "better": false
     },
     {
@@ -116,7 +116,7 @@
      "label": "Offense: success rate",
      "value": 0.4726,
      "fmt": "pct",
-     "rank": 27,
+     "rank": 25,
      "better": true
     },
     {
@@ -228,7 +228,7 @@
      "label": "Points per drive",
      "value": 3.1,
      "fmt": "2",
-     "rank": 12,
+     "rank": 11,
      "better": true
     },
     {
@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.25,
      "fmt": "2",
-     "rank": 43,
+     "rank": 44,
      "better": true
     },
     {
@@ -274,9 +274,9 @@
    ],
    "rating": {
     "rank": 30,
-    "overall": 5.4,
-    "offense": 30.91,
-    "defense": 25.52
+    "overall": 5.37,
+    "offense": 30.89,
+    "defense": 25.51
    }
   },
   "home": {
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.113,
      "fmt": "3",
-     "rank": 79,
+     "rank": 80,
      "better": true
     },
     {
@@ -384,7 +384,7 @@
      "label": "Defense: points added per play allowed",
      "value": -0.002,
      "fmt": "3",
-     "rank": 30,
+     "rank": 29,
      "better": false
     },
     {
@@ -392,7 +392,7 @@
      "label": "Offense: success rate",
      "value": 0.4077,
      "fmt": "pct",
-     "rank": 89,
+     "rank": 88,
      "better": true
     },
     {
@@ -400,7 +400,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.3395,
      "fmt": "pct",
-     "rank": 8,
+     "rank": 7,
      "better": false
     },
     {
@@ -456,7 +456,7 @@
      "label": "Offensive line yards",
      "value": 3.24,
      "fmt": "2",
-     "rank": 29,
+     "rank": 31,
      "better": true
     },
     {
@@ -464,7 +464,7 @@
      "label": "Defense: stuff rate",
      "value": 0.2713,
      "fmt": "pct",
-     "rank": 8,
+     "rank": 7,
      "better": true
     },
     {
@@ -504,7 +504,7 @@
      "label": "Points per drive",
      "value": 2.05,
      "fmt": "2",
-     "rank": 88,
+     "rank": 89,
      "better": true
     },
     {
@@ -512,7 +512,7 @@
      "label": "Points per drive allowed",
      "value": 1.69,
      "fmt": "2",
-     "rank": 35,
+     "rank": 33,
      "better": false
     },
     {
@@ -520,7 +520,7 @@
      "label": "Average starting field position (yards to go)",
      "value": 71.1,
      "fmt": "1",
-     "rank": 80,
+     "rank": 81,
      "better": false
     },
     {
@@ -550,8 +550,8 @@
    ],
    "rating": {
     "rank": 66,
-    "overall": -0.44,
-    "offense": 25.31,
+    "overall": -0.43,
+    "offense": 25.33,
     "defense": 25.76
    }
   }

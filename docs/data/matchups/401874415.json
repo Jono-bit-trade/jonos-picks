@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.107,
      "fmt": "3",
-     "rank": 81,
+     "rank": 82,
      "better": true
     },
     {
@@ -140,7 +140,7 @@
      "label": "Defense: explosiveness allowed",
      "value": 1.19,
      "fmt": "2",
-     "rank": 36,
+     "rank": 34,
      "better": false
     },
     {
@@ -148,7 +148,7 @@
      "label": "Passing: points added per pass",
      "value": 0.105,
      "fmt": "3",
-     "rank": 105,
+     "rank": 104,
      "better": true
     },
     {
@@ -156,7 +156,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.119,
      "fmt": "3",
-     "rank": 48,
+     "rank": 47,
      "better": true
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.107,
      "fmt": "3",
-     "rank": 40,
+     "rank": 41,
      "better": false
     },
     {
@@ -180,7 +180,7 @@
      "label": "Offensive line yards",
      "value": 3.29,
      "fmt": "2",
-     "rank": 22,
+     "rank": 20,
      "better": true
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 106,
-    "overall": -5.44,
-    "offense": 18.83,
+    "overall": -5.43,
+    "offense": 18.85,
     "defense": 24.28
    }
   },
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.052,
      "fmt": "3",
-     "rank": 101,
+     "rank": 102,
      "better": true
     },
     {
@@ -416,7 +416,7 @@
      "label": "Defense: explosiveness allowed",
      "value": 1.2,
      "fmt": "2",
-     "rank": 44,
+     "rank": 42,
      "better": false
     },
     {
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.027,
      "fmt": "3",
-     "rank": 91,
+     "rank": 90,
      "better": true
     },
     {
@@ -456,7 +456,7 @@
      "label": "Offensive line yards",
      "value": 2.72,
      "fmt": "2",
-     "rank": 112,
+     "rank": 113,
      "better": true
     },
     {
@@ -520,7 +520,7 @@
      "label": "Average starting field position (yards to go)",
      "value": 71.5,
      "fmt": "1",
-     "rank": 96,
+     "rank": 94,
      "better": false
     },
     {
@@ -550,8 +550,8 @@
    ],
    "rating": {
     "rank": 104,
-    "overall": -5.3,
-    "offense": 21.66,
+    "overall": -5.28,
+    "offense": 21.68,
     "defense": 26.96
    }
   }
