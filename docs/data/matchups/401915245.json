@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.133,
      "fmt": "3",
-     "rank": 68,
+     "rank": 66,
      "better": true
     },
     {
@@ -124,7 +124,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.4707,
      "fmt": "pct",
-     "rank": 128,
+     "rank": 127,
      "better": false
     },
     {
@@ -188,7 +188,7 @@
      "label": "Defense: stuff rate",
      "value": 0.1496,
      "fmt": "pct",
-     "rank": 126,
+     "rank": 125,
      "better": true
     },
     {
@@ -228,7 +228,7 @@
      "label": "Points per drive",
      "value": 2.22,
      "fmt": "2",
-     "rank": 76,
+     "rank": 75,
      "better": true
     },
     {
@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.08,
      "fmt": "2",
-     "rank": 60,
+     "rank": 59,
      "better": true
     },
     {
@@ -260,7 +260,7 @@
      "label": "Penalty yards per game",
      "value": 53.6,
      "fmt": "1",
-     "rank": 67,
+     "rank": 68,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 94,
-    "overall": -4.15,
+    "rank": 95,
+    "overall": -4.17,
     "offense": 24.8,
-    "defense": 28.95
+    "defense": 28.96
    }
   },
   "home": {
@@ -400,7 +400,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.4175,
      "fmt": "pct",
-     "rank": 83,
+     "rank": 82,
      "better": false
     },
     {
@@ -408,7 +408,7 @@
      "label": "Offense: explosiveness",
      "value": 1.3,
      "fmt": "2",
-     "rank": 52,
+     "rank": 51,
      "better": true
     },
     {
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.141,
      "fmt": "3",
-     "rank": 36,
+     "rank": 35,
      "better": true
     },
     {
@@ -528,7 +528,7 @@
      "label": "Turnover margin per game",
      "value": 0.5,
      "fmt": "2",
-     "rank": 23,
+     "rank": 22,
      "better": true
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 58,
-    "overall": 0.68,
-    "offense": 28.47,
-    "defense": 27.78
+    "rank": 55,
+    "overall": 0.85,
+    "offense": 28.53,
+    "defense": 27.68
    }
   }
  },

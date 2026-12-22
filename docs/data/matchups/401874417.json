@@ -92,7 +92,7 @@
      "label": "Points allowed per game",
      "value": 21.0,
      "fmt": "1",
-     "rank": 37,
+     "rank": 36,
      "better": false
     },
     {
@@ -108,7 +108,7 @@
      "label": "Defense: points added per play allowed",
      "value": 0.056,
      "fmt": "3",
-     "rank": 50,
+     "rank": 51,
      "better": false
     },
     {
@@ -124,7 +124,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.3936,
      "fmt": "pct",
-     "rank": 48,
+     "rank": 49,
      "better": false
     },
     {
@@ -156,7 +156,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.128,
      "fmt": "3",
-     "rank": 41,
+     "rank": 40,
      "better": true
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.158,
      "fmt": "3",
-     "rank": 60,
+     "rank": 59,
      "better": false
     },
     {
@@ -236,7 +236,7 @@
      "label": "Points per drive allowed",
      "value": 1.86,
      "fmt": "2",
-     "rank": 46,
+     "rank": 45,
      "better": false
     },
     {
@@ -274,9 +274,9 @@
    ],
    "rating": {
     "rank": 43,
-    "overall": 3.2,
-    "offense": 26.08,
-    "defense": 22.89
+    "overall": 3.19,
+    "offense": 26.09,
+    "defense": 22.9
    }
   },
   "home": {
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.203,
      "fmt": "3",
-     "rank": 14,
+     "rank": 15,
      "better": true
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 22,
-    "overall": 6.72,
-    "offense": 27.59,
-    "defense": 20.87
+    "rank": 23,
+    "overall": 6.71,
+    "offense": 27.6,
+    "defense": 20.88
    }
   }
  },

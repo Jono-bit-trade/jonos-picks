@@ -108,7 +108,7 @@
      "label": "Defense: points added per play allowed",
      "value": 0.083,
      "fmt": "3",
-     "rank": 66,
+     "rank": 65,
      "better": false
     },
     {
@@ -172,7 +172,7 @@
      "label": "Run defense: per rush allowed",
      "value": 0.068,
      "fmt": "3",
-     "rank": 91,
+     "rank": 90,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 70,
-    "overall": -0.61,
-    "offense": 23.72,
-    "defense": 24.32
+    "rank": 68,
+    "overall": -0.59,
+    "offense": 23.73,
+    "defense": 24.33
    }
   },
   "home": {
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.082,
      "fmt": "3",
-     "rank": 89,
+     "rank": 90,
      "better": true
     },
     {
@@ -448,7 +448,7 @@
      "label": "Run defense: per rush allowed",
      "value": -0.023,
      "fmt": "3",
-     "rank": 45,
+     "rank": 46,
      "better": false
     },
     {
@@ -504,7 +504,7 @@
      "label": "Points per drive",
      "value": 2.31,
      "fmt": "2",
-     "rank": 65,
+     "rank": 64,
      "better": true
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 71,
+    "rank": 70,
     "overall": -0.64,
-    "offense": 26.25,
-    "defense": 26.89
+    "offense": 26.26,
+    "defense": 26.9
    }
   }
  },

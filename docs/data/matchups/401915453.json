@@ -108,7 +108,7 @@
      "label": "Defense: points added per play allowed",
      "value": 0.049,
      "fmt": "3",
-     "rank": 48,
+     "rank": 49,
      "better": false
     },
     {
@@ -124,7 +124,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.3943,
      "fmt": "pct",
-     "rank": 52,
+     "rank": 53,
      "better": false
     },
     {
@@ -148,7 +148,7 @@
      "label": "Passing: points added per pass",
      "value": 0.281,
      "fmt": "3",
-     "rank": 50,
+     "rank": 49,
      "better": true
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 33,
+    "rank": 34,
     "overall": 4.94,
-    "offense": 27.75,
-    "defense": 22.81
+    "offense": 27.76,
+    "defense": 22.82
    }
   },
   "home": {
@@ -368,7 +368,7 @@
      "label": "Points allowed per game",
      "value": 22.3,
      "fmt": "1",
-     "rank": 45,
+     "rank": 44,
      "better": false
     },
     {
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.079,
      "fmt": "3",
-     "rank": 66,
+     "rank": 65,
      "better": true
     },
     {

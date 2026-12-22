@@ -92,7 +92,7 @@
      "label": "Points allowed per game",
      "value": 23.2,
      "fmt": "1",
-     "rank": 56,
+     "rank": 55,
      "better": false
     },
     {
@@ -124,7 +124,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.4137,
      "fmt": "pct",
-     "rank": 78,
+     "rank": 77,
      "better": false
     },
     {
@@ -156,7 +156,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.229,
      "fmt": "3",
-     "rank": 6,
+     "rank": 7,
      "better": true
     },
     {
@@ -260,7 +260,7 @@
      "label": "Penalty yards per game",
      "value": 43.0,
      "fmt": "1",
-     "rank": 20,
+     "rank": 21,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 59,
-    "overall": 0.25,
-    "offense": 27.37,
-    "defense": 27.12
+    "rank": 58,
+    "overall": 0.26,
+    "offense": 27.38,
+    "defense": 27.13
    }
   },
   "home": {
@@ -360,7 +360,7 @@
      "label": "Points per game",
      "value": 27.6,
      "fmt": "1",
-     "rank": 67,
+     "rank": 66,
      "better": true
     },
     {
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.14,
      "fmt": "3",
-     "rank": 65,
+     "rank": 63,
      "better": true
     },
     {
@@ -456,7 +456,7 @@
      "label": "Offensive line yards",
      "value": 3.02,
      "fmt": "2",
-     "rank": 62,
+     "rank": 61,
      "better": true
     },
     {
@@ -464,7 +464,7 @@
      "label": "Defense: stuff rate",
      "value": 0.1546,
      "fmt": "pct",
-     "rank": 121,
+     "rank": 119,
      "better": true
     },
     {
@@ -512,7 +512,7 @@
      "label": "Points per drive allowed",
      "value": 1.73,
      "fmt": "2",
-     "rank": 36,
+     "rank": 37,
      "better": false
     },
     {
@@ -520,7 +520,7 @@
      "label": "Average starting field position (yards to go)",
      "value": 70.0,
      "fmt": "1",
-     "rank": 54,
+     "rank": 55,
      "better": false
     },
     {
@@ -536,7 +536,7 @@
      "label": "Penalty yards per game",
      "value": 54.3,
      "fmt": "1",
-     "rank": 71,
+     "rank": 72,
      "better": false
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 61,
-    "overall": 0.14,
+    "rank": 60,
+    "overall": 0.12,
     "offense": 24.27,
-    "defense": 24.13
+    "defense": 24.15
    }
   }
  },
