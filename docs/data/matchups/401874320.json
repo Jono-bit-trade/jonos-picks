@@ -1,194 +1,194 @@
 {
- "id": 401874413,
+ "id": 401874320,
  "season": 2026,
  "n_teams": 138,
  "teams": {
   "away": {
-   "team": "UTSA",
-   "rank_ap": null,
+   "team": "Iowa",
+   "rank_ap": 11,
    "records": {
     "su": "11\u20132",
-    "ats": "7\u20136",
-    "ou": "7\u20136"
+    "ats": "10\u20133",
+    "ou": "4\u20139"
    },
    "recent": [
     {
-     "date": "2026-12-06T01:00:00+00:00",
+     "date": "2026-12-19T17:00:00+00:00",
      "season": 2026,
-     "opp": "North Texas",
-     "site": "H",
-     "pts": 39,
-     "opp_pts": 38,
+     "opp": "Tennessee",
+     "site": "A",
+     "pts": 25,
+     "opp_pts": 24,
      "result": "W",
-     "spread": -4.5,
-     "cover": "L",
-     "total": 57.5,
+     "spread": 3.5,
+     "cover": "W",
+     "total": 37.5,
      "ou": "O"
     },
     {
-     "date": "2026-11-27T17:00:00+00:00",
+     "date": "2026-11-27T17:08:00+00:00",
      "season": 2026,
-     "opp": "Tulsa",
+     "opp": "Nebraska",
      "site": "H",
-     "pts": 28,
-     "opp_pts": 22,
+     "pts": 31,
+     "opp_pts": 7,
      "result": "W",
-     "spread": 1.5,
+     "spread": -3.5,
      "cover": "W",
-     "total": 55.5,
+     "total": 40.5,
      "ou": "U"
     },
     {
-     "date": "2026-11-22T01:00:00+00:00",
+     "date": "2026-11-21T19:30:00+00:00",
      "season": 2026,
-     "opp": "UAB",
+     "opp": "Illinois",
      "site": "A",
-     "pts": 19,
+     "pts": 34,
      "opp_pts": 17,
      "result": "W",
-     "spread": -4.0,
-     "cover": "L",
-     "total": 49.5,
-     "ou": "U"
-    },
-    {
-     "date": "2026-11-15T02:00:00+00:00",
-     "season": 2026,
-     "opp": "North Texas",
-     "site": "H",
-     "pts": 35,
-     "opp_pts": 16,
-     "result": "W",
-     "spread": 3.0,
+     "spread": -7.5,
      "cover": "W",
-     "total": 76.5,
+     "total": 42.5,
+     "ou": "O"
+    },
+    {
+     "date": "2026-11-15T00:30:00+00:00",
+     "season": 2026,
+     "opp": "Purdue",
+     "site": "H",
+     "pts": 28,
+     "opp_pts": 7,
+     "result": "W",
+     "spread": -19.5,
+     "cover": "W",
+     "total": 47.5,
      "ou": "U"
     },
     {
-     "date": "2026-11-06T00:30:00+00:00",
+     "date": "2026-11-08T00:30:00+00:00",
      "season": 2026,
-     "opp": "Florida Atlantic",
+     "opp": "Northwestern",
      "site": "A",
-     "pts": 29,
-     "opp_pts": 60,
-     "result": "L",
-     "spread": -7.0,
-     "cover": "L",
-     "total": 72.5,
-     "ou": "O"
+     "pts": 24,
+     "opp_pts": 10,
+     "result": "W",
+     "spread": -3.0,
+     "cover": "W",
+     "total": 42.5,
+     "ou": "U"
     }
    ],
    "stats": [
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 32.2,
+     "value": 28.3,
      "fmt": "1",
-     "rank": 32,
+     "rank": 63,
      "better": true
     },
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 27.8,
+     "value": 12.7,
      "fmt": "1",
-     "rank": 94,
+     "rank": 1,
      "better": false
     },
     {
      "key": "epa_off",
      "label": "Offense: points added per play",
-     "value": 0.173,
+     "value": 0.174,
      "fmt": "3",
-     "rank": 52,
+     "rank": 51,
      "better": true
     },
     {
      "key": "epa_def",
      "label": "Defense: points added per play allowed",
-     "value": 0.092,
+     "value": -0.077,
      "fmt": "3",
-     "rank": 72,
+     "rank": 10,
      "better": false
     },
     {
      "key": "succ_off",
      "label": "Offense: success rate",
-     "value": 0.4305,
+     "value": 0.4681,
      "fmt": "pct",
-     "rank": 56,
+     "rank": 28,
      "better": true
     },
     {
      "key": "succ_def",
      "label": "Defense: success rate allowed",
-     "value": 0.3938,
+     "value": 0.3451,
      "fmt": "pct",
-     "rank": 51,
+     "rank": 9,
      "better": false
     },
     {
      "key": "expl_off",
      "label": "Offense: explosiveness",
-     "value": 1.25,
+     "value": 1.15,
      "fmt": "2",
-     "rank": 80,
+     "rank": 122,
      "better": true
     },
     {
      "key": "expl_def",
      "label": "Defense: explosiveness allowed",
-     "value": 1.3,
+     "value": 1.12,
      "fmt": "2",
-     "rank": 92,
+     "rank": 9,
      "better": false
     },
     {
      "key": "pass_off",
      "label": "Passing: points added per pass",
-     "value": 0.168,
+     "value": 0.303,
      "fmt": "3",
-     "rank": 84,
+     "rank": 43,
      "better": true
     },
     {
      "key": "rush_off",
      "label": "Rushing: points added per rush",
-     "value": 0.162,
+     "value": 0.134,
      "fmt": "3",
-     "rank": 24,
+     "rank": 38,
      "better": true
     },
     {
      "key": "pass_def",
      "label": "Pass defense: per pass allowed",
-     "value": 0.234,
+     "value": 0.102,
      "fmt": "3",
-     "rank": 99,
+     "rank": 39,
      "better": false
     },
     {
      "key": "rush_def",
      "label": "Run defense: per rush allowed",
-     "value": 0.067,
+     "value": -0.228,
      "fmt": "3",
-     "rank": 89,
+     "rank": 1,
      "better": false
     },
     {
      "key": "line_off",
      "label": "Offensive line yards",
-     "value": 2.82,
+     "value": 3.27,
      "fmt": "2",
-     "rank": 101,
+     "rank": 21,
      "better": true
     },
     {
      "key": "stuff_def",
      "label": "Defense: stuff rate",
-     "value": 0.1768,
+     "value": 0.2303,
      "fmt": "pct",
-     "rank": 93,
+     "rank": 24,
      "better": true
     },
     {
@@ -226,17 +226,293 @@
     {
      "key": "ppd_off",
      "label": "Points per drive",
-     "value": 2.42,
+     "value": 2.22,
      "fmt": "2",
-     "rank": 52,
+     "rank": 74,
      "better": true
     },
     {
      "key": "ppd_def",
      "label": "Points per drive allowed",
-     "value": 2.05,
+     "value": 1.14,
      "fmt": "2",
-     "rank": 71,
+     "rank": 5,
+     "better": false
+    },
+    {
+     "key": "field_off",
+     "label": "Average starting field position (yards to go)",
+     "value": 69.3,
+     "fmt": "1",
+     "rank": 35,
+     "better": false
+    },
+    {
+     "key": "to_margin",
+     "label": "Turnover margin per game",
+     "value": 0.31,
+     "fmt": "2",
+     "rank": 41,
+     "better": true
+    },
+    {
+     "key": "pen",
+     "label": "Penalty yards per game",
+     "value": 42.9,
+     "fmt": "1",
+     "rank": 20,
+     "better": false
+    },
+    {
+     "key": "plays",
+     "label": "Plays per game (pace)",
+     "value": 64.9,
+     "fmt": "1",
+     "rank": null,
+     "better": null
+    }
+   ],
+   "rating": {
+    "rank": 11,
+    "overall": 12.09,
+    "offense": 28.62,
+    "defense": 16.53
+   }
+  },
+  "home": {
+   "team": "Notre Dame",
+   "rank_ap": 3,
+   "records": {
+    "su": "11\u20131",
+    "ats": "7\u20135",
+    "ou": "7\u20135"
+   },
+   "recent": [
+    {
+     "date": "2026-11-28T17:00:00+00:00",
+     "season": 2026,
+     "opp": "Syracuse",
+     "site": "A",
+     "pts": 52,
+     "opp_pts": 17,
+     "result": "W",
+     "spread": -24.5,
+     "cover": "W",
+     "total": 53.5,
+     "ou": "O"
+    },
+    {
+     "date": "2026-11-22T00:30:00+00:00",
+     "season": 2026,
+     "opp": "SMU",
+     "site": "H",
+     "pts": 24,
+     "opp_pts": 3,
+     "result": "W",
+     "spread": -20.5,
+     "cover": "W",
+     "total": 55.5,
+     "ou": "U"
+    },
+    {
+     "date": "2026-11-14T20:30:00+00:00",
+     "season": 2026,
+     "opp": "Boston College",
+     "site": "H",
+     "pts": 41,
+     "opp_pts": 7,
+     "result": "W",
+     "spread": -29.5,
+     "cover": "W",
+     "total": 51.5,
+     "ou": "U"
+    },
+    {
+     "date": "2026-11-08T00:30:00+00:00",
+     "season": 2026,
+     "opp": "Miami",
+     "site": "H",
+     "pts": 31,
+     "opp_pts": 24,
+     "result": "W",
+     "spread": -7.5,
+     "cover": "L",
+     "total": 54.5,
+     "ou": "O"
+    },
+    {
+     "date": "2026-10-31T16:00:00+00:00",
+     "season": 2026,
+     "opp": "Navy",
+     "site": "N",
+     "pts": 35,
+     "opp_pts": 13,
+     "result": "W",
+     "spread": -30.5,
+     "cover": "L",
+     "total": 54.5,
+     "ou": "U"
+    }
+   ],
+   "stats": [
+    {
+     "key": "ppg",
+     "label": "Points per game",
+     "value": 39.2,
+     "fmt": "1",
+     "rank": 7,
+     "better": true
+    },
+    {
+     "key": "papg",
+     "label": "Points allowed per game",
+     "value": 13.2,
+     "fmt": "1",
+     "rank": 3,
+     "better": false
+    },
+    {
+     "key": "epa_off",
+     "label": "Offense: points added per play",
+     "value": 0.45,
+     "fmt": "3",
+     "rank": 1,
+     "better": true
+    },
+    {
+     "key": "epa_def",
+     "label": "Defense: points added per play allowed",
+     "value": -0.143,
+     "fmt": "3",
+     "rank": 4,
+     "better": false
+    },
+    {
+     "key": "succ_off",
+     "label": "Offense: success rate",
+     "value": 0.5372,
+     "fmt": "pct",
+     "rank": 1,
+     "better": true
+    },
+    {
+     "key": "succ_def",
+     "label": "Defense: success rate allowed",
+     "value": 0.3274,
+     "fmt": "pct",
+     "rank": 4,
+     "better": false
+    },
+    {
+     "key": "expl_off",
+     "label": "Offense: explosiveness",
+     "value": 1.27,
+     "fmt": "2",
+     "rank": 63,
+     "better": true
+    },
+    {
+     "key": "expl_def",
+     "label": "Defense: explosiveness allowed",
+     "value": 1.2,
+     "fmt": "2",
+     "rank": 38,
+     "better": false
+    },
+    {
+     "key": "pass_off",
+     "label": "Passing: points added per pass",
+     "value": 0.549,
+     "fmt": "3",
+     "rank": 2,
+     "better": true
+    },
+    {
+     "key": "rush_off",
+     "label": "Rushing: points added per rush",
+     "value": 0.35,
+     "fmt": "3",
+     "rank": 2,
+     "better": true
+    },
+    {
+     "key": "pass_def",
+     "label": "Pass defense: per pass allowed",
+     "value": -0.012,
+     "fmt": "3",
+     "rank": 10,
+     "better": false
+    },
+    {
+     "key": "rush_def",
+     "label": "Run defense: per rush allowed",
+     "value": -0.185,
+     "fmt": "3",
+     "rank": 4,
+     "better": false
+    },
+    {
+     "key": "line_off",
+     "label": "Offensive line yards",
+     "value": 3.36,
+     "fmt": "2",
+     "rank": 13,
+     "better": true
+    },
+    {
+     "key": "stuff_def",
+     "label": "Defense: stuff rate",
+     "value": 0.2084,
+     "fmt": "pct",
+     "rank": 52,
+     "better": true
+    },
+    {
+     "key": "ppo_off",
+     "label": "Points per scoring chance",
+     "value": null,
+     "fmt": "2",
+     "rank": null,
+     "better": true
+    },
+    {
+     "key": "ppo_def",
+     "label": "Points per scoring chance allowed",
+     "value": null,
+     "fmt": "2",
+     "rank": null,
+     "better": false
+    },
+    {
+     "key": "havoc_def",
+     "label": "Havoc created",
+     "value": null,
+     "fmt": "pct",
+     "rank": null,
+     "better": true
+    },
+    {
+     "key": "havoc_off",
+     "label": "Havoc allowed",
+     "value": null,
+     "fmt": "pct",
+     "rank": null,
+     "better": false
+    },
+    {
+     "key": "ppd_off",
+     "label": "Points per drive",
+     "value": 3.46,
+     "fmt": "2",
+     "rank": 3,
+     "better": true
+    },
+    {
+     "key": "ppd_def",
+     "label": "Points per drive allowed",
+     "value": 1.22,
+     "fmt": "2",
+     "rank": 7,
      "better": false
     },
     {
@@ -244,315 +520,39 @@
      "label": "Average starting field position (yards to go)",
      "value": 70.2,
      "fmt": "1",
-     "rank": 57,
-     "better": false
-    },
-    {
-     "key": "to_margin",
-     "label": "Turnover margin per game",
-     "value": 0.23,
-     "fmt": "2",
-     "rank": 50,
-     "better": true
-    },
-    {
-     "key": "pen",
-     "label": "Penalty yards per game",
-     "value": 77.3,
-     "fmt": "1",
-     "rank": 135,
-     "better": false
-    },
-    {
-     "key": "plays",
-     "label": "Plays per game (pace)",
-     "value": 68.7,
-     "fmt": "1",
-     "rank": null,
-     "better": null
-    }
-   ],
-   "rating": {
-    "rank": 50,
-    "overall": 1.57,
-    "offense": 28.59,
-    "defense": 27.02
-   }
-  },
-  "home": {
-   "team": "Air Force",
-   "rank_ap": null,
-   "records": {
-    "su": "9\u20133",
-    "ats": "8\u20134",
-    "ou": "7\u20135"
-   },
-   "recent": [
-    {
-     "date": "2026-11-27T21:30:00+00:00",
-     "season": 2026,
-     "opp": "New Mexico",
-     "site": "A",
-     "pts": 19,
-     "opp_pts": 42,
-     "result": "L",
-     "spread": 7.0,
-     "cover": "L",
-     "total": 42.5,
-     "ou": "O"
-    },
-    {
-     "date": "2026-11-21T01:00:00+00:00",
-     "season": 2026,
-     "opp": "UTEP",
-     "site": "H",
-     "pts": 52,
-     "opp_pts": 3,
-     "result": "W",
-     "spread": -23.5,
-     "cover": "W",
-     "total": 48.5,
-     "ou": "O"
-    },
-    {
-     "date": "2026-11-15T00:00:00+00:00",
-     "season": 2026,
-     "opp": "San Jos\u00e9 State",
-     "site": "H",
-     "pts": 24,
-     "opp_pts": 3,
-     "result": "W",
-     "spread": -15.5,
-     "cover": "W",
-     "total": 50.5,
-     "ou": "U"
-    },
-    {
-     "date": "2026-11-08T00:30:00+00:00",
-     "season": 2026,
-     "opp": "Army",
-     "site": "A",
-     "pts": 24,
-     "opp_pts": 21,
-     "result": "W",
-     "spread": 3.5,
-     "cover": "W",
-     "total": 43.5,
-     "ou": "O"
-    },
-    {
-     "date": "2026-10-31T19:00:00+00:00",
-     "season": 2026,
-     "opp": "UConn",
-     "site": "H",
-     "pts": 35,
-     "opp_pts": 26,
-     "result": "W",
-     "spread": -2.5,
-     "cover": "W",
-     "total": 53.5,
-     "ou": "O"
-    }
-   ],
-   "stats": [
-    {
-     "key": "ppg",
-     "label": "Points per game",
-     "value": 29.4,
-     "fmt": "1",
-     "rank": 48,
-     "better": true
-    },
-    {
-     "key": "papg",
-     "label": "Points allowed per game",
-     "value": 20.1,
-     "fmt": "1",
-     "rank": 29,
-     "better": false
-    },
-    {
-     "key": "epa_off",
-     "label": "Offense: points added per play",
-     "value": 0.212,
-     "fmt": "3",
-     "rank": 32,
-     "better": true
-    },
-    {
-     "key": "epa_def",
-     "label": "Defense: points added per play allowed",
-     "value": 0.031,
-     "fmt": "3",
-     "rank": 40,
-     "better": false
-    },
-    {
-     "key": "succ_off",
-     "label": "Offense: success rate",
-     "value": 0.492,
-     "fmt": "pct",
-     "rank": 15,
-     "better": true
-    },
-    {
-     "key": "succ_def",
-     "label": "Defense: success rate allowed",
-     "value": 0.3944,
-     "fmt": "pct",
-     "rank": 55,
-     "better": false
-    },
-    {
-     "key": "expl_off",
-     "label": "Offense: explosiveness",
-     "value": 1.08,
-     "fmt": "2",
-     "rank": 136,
-     "better": true
-    },
-    {
-     "key": "expl_def",
-     "label": "Defense: explosiveness allowed",
-     "value": 1.24,
-     "fmt": "2",
-     "rank": 60,
-     "better": false
-    },
-    {
-     "key": "pass_off",
-     "label": "Passing: points added per pass",
-     "value": -0.128,
-     "fmt": "3",
-     "rank": 137,
-     "better": true
-    },
-    {
-     "key": "rush_off",
-     "label": "Rushing: points added per rush",
-     "value": 0.214,
-     "fmt": "3",
-     "rank": 11,
-     "better": true
-    },
-    {
-     "key": "pass_def",
-     "label": "Pass defense: per pass allowed",
-     "value": 0.135,
-     "fmt": "3",
-     "rank": 48,
-     "better": false
-    },
-    {
-     "key": "rush_def",
-     "label": "Run defense: per rush allowed",
-     "value": -0.014,
-     "fmt": "3",
-     "rank": 48,
-     "better": false
-    },
-    {
-     "key": "line_off",
-     "label": "Offensive line yards",
-     "value": 3.52,
-     "fmt": "2",
-     "rank": 4,
-     "better": true
-    },
-    {
-     "key": "stuff_def",
-     "label": "Defense: stuff rate",
-     "value": 0.1889,
-     "fmt": "pct",
-     "rank": 78,
-     "better": true
-    },
-    {
-     "key": "ppo_off",
-     "label": "Points per scoring chance",
-     "value": null,
-     "fmt": "2",
-     "rank": null,
-     "better": true
-    },
-    {
-     "key": "ppo_def",
-     "label": "Points per scoring chance allowed",
-     "value": null,
-     "fmt": "2",
-     "rank": null,
-     "better": false
-    },
-    {
-     "key": "havoc_def",
-     "label": "Havoc created",
-     "value": null,
-     "fmt": "pct",
-     "rank": null,
-     "better": true
-    },
-    {
-     "key": "havoc_off",
-     "label": "Havoc allowed",
-     "value": null,
-     "fmt": "pct",
-     "rank": null,
-     "better": false
-    },
-    {
-     "key": "ppd_off",
-     "label": "Points per drive",
-     "value": 3.13,
-     "fmt": "2",
-     "rank": 10,
-     "better": true
-    },
-    {
-     "key": "ppd_def",
-     "label": "Points per drive allowed",
-     "value": 2.22,
-     "fmt": "2",
-     "rank": 87,
-     "better": false
-    },
-    {
-     "key": "field_off",
-     "label": "Average starting field position (yards to go)",
-     "value": 69.8,
-     "fmt": "1",
-     "rank": 50,
-     "better": false
-    },
-    {
-     "key": "to_margin",
-     "label": "Turnover margin per game",
-     "value": 0.08,
-     "fmt": "2",
      "rank": 59,
+     "better": false
+    },
+    {
+     "key": "to_margin",
+     "label": "Turnover margin per game",
+     "value": 1.5,
+     "fmt": "2",
+     "rank": 1,
      "better": true
     },
     {
      "key": "pen",
      "label": "Penalty yards per game",
-     "value": 33.7,
+     "value": 38.7,
      "fmt": "1",
-     "rank": 3,
+     "rank": 9,
      "better": false
     },
     {
      "key": "plays",
      "label": "Plays per game (pace)",
-     "value": 73.8,
+     "value": 68.4,
      "fmt": "1",
      "rank": null,
      "better": null
     }
    ],
    "rating": {
-    "rank": 79,
-    "overall": -1.48,
-    "offense": 25.35,
-    "defense": 26.83
+    "rank": 2,
+    "overall": 19.06,
+    "offense": 35.24,
+    "defense": 16.18
    }
   }
  },
