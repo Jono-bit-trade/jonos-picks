@@ -1,78 +1,78 @@
 {
- "id": 401874416,
+ "id": 401874321,
  "season": 2026,
  "n_teams": 138,
  "teams": {
   "away": {
-   "team": "San Diego State",
-   "rank_ap": null,
+   "team": "Texas",
+   "rank_ap": 5,
    "records": {
-    "su": "6\u20137",
-    "ats": "6\u20137",
-    "ou": "6\u20137"
+    "su": "11\u20133",
+    "ats": "7\u20136\u20131",
+    "ou": "7\u20137"
    },
    "recent": [
     {
-     "date": "2026-12-05T01:00:00+00:00",
+     "date": "2026-12-19T20:30:00+00:00",
      "season": 2026,
      "opp": "Boise State",
-     "site": "A",
-     "pts": 17,
-     "opp_pts": 28,
-     "result": "L",
-     "spread": 17.5,
+     "site": "H",
+     "pts": 44,
+     "opp_pts": 18,
+     "result": "W",
+     "spread": -19.5,
      "cover": "W",
-     "total": 55.5,
-     "ou": "U"
+     "total": 51.5,
+     "ou": "O"
     },
     {
-     "date": "2026-11-28T23:30:00+00:00",
+     "date": "2026-12-05T21:00:00+00:00",
      "season": 2026,
-     "opp": "Washington State",
-     "site": "A",
-     "pts": 14,
-     "opp_pts": 20,
+     "opp": "Georgia",
+     "site": "N",
+     "pts": 17,
+     "opp_pts": 34,
      "result": "L",
-     "spread": 3.5,
+     "spread": 7.5,
      "cover": "L",
-     "total": 46.5,
+     "total": 43.5,
+     "ou": "O"
+    },
+    {
+     "date": "2026-11-28T00:30:00+00:00",
+     "season": 2026,
+     "opp": "Texas A&M",
+     "site": "A",
+     "pts": 16,
+     "opp_pts": 6,
+     "result": "W",
+     "spread": -10.0,
+     "cover": "P",
+     "total": 41.5,
      "ou": "U"
     },
     {
-     "date": "2026-11-22T02:30:00+00:00",
+     "date": "2026-11-21T20:30:00+00:00",
      "season": 2026,
-     "opp": "Boise State",
+     "opp": "Arkansas",
+     "site": "H",
+     "pts": 45,
+     "opp_pts": 3,
+     "result": "W",
+     "spread": -18.5,
+     "cover": "W",
+     "total": 46.5,
+     "ou": "O"
+    },
+    {
+     "date": "2026-11-15T00:30:00+00:00",
+     "season": 2026,
+     "opp": "LSU",
      "site": "A",
      "pts": 22,
-     "opp_pts": 20,
+     "opp_pts": 21,
      "result": "W",
-     "spread": 20.5,
-     "cover": "W",
-     "total": 60.5,
-     "ou": "U"
-    },
-    {
-     "date": "2026-11-15T02:30:00+00:00",
-     "season": 2026,
-     "opp": "Utah State",
-     "site": "H",
-     "pts": 30,
-     "opp_pts": 13,
-     "result": "W",
-     "spread": 3.0,
-     "cover": "W",
-     "total": 43.5,
-     "ou": "U"
-    },
-    {
-     "date": "2026-10-31T23:00:00+00:00",
-     "season": 2026,
-     "opp": "Washington State",
-     "site": "H",
-     "pts": 26,
-     "opp_pts": 20,
-     "result": "W",
-     "spread": -2.5,
+     "spread": 5.5,
      "cover": "W",
      "total": 47.5,
      "ou": "U"
@@ -82,113 +82,113 @@
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 24.7,
+     "value": 30.3,
      "fmt": "1",
-     "rank": 89,
+     "rank": 40,
      "better": true
     },
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 30.0,
+     "value": 17.1,
      "fmt": "1",
-     "rank": 113,
+     "rank": 12,
      "better": false
     },
     {
      "key": "epa_off",
      "label": "Offense: points added per play",
-     "value": 0.031,
+     "value": 0.063,
      "fmt": "3",
-     "rank": 111,
+     "rank": 94,
      "better": true
     },
     {
      "key": "epa_def",
      "label": "Defense: points added per play allowed",
-     "value": 0.104,
+     "value": -0.021,
      "fmt": "3",
-     "rank": 77,
+     "rank": 17,
      "better": false
     },
     {
      "key": "succ_off",
      "label": "Offense: success rate",
-     "value": 0.3711,
+     "value": 0.4201,
      "fmt": "pct",
-     "rank": 121,
+     "rank": 73,
      "better": true
     },
     {
      "key": "succ_def",
      "label": "Defense: success rate allowed",
-     "value": 0.4641,
+     "value": 0.3476,
      "fmt": "pct",
-     "rank": 125,
+     "rank": 10,
      "better": false
     },
     {
      "key": "expl_off",
      "label": "Offense: explosiveness",
-     "value": 1.3,
+     "value": 1.22,
      "fmt": "2",
-     "rank": 50,
+     "rank": 97,
      "better": true
     },
     {
      "key": "expl_def",
      "label": "Defense: explosiveness allowed",
-     "value": 1.1,
+     "value": 1.11,
      "fmt": "2",
-     "rank": 4,
+     "rank": 6,
      "better": false
     },
     {
      "key": "pass_off",
      "label": "Passing: points added per pass",
-     "value": 0.045,
+     "value": 0.229,
      "fmt": "3",
-     "rank": 118,
+     "rank": 63,
      "better": true
     },
     {
      "key": "rush_off",
      "label": "Rushing: points added per rush",
-     "value": 0.053,
+     "value": -0.021,
      "fmt": "3",
-     "rank": 79,
+     "rank": 113,
      "better": true
     },
     {
      "key": "pass_def",
      "label": "Pass defense: per pass allowed",
-     "value": 0.181,
+     "value": 0.096,
      "fmt": "3",
-     "rank": 74,
+     "rank": 36,
      "better": false
     },
     {
      "key": "rush_def",
      "label": "Run defense: per rush allowed",
-     "value": 0.05,
+     "value": -0.152,
      "fmt": "3",
-     "rank": 80,
+     "rank": 8,
      "better": false
     },
     {
      "key": "line_off",
      "label": "Offensive line yards",
-     "value": 3.0,
+     "value": 2.69,
      "fmt": "2",
-     "rank": 66,
+     "rank": 117,
      "better": true
     },
     {
      "key": "stuff_def",
      "label": "Defense: stuff rate",
-     "value": 0.1328,
+     "value": 0.2298,
      "fmt": "pct",
-     "rank": 134,
+     "rank": 25,
      "better": true
     },
     {
@@ -226,245 +226,245 @@
     {
      "key": "ppd_off",
      "label": "Points per drive",
-     "value": 1.82,
+     "value": 2.46,
      "fmt": "2",
-     "rank": 108,
+     "rank": 48,
      "better": true
     },
     {
      "key": "ppd_def",
      "label": "Points per drive allowed",
-     "value": 2.35,
+     "value": 1.12,
      "fmt": "2",
-     "rank": 110,
+     "rank": 3,
      "better": false
     },
     {
      "key": "field_off",
      "label": "Average starting field position (yards to go)",
-     "value": 68.9,
+     "value": 69.7,
      "fmt": "1",
-     "rank": 27,
+     "rank": 48,
      "better": false
     },
     {
      "key": "to_margin",
      "label": "Turnover margin per game",
-     "value": -0.08,
+     "value": -0.21,
      "fmt": "2",
-     "rank": 68,
+     "rank": 94,
      "better": true
     },
     {
      "key": "pen",
      "label": "Penalty yards per game",
-     "value": 46.5,
+     "value": 56.4,
      "fmt": "1",
-     "rank": 36,
+     "rank": 82,
      "better": false
     },
     {
      "key": "plays",
      "label": "Plays per game (pace)",
-     "value": 63.3,
+     "value": 66.7,
      "fmt": "1",
      "rank": null,
      "better": null
     }
    ],
    "rating": {
-    "rank": 64,
-    "overall": -0.41,
-    "offense": 24.26,
-    "defense": 24.67
+    "rank": 4,
+    "overall": 15.53,
+    "offense": 31.75,
+    "defense": 16.21
    }
   },
   "home": {
-   "team": "UNLV",
-   "rank_ap": null,
+   "team": "Wake Forest",
+   "rank_ap": 4,
    "records": {
-    "su": "8\u20134",
-    "ats": "6\u20136",
-    "ou": "4\u20138"
+    "su": "12\u20131",
+    "ats": "10\u20133",
+    "ou": "7\u20136"
    },
    "recent": [
     {
-     "date": "2026-11-29T02:00:00+00:00",
+     "date": "2026-12-05T17:00:00+00:00",
      "season": 2026,
-     "opp": "Nevada",
-     "site": "H",
+     "opp": "Miami",
+     "site": "N",
      "pts": 34,
-     "opp_pts": 14,
+     "opp_pts": 31,
      "result": "W",
-     "spread": -3.5,
+     "spread": 3.0,
      "cover": "W",
-     "total": 44.5,
+     "total": 58.5,
      "ou": "O"
     },
     {
-     "date": "2026-11-22T00:00:00+00:00",
+     "date": "2026-11-28T20:30:00+00:00",
      "season": 2026,
-     "opp": "San Jos\u00e9 State",
-     "site": "A",
-     "pts": 24,
-     "opp_pts": 22,
-     "result": "W",
-     "spread": -6.5,
-     "cover": "L",
-     "total": 48.5,
-     "ou": "U"
-    },
-    {
-     "date": "2026-11-15T00:30:00+00:00",
-     "season": 2026,
-     "opp": "New Mexico",
-     "site": "A",
-     "pts": 21,
-     "opp_pts": 17,
-     "result": "W",
-     "spread": 19.5,
-     "cover": "W",
-     "total": 46.5,
-     "ou": "U"
-    },
-    {
-     "date": "2026-11-08T03:30:00+00:00",
-     "season": 2026,
-     "opp": "Wyoming",
-     "site": "H",
-     "pts": 35,
-     "opp_pts": 41,
-     "result": "L",
-     "spread": -3.0,
-     "cover": "L",
-     "total": 50.5,
-     "ou": "O"
-    },
-    {
-     "date": "2026-11-01T02:30:00+00:00",
-     "season": 2026,
-     "opp": "Northern Illinois",
+     "opp": "Duke",
      "site": "H",
      "pts": 31,
-     "opp_pts": 24,
+     "opp_pts": 7,
      "result": "W",
-     "spread": -21.5,
+     "spread": -14.0,
+     "cover": "W",
+     "total": 54.5,
+     "ou": "U"
+    },
+    {
+     "date": "2026-11-21T17:00:00+00:00",
+     "season": 2026,
+     "opp": "Georgia Tech",
+     "site": "A",
+     "pts": 50,
+     "opp_pts": 29,
+     "result": "W",
+     "spread": -22.5,
      "cover": "L",
      "total": 55.5,
+     "ou": "O"
+    },
+    {
+     "date": "2026-11-14T17:00:00+00:00",
+     "season": 2026,
+     "opp": "SMU",
+     "site": "A",
+     "pts": 49,
+     "opp_pts": 7,
+     "result": "W",
+     "spread": 2.5,
+     "cover": "W",
+     "total": 60.5,
      "ou": "U"
+    },
+    {
+     "date": "2026-11-07T20:30:00+00:00",
+     "season": 2026,
+     "opp": "Merrimack",
+     "site": "H",
+     "pts": 77,
+     "opp_pts": 0,
+     "result": "W",
+     "spread": -46.5,
+     "cover": "W",
+     "total": 55.5,
+     "ou": "O"
     }
    ],
    "stats": [
     {
      "key": "ppg",
      "label": "Points per game",
-     "value": 26.2,
+     "value": 42.6,
      "fmt": "1",
-     "rank": 83,
+     "rank": 1,
      "better": true
     },
     {
      "key": "papg",
      "label": "Points allowed per game",
-     "value": 23.7,
+     "value": 16.7,
      "fmt": "1",
-     "rank": 61,
+     "rank": 9,
      "better": false
     },
     {
      "key": "epa_off",
      "label": "Offense: points added per play",
-     "value": 0.116,
+     "value": 0.437,
      "fmt": "3",
-     "rank": 78,
+     "rank": 2,
      "better": true
     },
     {
      "key": "epa_def",
      "label": "Defense: points added per play allowed",
-     "value": 0.094,
+     "value": -0.046,
      "fmt": "3",
-     "rank": 73,
+     "rank": 12,
      "better": false
     },
     {
      "key": "succ_off",
      "label": "Offense: success rate",
-     "value": 0.4026,
+     "value": 0.5346,
      "fmt": "pct",
-     "rank": 97,
+     "rank": 3,
      "better": true
     },
     {
      "key": "succ_def",
      "label": "Defense: success rate allowed",
-     "value": 0.4089,
+     "value": 0.3602,
      "fmt": "pct",
-     "rank": 71,
+     "rank": 20,
      "better": false
     },
     {
      "key": "expl_off",
      "label": "Offense: explosiveness",
-     "value": 1.35,
+     "value": 1.34,
      "fmt": "2",
-     "rank": 24,
+     "rank": 27,
      "better": true
     },
     {
      "key": "expl_def",
      "label": "Defense: explosiveness allowed",
-     "value": 1.27,
+     "value": 1.18,
      "fmt": "2",
-     "rank": 77,
+     "rank": 30,
      "better": false
     },
     {
      "key": "pass_off",
      "label": "Passing: points added per pass",
-     "value": 0.244,
+     "value": 0.543,
      "fmt": "3",
-     "rank": 60,
+     "rank": 3,
      "better": true
     },
     {
      "key": "rush_off",
      "label": "Rushing: points added per rush",
-     "value": 0.029,
+     "value": 0.368,
      "fmt": "3",
-     "rank": 89,
+     "rank": 1,
      "better": true
     },
     {
      "key": "pass_def",
      "label": "Pass defense: per pass allowed",
-     "value": 0.045,
+     "value": 0.006,
      "fmt": "3",
-     "rank": 24,
+     "rank": 16,
      "better": false
     },
     {
      "key": "rush_def",
      "label": "Run defense: per rush allowed",
-     "value": 0.126,
+     "value": -0.13,
      "fmt": "3",
-     "rank": 111,
+     "rank": 13,
      "better": false
     },
     {
      "key": "line_off",
      "label": "Offensive line yards",
-     "value": 2.98,
+     "value": 3.55,
      "fmt": "2",
-     "rank": 67,
+     "rank": 2,
      "better": true
     },
     {
      "key": "stuff_def",
      "label": "Defense: stuff rate",
-     "value": 0.1708,
+     "value": 0.2908,
      "fmt": "pct",
-     "rank": 101,
+     "rank": 4,
      "better": true
     },
     {
@@ -502,208 +502,64 @@
     {
      "key": "ppd_off",
      "label": "Points per drive",
-     "value": 2.08,
+     "value": 3.8,
      "fmt": "2",
-     "rank": 86,
+     "rank": 1,
      "better": true
     },
     {
      "key": "ppd_def",
      "label": "Points per drive allowed",
-     "value": 2.04,
+     "value": 1.79,
      "fmt": "2",
-     "rank": 69,
+     "rank": 40,
      "better": false
     },
     {
      "key": "field_off",
      "label": "Average starting field position (yards to go)",
-     "value": 70.4,
+     "value": 68.2,
      "fmt": "1",
-     "rank": 68,
+     "rank": 16,
      "better": false
     },
     {
      "key": "to_margin",
      "label": "Turnover margin per game",
-     "value": -0.17,
+     "value": 0.62,
      "fmt": "2",
-     "rank": 83,
+     "rank": 15,
      "better": true
     },
     {
      "key": "pen",
      "label": "Penalty yards per game",
-     "value": 54.5,
+     "value": 76.3,
      "fmt": "1",
-     "rank": 75,
+     "rank": 134,
      "better": false
     },
     {
      "key": "plays",
      "label": "Plays per game (pace)",
-     "value": 66.2,
+     "value": 66.5,
      "fmt": "1",
      "rank": null,
      "better": null
     }
    ],
    "rating": {
-    "rank": 74,
-    "overall": -1.07,
-    "offense": 26.61,
-    "defense": 27.67
+    "rank": 8,
+    "overall": 13.41,
+    "offense": 33.21,
+    "defense": 19.8
    }
   }
  },
- "h2h": [
-  {
-   "date": "2024-11-17T03:30:00+00:00",
-   "season": 2024,
-   "opp": "San Diego State",
-   "site": "H",
-   "pts": 41,
-   "opp_pts": 20,
-   "result": "W",
-   "spread": -22.0,
-   "cover": "L",
-   "total": 55.5,
-   "ou": "O"
-  },
-  {
-   "date": "2022-11-05T23:00:00+00:00",
-   "season": 2022,
-   "opp": "San Diego State",
-   "site": "A",
-   "pts": 10,
-   "opp_pts": 14,
-   "result": "L",
-   "spread": 5.0,
-   "cover": "W",
-   "total": 47.0,
-   "ou": "U"
-  },
-  {
-   "date": "2021-11-20T04:30:00+00:00",
-   "season": 2021,
-   "opp": "San Diego State",
-   "site": "H",
-   "pts": 20,
-   "opp_pts": 28,
-   "result": "L",
-   "spread": 11.0,
-   "cover": "W",
-   "total": 41.0,
-   "ou": "O"
-  },
-  {
-   "date": "2020-10-25T02:30:00+00:00",
-   "season": 2020,
-   "opp": "San Diego State",
-   "site": "A",
-   "pts": 6,
-   "opp_pts": 34,
-   "result": "L",
-   "spread": 14.0,
-   "cover": "L",
-   "total": 50.5,
-   "ou": "U"
-  },
-  {
-   "date": "2019-10-27T02:30:00+00:00",
-   "season": 2019,
-   "opp": "San Diego State",
-   "site": "H",
-   "pts": 17,
-   "opp_pts": 20,
-   "result": "L",
-   "spread": 11.5,
-   "cover": "W",
-   "total": 44.5,
-   "ou": "U"
-  },
-  {
-   "date": "2018-11-11T03:30:00+00:00",
-   "season": 2018,
-   "opp": "San Diego State",
-   "site": "A",
-   "pts": 27,
-   "opp_pts": 24,
-   "result": "W",
-   "spread": 24.0,
-   "cover": "W",
-   "total": 52.0,
-   "ou": "U"
-  },
-  {
-   "date": "2017-10-08T02:45:00+00:00",
-   "season": 2017,
-   "opp": "San Diego State",
-   "site": "H",
-   "pts": 10,
-   "opp_pts": 41,
-   "result": "L",
-   "spread": 9.5,
-   "cover": "L",
-   "total": 56.5,
-   "ou": "U"
-  },
-  {
-   "date": "2016-10-09T02:30:00+00:00",
-   "season": 2016,
-   "opp": "San Diego State",
-   "site": "A",
-   "pts": 7,
-   "opp_pts": 26,
-   "result": "L",
-   "spread": 17.5,
-   "cover": "L",
-   "total": null,
-   "ou": null
-  },
-  {
-   "date": "2015-11-22T03:30:00+00:00",
-   "season": 2015,
-   "opp": "San Diego State",
-   "site": "H",
-   "pts": 14,
-   "opp_pts": 52,
-   "result": "L",
-   "spread": 11.0,
-   "cover": "L",
-   "total": null,
-   "ou": null
-  },
-  {
-   "date": "2014-09-28T00:00:00+00:00",
-   "season": 2014,
-   "opp": "San Diego State",
-   "site": "A",
-   "pts": 17,
-   "opp_pts": 34,
-   "result": "L",
-   "spread": 17.0,
-   "cover": "P",
-   "total": null,
-   "ou": null
-  },
-  {
-   "date": "2013-12-01T03:30:00+00:00",
-   "season": 2013,
-   "opp": "San Diego State",
-   "site": "H",
-   "pts": 45,
-   "opp_pts": 19,
-   "result": "W",
-   "spread": 3.0,
-   "cover": "W",
-   "total": null,
-   "ou": null
-  }
- ],
+ "h2h": [],
  "h2h_record": {
-  "su": "3\u20138",
-  "ats": "5\u20135\u20131",
-  "ou": "2\u20135"
+  "su": "0\u20130",
+  "ats": "0\u20130",
+  "ou": "0\u20130"
  }
 }
