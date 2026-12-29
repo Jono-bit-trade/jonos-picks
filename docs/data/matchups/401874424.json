@@ -180,7 +180,7 @@
      "label": "Offensive line yards",
      "value": 2.64,
      "fmt": "2",
-     "rank": 122,
+     "rank": 123,
      "better": true
     },
     {
@@ -275,8 +275,8 @@
    "rating": {
     "rank": 95,
     "overall": -3.94,
-    "offense": 21.16,
-    "defense": 25.1
+    "offense": 21.15,
+    "defense": 25.09
    }
   },
   "home": {
@@ -376,7 +376,7 @@
      "label": "Offense: points added per play",
      "value": 0.147,
      "fmt": "3",
-     "rank": 59,
+     "rank": 58,
      "better": true
     },
     {
@@ -416,7 +416,7 @@
      "label": "Defense: explosiveness allowed",
      "value": 1.24,
      "fmt": "2",
-     "rank": 59,
+     "rank": 60,
      "better": false
     },
     {
@@ -504,7 +504,7 @@
      "label": "Points per drive",
      "value": 2.32,
      "fmt": "2",
-     "rank": 60,
+     "rank": 59,
      "better": true
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 39,
-    "overall": 4.05,
+    "overall": 4.07,
     "offense": 27.11,
-    "defense": 23.06
+    "defense": 23.04
    }
   }
  },

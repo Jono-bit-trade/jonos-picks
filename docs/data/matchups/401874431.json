@@ -84,7 +84,7 @@
      "label": "Points per game",
      "value": 27.6,
      "fmt": "1",
-     "rank": 68,
+     "rank": 67,
      "better": true
     },
     {
@@ -100,7 +100,7 @@
      "label": "Offense: points added per play",
      "value": 0.136,
      "fmt": "3",
-     "rank": 66,
+     "rank": 65,
      "better": true
     },
     {
@@ -148,7 +148,7 @@
      "label": "Passing: points added per pass",
      "value": 0.195,
      "fmt": "3",
-     "rank": 73,
+     "rank": 72,
      "better": true
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": -0.0,
      "fmt": "3",
-     "rank": 15,
+     "rank": 14,
      "better": false
     },
     {
@@ -236,7 +236,7 @@
      "label": "Points per drive allowed",
      "value": 1.57,
      "fmt": "2",
-     "rank": 24,
+     "rank": 23,
      "better": false
     },
     {
@@ -273,10 +273,10 @@
     }
    ],
    "rating": {
-    "rank": 36,
-    "overall": 4.63,
-    "offense": 27.94,
-    "defense": 23.32
+    "rank": 35,
+    "overall": 4.62,
+    "offense": 27.93,
+    "defense": 23.3
    }
   },
   "home": {
@@ -424,7 +424,7 @@
      "label": "Passing: points added per pass",
      "value": 0.43,
      "fmt": "3",
-     "rank": 15,
+     "rank": 16,
      "better": true
     },
     {
@@ -456,7 +456,7 @@
      "label": "Offensive line yards",
      "value": 2.65,
      "fmt": "2",
-     "rank": 118,
+     "rank": 119,
      "better": true
     },
     {
@@ -550,8 +550,8 @@
    ],
    "rating": {
     "rank": 24,
-    "overall": 6.3,
-    "offense": 29.01,
+    "overall": 6.28,
+    "offense": 29.0,
     "defense": 22.71
    }
   }

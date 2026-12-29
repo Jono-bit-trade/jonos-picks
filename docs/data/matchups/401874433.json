@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.17,
      "fmt": "2",
-     "rank": 52,
+     "rank": 51,
      "better": true
     },
     {
@@ -274,9 +274,9 @@
    ],
    "rating": {
     "rank": 63,
-    "overall": -0.15,
-    "offense": 29.35,
-    "defense": 29.49
+    "overall": -0.16,
+    "offense": 29.32,
+    "defense": 29.48
    }
   },
   "home": {
@@ -400,7 +400,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.3723,
      "fmt": "pct",
-     "rank": 33,
+     "rank": 32,
      "better": false
     },
     {
@@ -440,7 +440,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.014,
      "fmt": "3",
-     "rank": 18,
+     "rank": 17,
      "better": false
     },
     {
@@ -551,7 +551,7 @@
    "rating": {
     "rank": 47,
     "overall": 2.43,
-    "offense": 27.66,
+    "offense": 27.65,
     "defense": 25.22
    }
   }

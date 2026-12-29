@@ -92,7 +92,7 @@
      "label": "Points allowed per game",
      "value": 17.1,
      "fmt": "1",
-     "rank": 12,
+     "rank": 11,
      "better": false
     },
     {
@@ -116,7 +116,7 @@
      "label": "Offense: success rate",
      "value": 0.4201,
      "fmt": "pct",
-     "rank": 70,
+     "rank": 69,
      "better": true
     },
     {
@@ -148,7 +148,7 @@
      "label": "Passing: points added per pass",
      "value": 0.229,
      "fmt": "3",
-     "rank": 65,
+     "rank": 64,
      "better": true
     },
     {
@@ -180,7 +180,7 @@
      "label": "Offensive line yards",
      "value": 2.69,
      "fmt": "2",
-     "rank": 116,
+     "rank": 117,
      "better": true
     },
     {
@@ -274,7 +274,7 @@
    ],
    "rating": {
     "rank": 4,
-    "overall": 15.46,
+    "overall": 15.45,
     "offense": 31.7,
     "defense": 16.25
    }
@@ -408,7 +408,7 @@
      "label": "Offense: explosiveness",
      "value": 1.34,
      "fmt": "2",
-     "rank": 27,
+     "rank": 25,
      "better": true
     },
     {
@@ -440,7 +440,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.006,
      "fmt": "3",
-     "rank": 16,
+     "rank": 15,
      "better": false
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 8,
-    "overall": 13.09,
+    "overall": 13.05,
     "offense": 33.03,
-    "defense": 19.94
+    "defense": 19.98
    }
   }
  },

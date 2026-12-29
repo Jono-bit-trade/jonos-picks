@@ -148,7 +148,7 @@
      "label": "Passing: points added per pass",
      "value": 0.216,
      "fmt": "3",
-     "rank": 66,
+     "rank": 65,
      "better": true
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.237,
      "fmt": "3",
-     "rank": 100,
+     "rank": 99,
      "better": false
     },
     {
@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.08,
      "fmt": "2",
-     "rank": 59,
+     "rank": 58,
      "better": true
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 73,
-    "overall": -1.06,
-    "offense": 26.21,
+    "overall": -1.03,
+    "offense": 26.24,
     "defense": 27.27
    }
   },
@@ -432,7 +432,7 @@
      "label": "Rushing: points added per rush",
      "value": 0.093,
      "fmt": "3",
-     "rank": 58,
+     "rank": 59,
      "better": true
     },
     {
@@ -448,7 +448,7 @@
      "label": "Run defense: per rush allowed",
      "value": -0.102,
      "fmt": "3",
-     "rank": 18,
+     "rank": 19,
      "better": false
     },
     {
@@ -504,7 +504,7 @@
      "label": "Points per drive",
      "value": 2.73,
      "fmt": "2",
-     "rank": 25,
+     "rank": 26,
      "better": true
     },
     {
@@ -512,7 +512,7 @@
      "label": "Points per drive allowed",
      "value": 1.53,
      "fmt": "2",
-     "rank": 16,
+     "rank": 15,
      "better": false
     },
     {
@@ -520,7 +520,7 @@
      "label": "Average starting field position (yards to go)",
      "value": 70.8,
      "fmt": "1",
-     "rank": 76,
+     "rank": 77,
      "better": false
     },
     {
@@ -551,8 +551,8 @@
    "rating": {
     "rank": 19,
     "overall": 8.36,
-    "offense": 28.24,
-    "defense": 19.88
+    "offense": 28.22,
+    "defense": 19.87
    }
   }
  },

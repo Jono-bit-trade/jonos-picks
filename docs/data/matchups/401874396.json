@@ -116,7 +116,7 @@
      "label": "Offense: success rate",
      "value": 0.4753,
      "fmt": "pct",
-     "rank": 23,
+     "rank": 22,
      "better": true
     },
     {
@@ -148,7 +148,7 @@
      "label": "Passing: points added per pass",
      "value": 0.429,
      "fmt": "3",
-     "rank": 16,
+     "rank": 17,
      "better": true
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.182,
      "fmt": "3",
-     "rank": 73,
+     "rank": 72,
      "better": false
     },
     {
@@ -260,7 +260,7 @@
      "label": "Penalty yards per game",
      "value": 57.8,
      "fmt": "1",
-     "rank": 91,
+     "rank": 92,
      "better": false
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 38,
-    "overall": 4.24,
-    "offense": 28.95,
+    "overall": 4.23,
+    "offense": 28.94,
     "defense": 24.71
    }
   },
@@ -424,7 +424,7 @@
      "label": "Passing: points added per pass",
      "value": 0.183,
      "fmt": "3",
-     "rank": 79,
+     "rank": 78,
      "better": true
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 42,
-    "overall": 3.11,
-    "offense": 25.89,
-    "defense": 22.78
+    "overall": 3.1,
+    "offense": 25.87,
+    "defense": 22.77
    }
   }
  },

@@ -124,7 +124,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.3943,
      "fmt": "pct",
-     "rank": 55,
+     "rank": 54,
      "better": false
     },
     {
@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.349,
      "fmt": "3",
-     "rank": 125,
+     "rank": 126,
      "better": false
     },
     {
@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.25,
      "fmt": "2",
-     "rank": 44,
+     "rank": 45,
      "better": true
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 13,
-    "overall": 11.78,
-    "offense": 33.0,
+    "overall": 11.77,
+    "offense": 32.99,
     "defense": 21.22
    }
   },
@@ -360,7 +360,7 @@
      "label": "Points per game",
      "value": 35.1,
      "fmt": "1",
-     "rank": 19,
+     "rank": 18,
      "better": true
     },
     {
@@ -520,7 +520,7 @@
      "label": "Average starting field position (yards to go)",
      "value": 71.2,
      "fmt": "1",
-     "rank": 85,
+     "rank": 86,
      "better": false
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 16,
-    "overall": 10.74,
+    "overall": 10.75,
     "offense": 33.87,
-    "defense": 23.13
+    "defense": 23.12
    }
   }
  },

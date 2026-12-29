@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.178,
      "fmt": "3",
-     "rank": 72,
+     "rank": 71,
      "better": false
     },
     {
@@ -188,7 +188,7 @@
      "label": "Defense: stuff rate",
      "value": 0.1372,
      "fmt": "pct",
-     "rank": 133,
+     "rank": 132,
      "better": true
     },
     {
@@ -274,8 +274,8 @@
    ],
    "rating": {
     "rank": 20,
-    "overall": 8.3,
-    "offense": 31.24,
+    "overall": 8.28,
+    "offense": 31.21,
     "defense": 22.93
    }
   },
@@ -400,7 +400,7 @@
      "label": "Defense: success rate allowed",
      "value": 0.401,
      "fmt": "pct",
-     "rank": 62,
+     "rank": 60,
      "better": false
     },
     {
@@ -408,7 +408,7 @@
      "label": "Offense: explosiveness",
      "value": 1.33,
      "fmt": "2",
-     "rank": 33,
+     "rank": 32,
      "better": true
     },
     {
@@ -440,7 +440,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.159,
      "fmt": "3",
-     "rank": 60,
+     "rank": 59,
      "better": false
     },
     {
@@ -520,7 +520,7 @@
      "label": "Average starting field position (yards to go)",
      "value": 70.5,
      "fmt": "1",
-     "rank": 70,
+     "rank": 71,
      "better": false
     },
     {
@@ -549,10 +549,10 @@
     }
    ],
    "rating": {
-    "rank": 37,
-    "overall": 4.58,
-    "offense": 27.77,
-    "defense": 23.19
+    "rank": 36,
+    "overall": 4.56,
+    "offense": 27.75,
+    "defense": 23.18
    }
   }
  },

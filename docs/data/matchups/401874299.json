@@ -164,7 +164,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.183,
      "fmt": "3",
-     "rank": 75,
+     "rank": 74,
      "better": false
     },
     {
@@ -188,7 +188,7 @@
      "label": "Defense: stuff rate",
      "value": 0.2054,
      "fmt": "pct",
-     "rank": 60,
+     "rank": 62,
      "better": true
     },
     {
@@ -274,9 +274,9 @@
    ],
    "rating": {
     "rank": 6,
-    "overall": 14.28,
+    "overall": 14.25,
     "offense": 35.02,
-    "defense": 20.74
+    "defense": 20.77
    }
   },
   "home": {
@@ -440,7 +440,7 @@
      "label": "Pass defense: per pass allowed",
      "value": 0.022,
      "fmt": "3",
-     "rank": 19,
+     "rank": 18,
      "better": false
     },
     {
@@ -448,7 +448,7 @@
      "label": "Run defense: per rush allowed",
      "value": 0.05,
      "fmt": "3",
-     "rank": 79,
+     "rank": 78,
      "better": false
     },
     {
@@ -528,7 +528,7 @@
      "label": "Turnover margin per game",
      "value": 0.15,
      "fmt": "2",
-     "rank": 57,
+     "rank": 56,
      "better": true
     },
     {
@@ -550,9 +550,9 @@
    ],
    "rating": {
     "rank": 7,
-    "overall": 13.94,
-    "offense": 35.41,
-    "defense": 21.48
+    "overall": 13.96,
+    "offense": 35.43,
+    "defense": 21.47
    }
   }
  },

@@ -108,7 +108,7 @@
      "label": "Defense: points added per play allowed",
      "value": 0.001,
      "fmt": "3",
-     "rank": 30,
+     "rank": 29,
      "better": false
     },
     {
@@ -228,7 +228,7 @@
      "label": "Points per drive",
      "value": 2.72,
      "fmt": "2",
-     "rank": 26,
+     "rank": 27,
      "better": true
     },
     {
@@ -252,7 +252,7 @@
      "label": "Turnover margin per game",
      "value": 0.08,
      "fmt": "2",
-     "rank": 61,
+     "rank": 60,
      "better": true
     },
     {
@@ -275,7 +275,7 @@
    "rating": {
     "rank": 15,
     "overall": 10.98,
-    "offense": 30.26,
+    "offense": 30.27,
     "defense": 19.29
    }
   },
@@ -408,7 +408,7 @@
      "label": "Offense: explosiveness",
      "value": 1.17,
      "fmt": "2",
-     "rank": 117,
+     "rank": 116,
      "better": true
     },
     {
@@ -464,7 +464,7 @@
      "label": "Defense: stuff rate",
      "value": 0.2054,
      "fmt": "pct",
-     "rank": 59,
+     "rank": 61,
      "better": true
     },
     {
@@ -550,8 +550,8 @@
    ],
    "rating": {
     "rank": 1,
-    "overall": 21.41,
-    "offense": 35.79,
+    "overall": 21.39,
+    "offense": 35.77,
     "defense": 14.39
    }
   }
