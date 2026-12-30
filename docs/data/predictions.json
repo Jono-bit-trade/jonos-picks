@@ -1,296 +1,8 @@
 {
- "updated": "2026-12-29T21:05:25.459147+00:00",
+ "updated": "2026-12-30T03:14:55.685985+00:00",
  "season": 2026,
  "label": "Bowl season",
  "games": [
-  {
-   "id": 401874424,
-   "kickoff": "2026-12-29T19:00:00+00:00",
-   "time_tbd": false,
-   "week": 1,
-   "venue": "Protective Stadium",
-   "neutral": true,
-   "network": "ESPN",
-   "home": {
-    "team": "South Carolina",
-    "record": "6\u20136",
-    "proj": 29.6,
-    "rating": 4.0,
-    "conf": "SEC"
-   },
-   "away": {
-    "team": "East Carolina",
-    "record": "7\u20135",
-    "proj": 14.9,
-    "rating": -3.9,
-    "conf": "American Athletic"
-   },
-   "market": {
-    "spread": -14.5,
-    "spread_open": -11.5,
-    "total": 48.5,
-    "line_move": 3.0,
-    "total_open": 45.5,
-    "provider": "DraftKings",
-    "line_text": "South Carolina \u221214.5"
-   },
-   "model": {
-    "margin": 14.7,
-    "total": 44.5,
-    "line_text": "South Carolina \u221214.7",
-    "rating_margin": 8.0
-   },
-   "moneyline": {
-    "home": -625.0,
-    "away": 455.0,
-    "win_chance": 81.2,
-    "value": null
-   },
-   "splits": null,
-   "bet_early": false,
-   "total_move": 3.0,
-   "total_bet_early": false,
-   "line_history": [
-    {
-     "t": null,
-     "label": "Open",
-     "spread": -11.5,
-     "total": 45.5
-    },
-    {
-     "t": "2026-12-21T21:58:02.792645+00:00",
-     "label": "Mon",
-     "spread": -14.5,
-     "total": 46.5
-    },
-    {
-     "t": "2026-12-25T19:36:24.231857+00:00",
-     "label": "Fri",
-     "spread": -15.5,
-     "total": 46.5
-    },
-    {
-     "t": "2026-12-27T12:39:59.467970+00:00",
-     "label": "Sun",
-     "spread": -14.5,
-     "total": 46.5
-    },
-    {
-     "t": "2026-12-28T23:41:16.656605+00:00",
-     "label": "Mon",
-     "spread": -14.0,
-     "total": 47.5
-    },
-    {
-     "t": "now",
-     "label": "Now",
-     "spread": -14.5,
-     "total": 48.5
-    }
-   ],
-   "locked": {
-    "text": "South Carolina \u221214.5",
-    "at": "2026-12-21T21:58:02.792645+00:00",
-    "edge": 0.3,
-    "line_text": "South Carolina \u221214.5"
-   },
-   "edge": 0.2,
-   "our_pick": null,
-   "pick": {
-    "team": "South Carolina",
-    "line": -14.5,
-    "text": "South Carolina \u221214.5",
-    "strong": false,
-    "caution": false
-   },
-   "winner": "South Carolina",
-   "total_pick": "Under 48.5",
-   "weather": {
-    "dome": false,
-    "temp": 54.0,
-    "wind": 11.5,
-    "gust": 11.5,
-    "rain": 0.0,
-    "code": 0,
-    "night": false,
-    "kind": "actual",
-    "updated": "cfbd"
-   },
-   "qb": {
-    "home": {
-     "name": "Lanorris Sellers",
-     "status": "unknown",
-     "note": null,
-     "if_out": null,
-     "auto": false,
-     "news": null
-    },
-    "away": {
-     "name": "Emory Williams",
-     "status": "unknown",
-     "note": null,
-     "if_out": null,
-     "auto": false,
-     "news": null
-    }
-   }
-  },
-  {
-   "id": 401874425,
-   "kickoff": "2026-12-29T22:30:00+00:00",
-   "time_tbd": false,
-   "week": 1,
-   "venue": "Camping World Stadium",
-   "neutral": true,
-   "network": "ESPN",
-   "home": {
-    "team": "Clemson",
-    "record": "8\u20134",
-    "proj": 29.0,
-    "rating": 3.2,
-    "conf": "ACC"
-   },
-   "away": {
-    "team": "Oklahoma State",
-    "record": "8\u20134",
-    "proj": 25.4,
-    "rating": 0.7,
-    "conf": "Big 12"
-   },
-   "market": {
-    "spread": -5.5,
-    "spread_open": 2.5,
-    "total": 49.5,
-    "line_move": 8.0,
-    "total_open": 52.5,
-    "provider": "DraftKings",
-    "line_text": "Clemson \u22125.5"
-   },
-   "model": {
-    "margin": 3.6,
-    "total": 54.4,
-    "line_text": "Clemson \u22123.6",
-    "rating_margin": 2.5
-   },
-   "moneyline": {
-    "home": -218.0,
-    "away": 180.0,
-    "win_chance": 58.6,
-    "value": {
-     "team": "Oklahoma State",
-     "odds": 180.0,
-     "gap": 7.1
-    }
-   },
-   "splits": null,
-   "bet_early": false,
-   "total_move": -3.0,
-   "total_bet_early": false,
-   "line_history": [
-    {
-     "t": null,
-     "label": "Open",
-     "spread": 2.5,
-     "total": 52.5
-    },
-    {
-     "t": "2026-12-22T09:39:30.874902+00:00",
-     "label": "Tue",
-     "spread": -2.5,
-     "total": 51.5
-    },
-    {
-     "t": "2026-12-28T23:41:16.656605+00:00",
-     "label": "Mon",
-     "spread": -3.0,
-     "total": 50.5
-    },
-    {
-     "t": "now",
-     "label": "Now",
-     "spread": -5.5,
-     "total": 49.5
-    }
-   ],
-   "locked": {
-    "text": "Clemson \u22122.5",
-    "at": "2026-12-22T09:39:30.874902+00:00",
-    "edge": 0.4,
-    "line_text": "Clemson \u22122.5"
-   },
-   "edge": 1.9,
-   "our_pick": null,
-   "pick": {
-    "team": "Oklahoma State",
-    "line": 5.5,
-    "text": "Oklahoma State +5.5",
-    "strong": false,
-    "caution": false
-   },
-   "winner": "Clemson",
-   "total_pick": "Over 49.5",
-   "weather": {
-    "dome": false,
-    "temp": 54.3,
-    "wind": 5.6,
-    "gust": 5.6,
-    "rain": 0.0,
-    "code": 0,
-    "night": false,
-    "kind": "actual",
-    "updated": "cfbd"
-   },
-   "qb": {
-    "home": {
-     "name": "Trent Pearman",
-     "status": "unknown",
-     "note": null,
-     "if_out": {
-      "home": 28.2,
-      "away": 25.6
-     },
-     "auto": false,
-     "news": {
-      "suggested": "questionable",
-      "qb": "Trent Pearman",
-      "headline": "Clemson QB Trent Pearman Gives Optimistic Update Regarding Ankle Injury",
-      "confirmed": false,
-      "evidence": [
-       "Sports Illustrated: Clemson QB Trent Pearman Gives Optimistic Update Regarding Ankle Injury",
-       "The Clemson Insider: Pearman Updates His Injury",
-       "TigerNet: Trent Pearman provides injury update ahead of Pop-Tarts Bowl"
-      ],
-      "missed_last": false,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2p3WUhmY3FkUExGeXBEVE81em1UWkcwRmM2bDJreVJseFM4MkloOU1pcElod3Z4LUFWbkdtWmluQVdPZkExODdrR3VpQUh4NkJPd0pKUDFQVmhUeThRbXVydnR2b2kzblpnN1Q2X0I2c1RsQ2dHbE9BOHVjNkNuTGRBWnlBaTBoME1iZ3ZNbXhFSFU3UUc5cFZmRldfMmFkX01VZGNEZmlJeW5pbVgyY0JQODc5dw?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-26T17:48:33+00:00"
-     }
-    },
-    "away": {
-     "name": "Drew Mestemaker",
-     "status": "unknown",
-     "note": null,
-     "if_out": {
-      "home": 29.0,
-      "away": 25.4
-     },
-     "auto": false,
-     "news": {
-      "suggested": "out",
-      "qb": "Drew Mestemaker",
-      "headline": "Drew Mestemaker Is Out for the Pop-Tarts Bowl, Yet One Detail on Film Caught Tom Allen's Attention",
-      "confirmed": false,
-      "evidence": [
-       "Heavy.com: Drew Mestemaker Is Out for the Pop-Tarts Bowl, Yet One Detail on Film Caught Tom Allen's Attention"
-      ],
-      "missed_last": false,
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUTFjaTVOS19vOVFOQzRaSWc3OEc5TmQ1QXp2MkFaa0w3bGRhMHN2YTl5SC0yZXBiX2I0Z3JfYzJpcUJrNnBWTDNodm95T2U1LVg2RW12NnlQam41WGRlWnM5X1FfMzRIMUg1NlExQ3VRZ2dQYlRLM0lOWi0zMUJZOXAteUFzQ05MVUtBV181Tk4ydTlQTDAyYnVQNDduS1BNb2ltd2EtNnpXTTR3Q3RxdEhvR1ZQMV9PM0JSNjlpeUpMQ0Uxay1vakpXNFNLaFFhd040Rm5VTUp2dXF5RFRTOVlOUEJfMGh1MVE?oc=5",
-      "source": "Heavy.com",
-      "published": "2026-12-28T15:12:47+00:00"
-     }
-    }
-   }
-  },
   {
    "id": 401874426,
    "kickoff": "2026-12-30T02:00:00+00:00",
@@ -302,45 +14,45 @@
    "home": {
     "team": "Oregon",
     "record": "8\u20134",
-    "proj": 35.8,
+    "proj": 36.7,
     "rating": 15.3,
     "conf": "Big Ten"
    },
    "away": {
     "team": "Houston",
     "record": "9\u20133",
-    "proj": 22.1,
-    "rating": 5.6,
+    "proj": 21.5,
+    "rating": 5.7,
     "conf": "Big 12"
    },
    "market": {
-    "spread": -6.0,
+    "spread": -6.5,
     "spread_open": -4.0,
-    "total": 59.5,
-    "line_move": 2.0,
+    "total": 60.5,
+    "line_move": 2.5,
     "total_open": 55.5,
     "provider": "DraftKings",
-    "line_text": "Oregon \u22126.0"
+    "line_text": "Oregon \u22126.5"
    },
    "model": {
-    "margin": 13.8,
-    "total": 57.9,
-    "line_text": "Oregon \u221213.8",
-    "rating_margin": 9.7
+    "margin": 15.2,
+    "total": 58.1,
+    "line_text": "Oregon \u221215.2",
+    "rating_margin": 9.6
    },
    "moneyline": {
-    "home": -225.0,
-    "away": 185.0,
-    "win_chance": 79.7,
+    "home": -250.0,
+    "away": 205.0,
+    "win_chance": 82.0,
     "value": {
      "team": "Oregon",
-     "odds": -225.0,
-     "gap": 13.3
+     "odds": -250.0,
+     "gap": 13.5
     }
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 4.0,
+   "total_move": 5.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -398,10 +110,16 @@
      "total": 60.5
     },
     {
-     "t": "now",
-     "label": "Now",
+     "t": "2026-12-29T21:05:25.459147+00:00",
+     "label": "Tue",
      "spread": -6.0,
      "total": 59.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -6.5,
+     "total": 60.5
     }
    ],
    "locked": {
@@ -410,7 +128,7 @@
     "edge": 10.4,
     "line_text": "Oregon \u22123.5"
    },
-   "edge": 7.8,
+   "edge": 8.7,
    "our_pick": {
     "text": "Oregon \u22123.5",
     "edge": 10.4,
@@ -418,13 +136,13 @@
    },
    "pick": {
     "team": "Oregon",
-    "line": -6.0,
-    "text": "Oregon \u22126.0",
+    "line": -6.5,
+    "text": "Oregon \u22126.5",
     "strong": false,
     "caution": true
    },
    "winner": "Oregon",
-   "total_pick": "Under 59.5",
+   "total_pick": "Under 60.5",
    "weather": {
     "dome": true,
     "temp": 70.0,
@@ -442,8 +160,8 @@
      "status": "unknown",
      "note": null,
      "if_out": {
-      "home": 34.9,
-      "away": 23.1
+      "home": 35.7,
+      "away": 22.6
      },
      "auto": false,
      "news": {
@@ -494,14 +212,14 @@
     "team": "Auburn",
     "record": "8\u20134",
     "proj": 27.0,
-    "rating": 4.6,
+    "rating": 4.5,
     "conf": "SEC"
    },
    "away": {
     "team": "Louisville",
     "record": "8\u20134",
-    "proj": 26.0,
-    "rating": 8.3,
+    "proj": 26.1,
+    "rating": 8.2,
     "conf": "ACC"
    },
    "market": {
@@ -514,19 +232,19 @@
     "line_text": "Auburn \u221214.0"
    },
    "model": {
-    "margin": 1.0,
-    "total": 53.0,
-    "line_text": "Auburn \u22121.0",
+    "margin": 0.9,
+    "total": 53.2,
+    "line_text": "Auburn \u22120.9",
     "rating_margin": -3.7
    },
    "moneyline": {
     "home": -485.0,
     "away": 370.0,
-    "win_chance": 52.5,
+    "win_chance": 52.2,
     "value": {
      "team": "Louisville",
      "odds": 370.0,
-     "gap": 27.1
+     "gap": 27.4
     }
    },
    "splits": null,
@@ -577,7 +295,7 @@
     "edge": 10.7,
     "line_text": "Auburn \u22127.5"
    },
-   "edge": 13.0,
+   "edge": 13.1,
    "our_pick": {
     "text": "Louisville +7.5",
     "edge": 10.7,
@@ -610,7 +328,7 @@
      "note": null,
      "if_out": {
       "home": 25.9,
-      "away": 26.5
+      "away": 26.7
      },
      "auto": false,
      "news": {
@@ -648,45 +366,45 @@
    "home": {
     "team": "Kentucky",
     "record": "8\u20134",
-    "proj": 24.1,
+    "proj": 22.3,
     "rating": 0.6,
     "conf": "SEC"
    },
    "away": {
     "team": "Penn State",
     "record": "7\u20135",
-    "proj": 27.0,
+    "proj": 28.5,
     "rating": 5.5,
     "conf": "Big Ten"
    },
    "market": {
-    "spread": -4.0,
+    "spread": -1.5,
     "spread_open": -3.0,
-    "total": 44.5,
-    "line_move": 1.0,
+    "total": 42.5,
+    "line_move": -1.5,
     "total_open": 46.5,
     "provider": "DraftKings",
-    "line_text": "Kentucky \u22124.0"
+    "line_text": "Kentucky \u22121.5"
    },
    "model": {
-    "margin": -2.9,
-    "total": 51.1,
-    "line_text": "Kentucky +2.9",
+    "margin": -6.3,
+    "total": 50.8,
+    "line_text": "Kentucky +6.3",
     "rating_margin": -4.9
    },
    "moneyline": {
-    "home": -185.0,
-    "away": 154.0,
-    "win_chance": 57.0,
+    "home": -125.0,
+    "away": 105.0,
+    "win_chance": 64.7,
     "value": {
      "team": "Penn State",
-     "odds": 154.0,
-     "gap": 19.3
+     "odds": 105.0,
+     "gap": 17.9
     }
    },
    "splits": null,
    "bet_early": false,
-   "total_move": -2.0,
+   "total_move": -4.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -714,10 +432,16 @@
      "total": 44.5
     },
     {
-     "t": "now",
-     "label": "Now",
+     "t": "2026-12-29T21:05:25.459147+00:00",
+     "label": "Tue",
      "spread": -4.0,
      "total": 44.5
+    },
+    {
+     "t": "now",
+     "label": "Now",
+     "spread": -1.5,
+     "total": 42.5
     }
    ],
    "locked": {
@@ -726,7 +450,7 @@
     "edge": 7.3,
     "line_text": "Kentucky \u22123.0"
    },
-   "edge": 6.9,
+   "edge": 7.8,
    "our_pick": {
     "text": "Penn State +3.0",
     "edge": 7.3,
@@ -734,13 +458,13 @@
    },
    "pick": {
     "team": "Penn State",
-    "line": 4.0,
-    "text": "Penn State +4.0",
-    "strong": true,
-    "caution": false
+    "line": 1.5,
+    "text": "Penn State +1.5",
+    "strong": false,
+    "caution": true
    },
    "winner": "Penn State",
-   "total_pick": "Over 44.5",
+   "total_pick": "Over 42.5",
    "weather": {
     "dome": false,
     "temp": 47.1,
@@ -755,36 +479,47 @@
    "qb": {
     "home": {
      "name": "Kenny Minchey",
-     "status": "unknown",
-     "note": null,
-     "if_out": {
-      "home": 23.4,
-      "away": 27.4
-     },
-     "auto": false,
+     "status": "out",
+     "note": "confirmed by news: SB Nation + 1 more",
+     "if_out": null,
+     "auto": true,
      "news": {
       "suggested": "out",
       "qb": "Kenny Minchey",
-      "headline": "Will Stein talked about which Kentucky QB will play if Kenny Minchey is out vs. Penn State",
-      "confirmed": false,
+      "headline": "Twitter reactions to Kenny Minchey leaving Kentucky Wildcats and Matt Ponatoski replacing him",
+      "confirmed": true,
       "evidence": [
-       "Sports Illustrated: Will Stein talked about which Kentucky QB will play if Kenny Minchey is out vs. Penn State",
-       "WKYT: Kentucky QB Kenny Minchey cleared to play, status uncertain for Music City Bowl",
-       "Wildcat Blue Nation: Kenny Minchey 'cleared' to play in the Music City Bowl, Will Stein says"
+       "SB Nation: Twitter reactions to Kenny Minchey leaving Kentucky Wildcats and Matt Ponatoski replacing him",
+       "Sports Illustrated: Will Stein talked about which Kentucky QB will play if Kenny Minchey is out vs. Penn State"
       ],
       "missed_last": false,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLVVuT1pvY0NiblItMmFBMERFSjlPZFU3d2pYbUVzWmVQZmlXcTNFMGd0MTJqTkQyVDRqVmRzeGZxV1pVRElHb0J5UXdCSWVNbEtpa0xnUmZnSTJLblBrdW9Tb3UtSHJtaDNEZWFtNUFiVm1xLUEyNWtyeGZFN3pSRmJFcDFQb2ZGRHZ1cVBMVnRmb1pCdy1mMjlnMkxhcDFCMGphUlRLbEZzSWQ3ZlVRLTV0Y0tPaXRwZXZXMXdHYk1PRUZPLW9SQ2F6Wjc1ems?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-29T20:56:29+00:00"
+      "link": "https://sports.yahoo.com/college-football/articles/twitter-reactions-kenny-minchey-leaving-012814406.html",
+      "source": "SB Nation",
+      "published": "2026-12-30T01:28:14+00:00"
      }
     },
     "away": {
      "name": "Rocco Becht",
      "status": "unknown",
      "note": null,
-     "if_out": null,
+     "if_out": {
+      "home": 22.2,
+      "away": 28.4
+     },
      "auto": false,
-     "news": null
+     "news": {
+      "suggested": "out",
+      "qb": "Rocco Becht",
+      "headline": "Who\u2019s in and out for Penn State, Rocco Becht\u2019s final hurrah, and more ahead of Music City Bowl",
+      "confirmed": false,
+      "evidence": [
+       "Inquirer.com: Who\u2019s in and out for Penn State, Rocco Becht\u2019s final hurrah, and more ahead of Music City Bowl"
+      ],
+      "missed_last": false,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUW1CQ19kMDVpcU9LWUNBSWg3MWEta0tZMFBOMWpJTlBQbTUxZEFwU2FoVG5iU2o0aGhsa2pReWhxYm9GNUU1SUFWOWdldHZ0TGQxUnRTM0NIZWxsd2wxTUJ1QS1ndnl1VWlzVGZ3UXVMVUNvNGVxLWpCVUZ2S0tyX3FUOGViRXQzMk1hVWh1TzNzckU4V3pIMGtGNW5KM09kU3J3TjktbVVsVld6?oc=5",
+      "source": "Inquirer.com",
+      "published": "2026-12-29T21:51:17+00:00"
+     }
     }
    }
   },
@@ -799,45 +534,45 @@
    "home": {
     "team": "Utah",
     "record": "13\u20130",
-    "proj": 32.8,
-    "rating": 13.9,
+    "proj": 32.6,
+    "rating": 14.0,
     "conf": "Big 12"
    },
    "away": {
     "team": "Miami",
     "record": "12\u20132",
-    "proj": 29.0,
+    "proj": 29.4,
     "rating": 14.2,
     "conf": "ACC"
    },
    "market": {
     "spread": -1.5,
     "spread_open": 1.5,
-    "total": 62.5,
+    "total": 63.5,
     "line_move": 3.0,
     "total_open": 59.5,
     "provider": "DraftKings",
     "line_text": "Utah \u22121.5"
    },
    "model": {
-    "margin": 3.8,
-    "total": 61.8,
-    "line_text": "Utah \u22123.8",
-    "rating_margin": -0.3
+    "margin": 3.2,
+    "total": 62.0,
+    "line_text": "Utah \u22123.2",
+    "rating_margin": -0.2
    },
    "moneyline": {
     "home": -110.0,
     "away": -110.0,
-    "win_chance": 59.2,
+    "win_chance": 57.6,
     "value": {
      "team": "Utah",
      "odds": -110.0,
-     "gap": 9.2
+     "gap": 7.6
     }
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 3.0,
+   "total_move": 4.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -865,10 +600,16 @@
      "total": 60.5
     },
     {
+     "t": "2026-12-29T21:05:25.459147+00:00",
+     "label": "Tue",
+     "spread": -1.5,
+     "total": 62.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": -1.5,
-     "total": 62.5
+     "total": 63.5
     }
    ],
    "locked": {
@@ -877,7 +618,7 @@
     "edge": 3.3,
     "line_text": "Utah +1.0"
    },
-   "edge": 2.3,
+   "edge": 1.7,
    "our_pick": null,
    "pick": {
     "team": "Utah",
@@ -887,7 +628,7 @@
     "caution": false
    },
    "winner": "Utah",
-   "total_pick": "Under 62.5",
+   "total_pick": "Under 63.5",
    "weather": {
     "dome": true,
     "temp": 70.0,
@@ -954,14 +695,14 @@
    "home": {
     "team": "Nebraska",
     "record": "7\u20135",
-    "proj": 23.3,
+    "proj": 23.9,
     "rating": 6.2,
     "conf": "Big Ten"
    },
    "away": {
     "team": "Florida",
     "record": "8\u20134",
-    "proj": 22.3,
+    "proj": 21.7,
     "rating": 5.7,
     "conf": "SEC"
    },
@@ -975,19 +716,19 @@
     "line_text": "Nebraska +2.5"
    },
    "model": {
-    "margin": 1.0,
+    "margin": 2.2,
     "total": 45.6,
-    "line_text": "Nebraska \u22121.0",
-    "rating_margin": 0.5
+    "line_text": "Nebraska \u22122.2",
+    "rating_margin": 0.6
    },
    "moneyline": {
     "home": 114.0,
     "away": -135.0,
-    "win_chance": 52.3,
+    "win_chance": 55.4,
     "value": {
      "team": "Nebraska",
      "odds": 114.0,
-     "gap": 7.4
+     "gap": 10.5
     }
    },
    "splits": null,
@@ -1032,7 +773,7 @@
     "edge": 5.6,
     "line_text": "Nebraska +3.0"
    },
-   "edge": 3.5,
+   "edge": 4.7,
    "our_pick": {
     "text": "Nebraska +3.0",
     "edge": 5.6,
@@ -1088,14 +829,14 @@
    "home": {
     "team": "UCLA",
     "record": "10\u20133",
-    "proj": 28.1,
+    "proj": 28.0,
     "rating": 3.1,
     "conf": "Big Ten"
    },
    "away": {
     "team": "SMU",
     "record": "7\u20135",
-    "proj": 23.1,
+    "proj": 23.2,
     "rating": 4.2,
     "conf": "ACC"
    },
@@ -1109,19 +850,19 @@
     "line_text": "UCLA \u22127.5"
    },
    "model": {
-    "margin": 5.0,
+    "margin": 4.8,
     "total": 51.2,
-    "line_text": "UCLA \u22125.0",
-    "rating_margin": -1.2
+    "line_text": "UCLA \u22124.8",
+    "rating_margin": -1.1
    },
    "moneyline": {
     "home": -298.0,
     "away": 240.0,
-    "win_chance": 61.7,
+    "win_chance": 61.3,
     "value": {
      "team": "SMU",
      "odds": 240.0,
-     "gap": 10.1
+     "gap": 10.5
     }
    },
    "splits": null,
@@ -1160,7 +901,7 @@
     "edge": 2.3,
     "line_text": "UCLA \u22126.5"
    },
-   "edge": 2.5,
+   "edge": 2.7,
    "our_pick": null,
    "pick": {
     "team": "SMU",
@@ -1212,45 +953,45 @@
    "home": {
     "team": "Ole Miss",
     "record": "8\u20134",
-    "proj": 30.9,
+    "proj": 31.1,
     "rating": 10.7,
     "conf": "SEC"
    },
    "away": {
     "team": "USC",
     "record": "9\u20133",
-    "proj": 29.0,
+    "proj": 29.3,
     "rating": 11.8,
     "conf": "Big Ten"
    },
    "market": {
     "spread": -3.5,
     "spread_open": 1.5,
-    "total": 66.5,
+    "total": 67.5,
     "line_move": 5.0,
     "total_open": 58.5,
     "provider": "DraftKings",
     "line_text": "Ole Miss \u22123.5"
    },
    "model": {
-    "margin": 1.9,
-    "total": 60.0,
-    "line_text": "Ole Miss \u22121.9",
+    "margin": 1.8,
+    "total": 60.3,
+    "line_text": "Ole Miss \u22121.8",
     "rating_margin": -1.0
    },
    "moneyline": {
     "home": -175.0,
     "away": 145.0,
-    "win_chance": 54.5,
+    "win_chance": 54.4,
     "value": {
      "team": "USC",
      "odds": 145.0,
-     "gap": 6.4
+     "gap": 6.6
     }
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 8.0,
+   "total_move": 9.0,
    "total_bet_early": false,
    "line_history": [
     {
@@ -1284,10 +1025,16 @@
      "total": 66.5
     },
     {
+     "t": "2026-12-29T21:05:25.459147+00:00",
+     "label": "Tue",
+     "spread": -3.5,
+     "total": 66.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": -3.5,
-     "total": 66.5
+     "total": 67.5
     }
    ],
    "locked": {
@@ -1296,7 +1043,7 @@
     "edge": 2.3,
     "line_text": "Ole Miss +1.5"
    },
-   "edge": 1.6,
+   "edge": 1.7,
    "our_pick": null,
    "pick": {
     "team": "USC",
@@ -1306,7 +1053,7 @@
     "caution": false
    },
    "winner": "Ole Miss",
-   "total_pick": "Under 66.5",
+   "total_pick": "Under 67.5",
    "weather": {
     "dome": true,
     "temp": 70.0,
@@ -1360,14 +1107,14 @@
    "home": {
     "team": "Missouri",
     "record": "7\u20135",
-    "proj": 25.9,
+    "proj": 26.2,
     "rating": 6.3,
     "conf": "SEC"
    },
    "away": {
     "team": "Baylor",
     "record": "6\u20136",
-    "proj": 26.9,
+    "proj": 26.4,
     "rating": 4.6,
     "conf": "Big 12"
    },
@@ -1381,19 +1128,19 @@
     "line_text": "Missouri \u22123.0"
    },
    "model": {
-    "margin": -1.0,
-    "total": 52.7,
-    "line_text": "Missouri +1.0",
-    "rating_margin": 1.7
+    "margin": -0.2,
+    "total": 52.6,
+    "line_text": "Missouri +0.2",
+    "rating_margin": 1.6
    },
    "moneyline": {
     "home": -148.0,
     "away": 124.0,
-    "win_chance": 52.4,
+    "win_chance": 50.6,
     "value": {
      "team": "Baylor",
      "odds": 124.0,
-     "gap": 9.6
+     "gap": 7.8
     }
    },
    "splits": null,
@@ -1420,7 +1167,7 @@
     "edge": 2.2,
     "line_text": "Missouri \u22123.0"
    },
-   "edge": 4.0,
+   "edge": 3.2,
    "our_pick": null,
    "pick": {
     "team": "Baylor",
@@ -1472,14 +1219,14 @@
    "home": {
     "team": "Notre Dame",
     "record": "11\u20131",
-    "proj": 30.1,
+    "proj": 29.5,
     "rating": 18.8,
     "conf": "FBS Independents"
    },
    "away": {
     "team": "Iowa",
     "record": "11\u20132",
-    "proj": 18.2,
+    "proj": 19.1,
     "rating": 12.0,
     "conf": "Big Ten"
    },
@@ -1493,15 +1240,15 @@
     "line_text": "Notre Dame \u221210.0"
    },
    "model": {
-    "margin": 12.0,
-    "total": 48.3,
-    "line_text": "Notre Dame \u221212.0",
-    "rating_margin": 6.9
+    "margin": 10.5,
+    "total": 48.6,
+    "line_text": "Notre Dame \u221210.5",
+    "rating_margin": 6.8
    },
    "moneyline": {
     "home": -395.0,
     "away": 310.0,
-    "win_chance": 76.5,
+    "win_chance": 73.6,
     "value": null
    },
    "splits": null,
@@ -1528,7 +1275,7 @@
     "edge": 1.7,
     "line_text": "Notre Dame \u221210.0"
    },
-   "edge": 2.0,
+   "edge": 0.5,
    "our_pick": null,
    "pick": {
     "team": "Notre Dame",
@@ -1580,14 +1327,14 @@
    "home": {
     "team": "Georgia",
     "record": "12\u20131",
-    "proj": 35.6,
-    "rating": 21.4,
+    "proj": 34.6,
+    "rating": 21.3,
     "conf": "SEC"
    },
    "away": {
     "team": "BYU",
     "record": "11\u20132",
-    "proj": 15.6,
+    "proj": 16.6,
     "rating": 11.0,
     "conf": "Big 12"
    },
@@ -1601,15 +1348,15 @@
     "line_text": "Georgia \u221217.5"
    },
    "model": {
-    "margin": 20.0,
+    "margin": 18.0,
     "total": 51.2,
-    "line_text": "Georgia \u221220.0",
-    "rating_margin": 10.4
+    "line_text": "Georgia \u221218.0",
+    "rating_margin": 10.3
    },
    "moneyline": {
     "home": -900.0,
     "away": 600.0,
-    "win_chance": 88.6,
+    "win_chance": 86.1,
     "value": null
    },
    "splits": null,
@@ -1636,7 +1383,7 @@
     "edge": 2.1,
     "line_text": "Georgia \u221217.5"
    },
-   "edge": 2.5,
+   "edge": 0.5,
    "our_pick": null,
    "pick": {
     "team": "Georgia",
@@ -1671,24 +1418,9 @@
      "name": "Bear Bachmeier",
      "status": "unknown",
      "note": null,
-     "if_out": {
-      "home": 35.7,
-      "away": 15.6
-     },
+     "if_out": null,
      "auto": false,
-     "news": {
-      "suggested": "questionable",
-      "qb": "Bear Bachmeier",
-      "headline": "BYU\u2019s hopes for upset win over No. 1 Georgia sit squarely on Bear Bachmeier\u2019s broad shoulders",
-      "confirmed": false,
-      "evidence": [
-       "Deseret News: BYU\u2019s hopes for upset win over No. 1 Georgia sit squarely on Bear Bachmeier\u2019s broad shoulders"
-      ],
-      "missed_last": false,
-      "link": "https://sports.yahoo.com/college-football/articles/byu-hopes-upset-win-over-191500174.html",
-      "source": "Deseret News",
-      "published": "2026-12-29T19:15:00+00:00"
-     }
+     "news": null
     }
    }
   },
@@ -1703,14 +1435,14 @@
    "home": {
     "team": "Wake Forest",
     "record": "12\u20131",
-    "proj": 24.9,
+    "proj": 25.7,
     "rating": 13.0,
     "conf": "ACC"
    },
    "away": {
     "team": "Texas",
     "record": "11\u20133",
-    "proj": 25.1,
+    "proj": 24.5,
     "rating": 15.4,
     "conf": "SEC"
    },
@@ -1724,19 +1456,19 @@
     "line_text": "Wake Forest +3.5"
    },
    "model": {
-    "margin": -0.2,
-    "total": 50.1,
-    "line_text": "Wake Forest +0.2",
-    "rating_margin": -2.4
+    "margin": 1.3,
+    "total": 50.2,
+    "line_text": "Wake Forest \u22121.3",
+    "rating_margin": -2.5
    },
    "moneyline": {
     "home": 145.0,
     "away": -175.0,
-    "win_chance": 50.4,
+    "win_chance": 53.0,
     "value": {
      "team": "Wake Forest",
      "odds": 145.0,
-     "gap": 10.5
+     "gap": 13.9
     }
    },
    "splits": null,
@@ -1781,7 +1513,7 @@
     "edge": 5.3,
     "line_text": "Wake Forest +3.0"
    },
-   "edge": 3.3,
+   "edge": 4.8,
    "our_pick": {
     "text": "Wake Forest +3.0",
     "edge": 5.3,
@@ -1794,7 +1526,7 @@
     "strong": true,
     "caution": false
    },
-   "winner": "Texas",
+   "winner": "Wake Forest",
    "total_pick": "Over 43.5",
    "weather": {
     "dome": false,
@@ -1802,7 +1534,7 @@
     "wind": 10.1,
     "gust": 10.1,
     "rain": 0.0,
-    "code": 81,
+    "code": 82,
     "night": false,
     "kind": "actual",
     "updated": "cfbd"
@@ -1837,42 +1569,42 @@
    "home": {
     "team": "Wisconsin",
     "record": "8\u20134",
-    "proj": 20.3,
+    "proj": 20.0,
     "rating": 5.4,
     "conf": "Big Ten"
    },
    "away": {
     "team": "Oklahoma",
     "record": "8\u20134",
-    "proj": 21.5,
+    "proj": 22.0,
     "rating": 9.0,
     "conf": "SEC"
    },
    "market": {
     "spread": 2.5,
     "spread_open": 5.5,
-    "total": 37.5,
+    "total": 38.5,
     "line_move": 3.0,
     "total_open": 37.5,
     "provider": "DraftKings",
     "line_text": "Wisconsin +2.5"
    },
    "model": {
-    "margin": -1.2,
-    "total": 41.8,
-    "line_text": "Wisconsin +1.2",
+    "margin": -2.1,
+    "total": 42.0,
+    "line_text": "Wisconsin +2.1",
     "rating_margin": -3.6
    },
    "moneyline": {
     "home": 114.0,
     "away": -135.0,
-    "win_chance": 53.0,
+    "win_chance": 54.9,
     "value": null
    },
    "splits": null,
    "bet_early": false,
-   "total_move": 0.0,
-   "total_bet_early": true,
+   "total_move": 1.0,
+   "total_bet_early": false,
    "line_history": [
     {
      "t": null,
@@ -1887,10 +1619,16 @@
      "total": 37.5
     },
     {
+     "t": "2026-12-29T10:09:35.407547+00:00",
+     "label": "Tue",
+     "spread": 2.5,
+     "total": 37.5
+    },
+    {
      "t": "now",
      "label": "Now",
      "spread": 2.5,
-     "total": 37.5
+     "total": 38.5
     }
    ],
    "locked": {
@@ -1899,7 +1637,7 @@
     "edge": 1.5,
     "line_text": "Wisconsin +3.0"
    },
-   "edge": 1.3,
+   "edge": 0.4,
    "our_pick": null,
    "pick": {
     "team": "Wisconsin",
@@ -1909,7 +1647,7 @@
     "caution": false
    },
    "winner": "Oklahoma",
-   "total_pick": "Over 37.5",
+   "total_pick": "Over 38.5",
    "weather": {
     "dome": false,
     "temp": 68.7,
@@ -1965,7 +1703,7 @@
    "home": {
     "team": "Louisiana Tech",
     "record": "9\u20134",
-    "proj": 27.0,
+    "proj": 27.4,
     "rating": 2.4,
     "conf": "Sun Belt"
    },
@@ -1986,19 +1724,19 @@
     "line_text": "Louisiana Tech +10.0"
    },
    "model": {
-    "margin": -6.7,
-    "total": 60.8,
-    "line_text": "Louisiana Tech +6.7",
+    "margin": -6.3,
+    "total": 61.1,
+    "line_text": "Louisiana Tech +6.3",
     "rating_margin": 2.6
    },
    "moneyline": {
     "home": 310.0,
     "away": -395.0,
-    "win_chance": 65.7,
+    "win_chance": 64.7,
     "value": {
      "team": "Louisiana Tech",
      "odds": 310.0,
-     "gap": 10.9
+     "gap": 11.9
     }
    },
    "splits": null,
@@ -2043,7 +1781,7 @@
     "edge": 2.7,
     "line_text": "Louisiana Tech +8.5"
    },
-   "edge": 3.3,
+   "edge": 3.7,
    "our_pick": null,
    "pick": {
     "team": "Louisiana Tech",
@@ -2095,14 +1833,14 @@
    "home": {
     "team": "North Dakota State",
     "record": "10\u20133",
-    "proj": 26.7,
+    "proj": 27.1,
     "rating": -0.4,
     "conf": "Mountain West"
    },
    "away": {
     "team": "Ohio",
     "record": "8\u20134",
-    "proj": 23.5,
+    "proj": 23.0,
     "rating": -1.3,
     "conf": "Mid-American"
    },
@@ -2116,19 +1854,19 @@
     "line_text": "North Dakota State \u221210.0"
    },
    "model": {
-    "margin": 3.2,
-    "total": 50.3,
-    "line_text": "North Dakota State \u22123.2",
+    "margin": 4.1,
+    "total": 50.1,
+    "line_text": "North Dakota State \u22124.1",
     "rating_margin": 0.9
    },
    "moneyline": {
     "home": -395.0,
     "away": 310.0,
-    "win_chance": 57.7,
+    "win_chance": 59.7,
     "value": {
      "team": "Ohio",
      "odds": 310.0,
-     "gap": 18.9
+     "gap": 16.9
     }
    },
    "splits": null,
@@ -2155,7 +1893,7 @@
     "edge": 5.8,
     "line_text": "North Dakota State \u221210.0"
    },
-   "edge": 6.8,
+   "edge": 5.9,
    "our_pick": {
     "text": "Ohio +10.0",
     "edge": 5.8,
@@ -2211,15 +1949,15 @@
    "home": {
     "team": "LSU",
     "record": "7\u20135",
-    "proj": 34.2,
-    "rating": 8.4,
+    "proj": 33.9,
+    "rating": 8.3,
     "conf": "SEC"
    },
    "away": {
     "team": "Iowa State",
     "record": "6\u20136",
-    "proj": 18.6,
-    "rating": -1.1,
+    "proj": 19.1,
+    "rating": -0.9,
     "conf": "Big 12"
    },
    "market": {
@@ -2232,19 +1970,19 @@
     "line_text": "LSU \u22126.5"
    },
    "model": {
-    "margin": 15.6,
-    "total": 52.7,
-    "line_text": "LSU \u221215.6",
-    "rating_margin": 9.4
+    "margin": 14.9,
+    "total": 53.0,
+    "line_text": "LSU \u221214.9",
+    "rating_margin": 9.2
    },
    "moneyline": {
     "home": -278.0,
     "away": 225.0,
-    "win_chance": 82.6,
+    "win_chance": 81.5,
     "value": {
      "team": "LSU",
      "odds": -278.0,
-     "gap": 12.1
+     "gap": 11.0
     }
    },
    "splits": null,
@@ -2277,7 +2015,7 @@
     "edge": 8.5,
     "line_text": "LSU \u22127.0"
    },
-   "edge": 9.1,
+   "edge": 8.4,
    "our_pick": {
     "text": "LSU \u22127.0",
     "edge": 8.5,
@@ -2308,23 +2046,21 @@
      "name": "Sam Leavitt",
      "status": "unknown",
      "note": null,
-     "if_out": {
-      "home": 33.2,
-      "away": 19.2
-     },
+     "if_out": null,
      "auto": false,
      "news": {
-      "suggested": "questionable",
+      "suggested": "available",
       "qb": "Sam Leavitt",
-      "headline": "LSU Gets Candid Braden Atkinson Verdict Amid Sam Leavitt Uncertainty",
+      "headline": "STATION SURVEY: Will Sam Leavitt return to LSU in 2027?",
       "confirmed": false,
       "evidence": [
+       "LouisianaSports.Net: STATION SURVEY: Will Sam Leavitt return to LSU in 2027?",
        "Heavy.com: LSU Gets Candid Braden Atkinson Verdict Amid Sam Leavitt Uncertainty"
       ],
       "missed_last": false,
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR3hmcFFLMk5qdzVBMEE3YUVXNzJQdDZ4cWRtYnd6Q2NSTWtORFZUM0JVVFQyMDZIOFhJWUljb0ZaWjE4ZEFCNmw1U0czRjBJTklYbmRrRGRQMlFBSVpGMndIS2ZjNHh3d2NKUUkxd3ZNQTFGRTJmZ2d5aW5RdVctSExxcDJlRVBSUGpYYjBpWlVPSzJVQmNUYlZpZ1ZWbWtlOHpz?oc=5",
-      "source": "Heavy.com",
-      "published": "2026-12-27T04:40:00+00:00"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkdsa2xRYVFNSEFBOXBTQnFLSFJjYWk5eF9vVHlGN2NZMWVpUUIzSjJ0TF9ndERtLXFoZVJZc00tLThha0ZyNXlaMmFUQlpPQzlMTTFOdXdPOFhJMGEyU2U0SVRyNEtMTm5jejdHX0lIcUNyWGx2U25ncGRRZ3YtTXZYUmxfT2g5VXhKNUFOTzVzSmEyR2xtS0RNREh4M2VSY1dZbTJ3WFJDME5m?oc=5",
+      "source": "LouisianaSports.Net",
+      "published": "2026-12-29T18:00:00+00:00"
      }
     },
     "away": {
